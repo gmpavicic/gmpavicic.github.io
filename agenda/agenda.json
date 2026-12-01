@@ -1,106 +1,6 @@
 {
   "events": [
     {
-      "id": "serie-a-2026-11-23-monza-fiorentina",
-      "sport": "Fútbol",
-      "competition": "Serie A",
-      "title": "Monza vs. Fiorentina",
-      "date": "2026-11-23",
-      "time": "16:45",
-      "timeType": "event",
-      "channels": [
-        "ESPN4",
-        "Disney+ Premium"
-      ],
-      "broadcastStatus": "confirmed",
-      "local": false,
-      "national": false,
-      "note": "Transmisión desde 16:30.",
-      "sources": [
-        {
-          "name": "Lega Serie A · jornada 12 oficial",
-          "url": "https://en.legaseriea.it/serie-a/fixtures-results"
-        },
-        {
-          "name": "ESPN Press Room Argentina · programación 20–27/11",
-          "url": "https://latinamerica.espnpressroom.com/press-releases/2026/11/programacion-destacada-del-20-al-27-de-noviembre/"
-        }
-      ],
-      "verifiedAt": "2026-11-20T10:00:00Z"
-    },
-    {
-      "id": "premier-league-2026-11-23-brentford-everton",
-      "sport": "Fútbol",
-      "competition": "Premier League",
-      "title": "Brentford vs. Everton",
-      "date": "2026-11-23",
-      "time": "17:00",
-      "timeType": "event",
-      "channels": [
-        "ESPN3",
-        "Disney+ Premium"
-      ],
-      "broadcastStatus": "confirmed",
-      "local": false,
-      "national": false,
-      "note": "Transmisión desde 16:50.",
-      "sources": [
-        {
-          "name": "Premier League · fixture oficial de noviembre",
-          "url": "https://www.premierleague.com/en/news/4725574"
-        },
-        {
-          "name": "ESPN Press Room Argentina · programación 20–27/11",
-          "url": "https://latinamerica.espnpressroom.com/press-releases/2026/11/programacion-destacada-del-20-al-27-de-noviembre/"
-        }
-      ],
-      "verifiedAt": "2026-11-20T10:00:00Z"
-    },
-    {
-      "id": "liga-profesional-2026-octavos-2026-11-23-gimnasia-newells",
-      "sport": "Fútbol",
-      "competition": "Liga Profesional",
-      "title": "Gimnasia La Plata vs. Newell’s · Octavos",
-      "date": "2026-11-23",
-      "time": "17:00",
-      "timeType": "event",
-      "channels": [
-        "TNT Sports"
-      ],
-      "broadcastStatus": "confirmed",
-      "local": false,
-      "national": false,
-      "note": "Octavos a partido único.",
-      "sources": [
-        {
-          "name": "Liga Profesional · octavos de final",
-          "url": "https://www.ligaprofesional.ar/notas/temporada-2026/2026/11/11/programacion-de-los-octavos-de-final/"
-        }
-      ],
-      "verifiedAt": "2026-11-12T10:00:43Z"
-    },
-    {
-      "id": "laliga-2026-11-23-levante-elche",
-      "sport": "Fútbol",
-      "competition": "LaLiga",
-      "title": "Levante vs. Elche",
-      "date": "2026-11-23",
-      "time": "17:00",
-      "timeType": "event",
-      "channels": [],
-      "broadcastStatus": "pending",
-      "local": false,
-      "national": false,
-      "note": "TV argentina pendiente.",
-      "sources": [
-        {
-          "name": "LALIGA · jornada 13 oficial",
-          "url": "https://www.laliga.com/laliga-easports/resultados/2026-27/jornada-13"
-        }
-      ],
-      "verifiedAt": "2026-11-10T10:05:16Z"
-    },
-    {
       "id": "football-ucl-2049629",
       "sport": "Fútbol",
       "competition": "UEFA Champions League",
@@ -2554,6 +2454,62 @@
       "verifiedAt": "2026-11-17T10:08:19Z"
     },
     {
+      "id": "premier-padel-mexico-2026-11-30-calvo-fernandez-josemaria-gonzalez",
+      "sport": "Pádel",
+      "competition": "Premier Padel · Mexico Major",
+      "title": "Calvo / Fernández vs. Josemaría / González",
+      "date": "2026-11-30",
+      "time": "21:00",
+      "timeType": "event",
+      "channels": [],
+      "broadcastStatus": "pending",
+      "local": false,
+      "national": false,
+      "venue": "Arena GNP Seguros",
+      "city": "Acapulco, México",
+      "venueStatus": "confirmed",
+      "note": "Final femenina; inicio confirmado. Señal argentina pendiente.",
+      "sources": [
+        {
+          "name": "FIP · orden de juego oficial 30/11",
+          "url": "https://www.padelfip.com/wp-content/uploads/2025/12/ORDER-OF-PLAY-MONDAY-30-NOVEMBER-2026.pdf"
+        },
+        {
+          "name": "FIP · finalistas confirmadas",
+          "url": "https://www.padelfip.com/es/2026/11/dia6-jofre-esbri-no-tienen-limites-a-la-final-en-acapulco-con-las-finals-en-juego-josemaria-gonzalez-y-fernandez-calvo-a-por-su-primer-major/"
+        }
+      ],
+      "verifiedAt": "2026-12-01T10:11:49Z"
+    },
+    {
+      "id": "premier-padel-mexico-2026-11-30-tapia-coello-jofre-esbri",
+      "sport": "Pádel",
+      "competition": "Premier Padel · Mexico Major",
+      "title": "Tapia / Coello vs. Jofre / Esbrí",
+      "date": "2026-11-30",
+      "time": "23:00",
+      "timeType": "event",
+      "channels": [],
+      "broadcastStatus": "pending",
+      "local": false,
+      "national": false,
+      "venue": "Arena GNP Seguros",
+      "city": "Acapulco, México",
+      "venueStatus": "confirmed",
+      "note": "Final masculina; no antes de las 23:00. Señal argentina pendiente.",
+      "sources": [
+        {
+          "name": "FIP · orden de juego oficial 30/11",
+          "url": "https://www.padelfip.com/wp-content/uploads/2025/12/ORDER-OF-PLAY-MONDAY-30-NOVEMBER-2026.pdf"
+        },
+        {
+          "name": "FIP · finalistas confirmados",
+          "url": "https://www.padelfip.com/es/2026/11/dia6-jofre-esbri-no-tienen-limites-a-la-final-en-acapulco-con-las-finals-en-juego-josemaria-gonzalez-y-fernandez-calvo-a-por-su-primer-major/"
+        }
+      ],
+      "verifiedAt": "2026-12-01T10:11:49Z"
+    },
+    {
       "id": "dfb-pokal-2026-12-01-kiel-koln",
       "sport": "Fútbol",
       "competition": "DFB-Pokal",
@@ -2995,6 +2951,31 @@
       "verifiedAt": "2026-11-19T10:00:00Z"
     },
     {
+      "id": "pga-hero-world-challenge-2026",
+      "sport": "Golf",
+      "competition": "PGA Tour",
+      "title": "Hero World Challenge",
+      "date": "2026-12-03",
+      "endDate": "2026-12-06",
+      "time": "12:51",
+      "timeType": "event",
+      "channels": [],
+      "broadcastStatus": "pending",
+      "local": false,
+      "national": false,
+      "venue": "Albany Golf Course",
+      "city": "New Providence, Bahamas",
+      "venueStatus": "confirmed",
+      "note": "Primera salida confirmada; TV argentina pendiente.",
+      "sources": [
+        {
+          "name": "PGA Tour · tee-times oficiales, ronda 1",
+          "url": "https://www.pgatour.com/tournaments/2026/hero-world-challenge/R2026478/tee-times"
+        }
+      ],
+      "verifiedAt": "2026-12-01T10:11:49Z"
+    },
+    {
       "id": "coppa-italia-2026-12-03-juventus-sassuolo",
       "sport": "Fútbol",
       "competition": "Coppa Italia",
@@ -3035,35 +3016,6 @@
         }
       ],
       "verifiedAt": "2026-11-20T10:00:00Z"
-    },
-    {
-      "id": "pga-hero-world-challenge-2026",
-      "sport": "Golf",
-      "competition": "PGA Tour",
-      "title": "Hero World Challenge",
-      "date": "2026-12-03",
-      "endDate": "2026-12-06",
-      "time": null,
-      "timeType": "pending",
-      "channels": [],
-      "broadcastStatus": "pending",
-      "local": false,
-      "national": false,
-      "venue": "Albany Golf Course",
-      "city": "New Providence, Bahamas",
-      "venueStatus": "confirmed",
-      "note": "Tee-times y TV argentina pendientes.",
-      "sources": [
-        {
-          "name": "PGA Tour · calendario oficial 2026",
-          "url": "https://www.pgatour.com/schedule"
-        },
-        {
-          "name": "Hero World Challenge · tee-times aún no publicados",
-          "url": "https://heroworldchallenge.com/pairings/"
-        }
-      ],
-      "verifiedAt": "2026-11-28T10:04:17Z"
     },
     {
       "id": "f1-abu-dhabi-2026-fp1",
@@ -3220,6 +3172,34 @@
         }
       ],
       "verifiedAt": "2026-11-22T10:01:19Z"
+    },
+    {
+      "id": "los-pumas-7s-cape-town-2026-espana",
+      "sport": "Rugby",
+      "competition": "SVNS · Selección argentina",
+      "title": "Argentina vs. España",
+      "date": "2026-12-05",
+      "time": "07:52",
+      "timeType": "event",
+      "channels": [],
+      "broadcastStatus": "pending",
+      "local": false,
+      "national": true,
+      "venue": "DHL Stadium",
+      "city": "Ciudad del Cabo, Sudáfrica",
+      "venueStatus": "confirmed",
+      "note": "Seven de Ciudad del Cabo · fase de grupos; TV argentina pendiente.",
+      "sources": [
+        {
+          "name": "SVNS · fixture oficial de Ciudad del Cabo",
+          "url": "https://www.svns.com/en/fixtures-and-results/cape-town/matches"
+        },
+        {
+          "name": "Rugby Central · horario y sede",
+          "url": "https://rugbycentral.tv/competition/men-s-sevens-series-2026-27?country=ZA"
+        }
+      ],
+      "verifiedAt": "2026-12-01T10:11:49Z"
     },
     {
       "id": "laliga-2026-12-05-racing-deportivo",
@@ -3435,6 +3415,34 @@
       "verifiedAt": "2026-11-22T10:01:19Z"
     },
     {
+      "id": "los-pumas-7s-cape-town-2026-sudafrica",
+      "sport": "Rugby",
+      "competition": "SVNS · Selección argentina",
+      "title": "Argentina vs. Sudáfrica",
+      "date": "2026-12-05",
+      "time": "11:35",
+      "timeType": "event",
+      "channels": [],
+      "broadcastStatus": "pending",
+      "local": false,
+      "national": true,
+      "venue": "DHL Stadium",
+      "city": "Ciudad del Cabo, Sudáfrica",
+      "venueStatus": "confirmed",
+      "note": "Seven de Ciudad del Cabo · fase de grupos; TV argentina pendiente.",
+      "sources": [
+        {
+          "name": "SVNS · fixture oficial de Ciudad del Cabo",
+          "url": "https://www.svns.com/en/fixtures-and-results/cape-town/matches"
+        },
+        {
+          "name": "Rugby Central · horario y sede",
+          "url": "https://rugbycentral.tv/competition/men-s-sevens-series-2026-27?country=ZA"
+        }
+      ],
+      "verifiedAt": "2026-12-01T10:11:49Z"
+    },
+    {
       "id": "premier-league-2026-12-05-aston-villa-crystal-palace",
       "sport": "Fútbol",
       "competition": "Premier League",
@@ -3601,6 +3609,34 @@
         }
       ],
       "verifiedAt": "2026-11-22T10:01:19Z"
+    },
+    {
+      "id": "los-pumas-7s-cape-town-2026-australia",
+      "sport": "Rugby",
+      "competition": "SVNS · Selección argentina",
+      "title": "Argentina vs. Australia",
+      "date": "2026-12-05",
+      "time": "14:54",
+      "timeType": "event",
+      "channels": [],
+      "broadcastStatus": "pending",
+      "local": false,
+      "national": true,
+      "venue": "DHL Stadium",
+      "city": "Ciudad del Cabo, Sudáfrica",
+      "venueStatus": "confirmed",
+      "note": "Seven de Ciudad del Cabo · fase de grupos; TV argentina pendiente.",
+      "sources": [
+        {
+          "name": "SVNS · fixture oficial de Ciudad del Cabo",
+          "url": "https://www.svns.com/en/fixtures-and-results/cape-town/matches"
+        },
+        {
+          "name": "Rugby Central · horario y sede",
+          "url": "https://rugbycentral.tv/competition/men-s-sevens-series-2026-27?country=ZA"
+        }
+      ],
+      "verifiedAt": "2026-12-01T10:11:49Z"
     },
     {
       "id": "serie-a-2026-12-05-napoli-lecce",
@@ -5200,30 +5236,118 @@
         }
       ],
       "verifiedAt": "2026-11-30T10:06:54Z"
+    },
+    {
+      "id": "serie-a-2026-12-14-atalanta-genoa",
+      "sport": "Fútbol",
+      "competition": "Serie A",
+      "title": "Atalanta vs. Genoa",
+      "date": "2026-12-14",
+      "time": "14:30",
+      "timeType": "event",
+      "channels": [],
+      "broadcastStatus": "pending",
+      "local": false,
+      "national": false,
+      "venueStatus": "pending",
+      "note": "TV argentina y estadio pendientes.",
+      "sources": [
+        {
+          "name": "Lega Serie A · programación oficial",
+          "url": "https://www.legaseriea.it/team/atalanta/schedule"
+        }
+      ],
+      "verifiedAt": "2026-12-01T10:11:49Z"
+    },
+    {
+      "id": "serie-a-2026-12-14-juventus-monza",
+      "sport": "Fútbol",
+      "competition": "Serie A",
+      "title": "Juventus vs. Monza",
+      "date": "2026-12-14",
+      "time": "16:45",
+      "timeType": "event",
+      "channels": [],
+      "broadcastStatus": "pending",
+      "local": false,
+      "national": false,
+      "venueStatus": "pending",
+      "note": "TV argentina y estadio pendientes.",
+      "sources": [
+        {
+          "name": "Lega Serie A · programación oficial",
+          "url": "https://www.legaseriea.it/team/juventus/schedule"
+        }
+      ],
+      "verifiedAt": "2026-12-01T10:11:49Z"
+    },
+    {
+      "id": "premier-league-2026-12-14-hull-tottenham",
+      "sport": "Fútbol",
+      "competition": "Premier League",
+      "title": "Hull City vs. Tottenham Hotspur",
+      "date": "2026-12-14",
+      "time": "17:00",
+      "timeType": "event",
+      "channels": [],
+      "broadcastStatus": "pending",
+      "local": false,
+      "national": false,
+      "venueStatus": "pending",
+      "note": "TV argentina y estadio pendientes.",
+      "sources": [
+        {
+          "name": "Premier League · programación oficial de diciembre",
+          "url": "https://www.premierleague.com/en/news/4743152/fixture-amendments-for-premier-league-matches-in-december/"
+        }
+      ],
+      "verifiedAt": "2026-12-01T10:11:49Z"
+    },
+    {
+      "id": "laliga-2026-12-14-espanyol-celta",
+      "sport": "Fútbol",
+      "competition": "LaLiga",
+      "title": "Espanyol vs. Celta de Vigo",
+      "date": "2026-12-14",
+      "time": "17:00",
+      "timeType": "event",
+      "channels": [],
+      "broadcastStatus": "pending",
+      "local": false,
+      "national": false,
+      "venueStatus": "pending",
+      "note": "TV argentina y estadio pendientes.",
+      "sources": [
+        {
+          "name": "LaLiga · jornada 16 oficial",
+          "url": "https://www.laliga.com/en-GB/laliga-easports/results/2026-27/gameweek-16"
+        }
+      ],
+      "verifiedAt": "2026-12-01T10:11:49Z"
     }
   ],
-  "updatedAt": "2026-11-30T10:06:54Z",
-  "coverageThrough": "2026-12-13",
+  "updatedAt": "2026-12-01T10:11:49Z",
+  "coverageThrough": "2026-12-14",
   "warnings": [
     "ESPN Argentina no publicó una grilla posterior al 27/11; emisiones no confirmadas siguen pendientes.",
     "F1 Abu Dhabi: horarios oficiales hasta el 6/12 confirmados; TV argentina pendiente.",
     "Cabalén: no se publicó una nueva fecha confirmada dentro de los próximos 90 días.",
     "Korn Ferry Tour: temporada finalizada; sin torneos dentro de la ventana revisada.",
-    "Premier Padel: dos semifinales seguían sin resolución al corte; finales del 30/11 con cruces pendientes.",
+    "Premier Padel Finals Barcelona: cuadro y horarios del 10–13/12 todavía pendientes.",
     "Liga Profesional: semifinales definidas, pero la LPF aún no publicó días y horarios al corte.",
-    "Los Pumas 7s: Ciudad del Cabo confirmado para el 5–6/12; rivales y horarios todavía pendientes."
+    "Los Pumas 7s: fase de grupos del 5/12 confirmada; TV argentina pendiente."
   ],
   "padelTopPairs": {
     "rankingDate": "2026-11-23",
-    "verifiedAt": "2026-11-28T10:04:17Z",
+    "verifiedAt": "2026-12-01T10:11:49Z",
     "sources": [
       {
-        "name": "FIP · ranking mundial individual 23/11",
+        "name": "FIP · ranking mundial individual 23/11, revisado 1/12",
         "url": "https://www.padelfip.com/fip-rankings/"
       },
       {
-        "name": "FIP · orden de juego Mexico Major 28/11",
-        "url": "https://www.padelfip.com/wp-content/uploads/2025/12/ORDER-OF-PLAY-SATURDAY-28-NOVEMBER-2026-2.pdf"
+        "name": "FIP · cuadro oficial Mexico Major",
+        "url": "https://www.padelfip.com/events/mexico-major-2026/?tab=Draws"
       }
     ],
     "pairs": [
