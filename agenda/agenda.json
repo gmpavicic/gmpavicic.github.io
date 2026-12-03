@@ -1,379 +1,6 @@
 {
   "events": [
     {
-      "id": "argentina-sub17-masculina-2026-11-25",
-      "sport": "Fútbol",
-      "competition": "Mundial Sub-17 masculino",
-      "title": "Dinamarca vs. Argentina Sub-17 masculina",
-      "date": "2026-11-25",
-      "time": "12:30",
-      "timeType": "event",
-      "channels": [
-        "TyC Sports"
-      ],
-      "broadcastStatus": "confirmed",
-      "local": false,
-      "national": true,
-      "venue": "Aspire Zone",
-      "city": "Al Rayyan, Qatar",
-      "venueStatus": "confirmed",
-      "note": "Fase de grupos.",
-      "sources": [
-        {
-          "name": "AFA · fixture y cobertura del Mundial Sub-17",
-          "url": "https://www.afa.com.ar/es/posts/argentina-cayo-ante-australia-en-su-debut-en-el-mundial-sub-17"
-        },
-        {
-          "name": "Televisión.com.ar · cobertura argentina del Mundial Sub-17",
-          "url": "https://television.com.ar/noticias/tv-paga/mundial-sub-17-2026-donde-ver-a-la-seleccion-argentina-y-como-sera-la-cobertura-de-tyc-sports-y-dsports/"
-        }
-      ],
-      "verifiedAt": "2026-11-20T10:00:00Z"
-    },
-    {
-      "id": "football-ucl-2026-11-25-sabah-barcelona",
-      "sport": "Fútbol",
-      "competition": "UEFA Champions League",
-      "title": "Sabah vs. Barcelona",
-      "date": "2026-11-25",
-      "time": "14:45",
-      "timeType": "event",
-      "channels": [
-        "Disney+ Premium (ESPN)"
-      ],
-      "broadcastStatus": "confirmed",
-      "local": false,
-      "national": false,
-      "note": "Transmisión desde 14:30.",
-      "sources": [
-        {
-          "name": "UEFA · calendario completo de fase liga",
-          "url": "https://www.uefa.com/uefachampionsleague/news/02a8-2174c9e9019d-f909a77bd77a-1000--2026-27-champions-league-all-the-league-phase-fixtures-a/"
-        },
-        {
-          "name": "ESPN Press Room Argentina · programación 20–27/11",
-          "url": "https://latinamerica.espnpressroom.com/press-releases/2026/11/programacion-destacada-del-20-al-27-de-noviembre/"
-        }
-      ],
-      "verifiedAt": "2026-11-20T10:00:00Z"
-    },
-    {
-      "id": "football-ucl-2026-11-25-slavia-villarreal",
-      "sport": "Fútbol",
-      "competition": "UEFA Champions League",
-      "title": "Slavia Praha vs. Villarreal",
-      "date": "2026-11-25",
-      "time": "14:45",
-      "timeType": "event",
-      "channels": [
-        "ESPN2",
-        "Disney+ Premium"
-      ],
-      "broadcastStatus": "confirmed",
-      "local": false,
-      "national": false,
-      "note": "Transmisión desde 14:30.",
-      "sources": [
-        {
-          "name": "UEFA · calendario completo de fase liga",
-          "url": "https://www.uefa.com/uefachampionsleague/news/02a8-2174c9e9019d-f909a77bd77a-1000--2026-27-champions-league-all-the-league-phase-fixtures-a/"
-        },
-        {
-          "name": "ESPN Press Room Argentina · programación 20–27/11",
-          "url": "https://latinamerica.espnpressroom.com/press-releases/2026/11/programacion-destacada-del-20-al-27-de-noviembre/"
-        }
-      ],
-      "verifiedAt": "2026-11-20T10:00:00Z"
-    },
-    {
-      "id": "football-ucl-2026-11-25-atletico-viking",
-      "sport": "Fútbol",
-      "competition": "UEFA Champions League",
-      "title": "Atlético de Madrid vs. Viking",
-      "date": "2026-11-25",
-      "time": "17:00",
-      "timeType": "event",
-      "channels": [
-        "ESPN",
-        "Disney+ Premium"
-      ],
-      "broadcastStatus": "confirmed",
-      "local": false,
-      "national": false,
-      "note": "Transmisión desde 16:40.",
-      "sources": [
-        {
-          "name": "UEFA · calendario completo de fase liga",
-          "url": "https://www.uefa.com/uefachampionsleague/news/02a8-2174c9e9019d-f909a77bd77a-1000--2026-27-champions-league-all-the-league-phase-fixtures-a/"
-        },
-        {
-          "name": "ESPN Press Room Argentina · programación 20–27/11",
-          "url": "https://latinamerica.espnpressroom.com/press-releases/2026/11/programacion-destacada-del-20-al-27-de-noviembre/"
-        }
-      ],
-      "verifiedAt": "2026-11-20T10:00:00Z"
-    },
-    {
-      "id": "football-ucl-2026-11-25-brugge-liverpool",
-      "sport": "Fútbol",
-      "competition": "UEFA Champions League",
-      "title": "Club Brugge vs. Liverpool",
-      "date": "2026-11-25",
-      "time": "17:00",
-      "timeType": "event",
-      "channels": [
-        "Disney+ Premium (ESPN)"
-      ],
-      "broadcastStatus": "confirmed",
-      "local": false,
-      "national": false,
-      "note": "Transmisión desde 16:40.",
-      "sources": [
-        {
-          "name": "UEFA · calendario completo de fase liga",
-          "url": "https://www.uefa.com/uefachampionsleague/news/02a8-2174c9e9019d-f909a77bd77a-1000--2026-27-champions-league-all-the-league-phase-fixtures-a/"
-        },
-        {
-          "name": "ESPN Press Room Argentina · programación 20–27/11",
-          "url": "https://latinamerica.espnpressroom.com/press-releases/2026/11/programacion-destacada-del-20-al-27-de-noviembre/"
-        }
-      ],
-      "verifiedAt": "2026-11-20T10:00:00Z"
-    },
-    {
-      "id": "football-ucl-2026-11-25-inter-stuttgart",
-      "sport": "Fútbol",
-      "competition": "UEFA Champions League",
-      "title": "Inter vs. Stuttgart",
-      "date": "2026-11-25",
-      "time": "17:00",
-      "timeType": "event",
-      "channels": [
-        "ESPN4",
-        "Disney+ Premium"
-      ],
-      "broadcastStatus": "confirmed",
-      "local": false,
-      "national": false,
-      "note": "Transmisión desde 16:40.",
-      "sources": [
-        {
-          "name": "UEFA · calendario completo de fase liga",
-          "url": "https://www.uefa.com/uefachampionsleague/news/02a8-2174c9e9019d-f909a77bd77a-1000--2026-27-champions-league-all-the-league-phase-fixtures-a/"
-        },
-        {
-          "name": "ESPN Press Room Argentina · programación 20–27/11",
-          "url": "https://latinamerica.espnpressroom.com/press-releases/2026/11/programacion-destacada-del-20-al-27-de-noviembre/"
-        }
-      ],
-      "verifiedAt": "2026-11-20T10:00:00Z"
-    },
-    {
-      "id": "football-ucl-2026-11-25-lille-bayern",
-      "sport": "Fútbol",
-      "competition": "UEFA Champions League",
-      "title": "Lille vs. Bayern München",
-      "date": "2026-11-25",
-      "time": "17:00",
-      "timeType": "event",
-      "channels": [
-        "ESPN3",
-        "Disney+ Premium"
-      ],
-      "broadcastStatus": "confirmed",
-      "local": false,
-      "national": false,
-      "note": "Transmisión desde 16:40.",
-      "sources": [
-        {
-          "name": "UEFA · calendario completo de fase liga",
-          "url": "https://www.uefa.com/uefachampionsleague/news/02a8-2174c9e9019d-f909a77bd77a-1000--2026-27-champions-league-all-the-league-phase-fixtures-a/"
-        },
-        {
-          "name": "ESPN Press Room Argentina · programación 20–27/11",
-          "url": "https://latinamerica.espnpressroom.com/press-releases/2026/11/programacion-destacada-del-20-al-27-de-noviembre/"
-        }
-      ],
-      "verifiedAt": "2026-11-20T10:00:00Z"
-    },
-    {
-      "id": "football-ucl-2026-11-25-psg-roma",
-      "sport": "Fútbol",
-      "competition": "UEFA Champions League",
-      "title": "Paris Saint-Germain vs. Roma",
-      "date": "2026-11-25",
-      "time": "17:00",
-      "timeType": "event",
-      "channels": [
-        "ESPN2",
-        "Disney+ Premium"
-      ],
-      "broadcastStatus": "confirmed",
-      "local": false,
-      "national": false,
-      "note": "Transmisión desde 16:40.",
-      "sources": [
-        {
-          "name": "UEFA · calendario completo de fase liga",
-          "url": "https://www.uefa.com/uefachampionsleague/news/02a8-2174c9e9019d-f909a77bd77a-1000--2026-27-champions-league-all-the-league-phase-fixtures-a/"
-        },
-        {
-          "name": "ESPN Press Room Argentina · programación 20–27/11",
-          "url": "https://latinamerica.espnpressroom.com/press-releases/2026/11/programacion-destacada-del-20-al-27-de-noviembre/"
-        }
-      ],
-      "verifiedAt": "2026-11-20T10:00:00Z"
-    },
-    {
-      "id": "football-ucl-2026-11-25-shakhtar-fenerbahce",
-      "sport": "Fútbol",
-      "competition": "UEFA Champions League",
-      "title": "Shakhtar Donetsk vs. Fenerbahçe",
-      "date": "2026-11-25",
-      "time": "17:00",
-      "timeType": "event",
-      "channels": [
-        "Disney+ Premium (ESPN)"
-      ],
-      "broadcastStatus": "confirmed",
-      "local": false,
-      "national": false,
-      "note": "Transmisión desde 16:40.",
-      "sources": [
-        {
-          "name": "UEFA · calendario completo de fase liga",
-          "url": "https://www.uefa.com/uefachampionsleague/news/02a8-2174c9e9019d-f909a77bd77a-1000--2026-27-champions-league-all-the-league-phase-fixtures-a/"
-        },
-        {
-          "name": "ESPN Press Room Argentina · programación 20–27/11",
-          "url": "https://latinamerica.espnpressroom.com/press-releases/2026/11/programacion-destacada-del-20-al-27-de-noviembre/"
-        }
-      ],
-      "verifiedAt": "2026-11-20T10:00:00Z"
-    },
-    {
-      "id": "football-ucl-2026-11-25-sporting-manchester-united",
-      "sport": "Fútbol",
-      "competition": "UEFA Champions League",
-      "title": "Sporting CP vs. Manchester United",
-      "date": "2026-11-25",
-      "time": "17:00",
-      "timeType": "event",
-      "channels": [
-        "Disney+ Premium (ESPN)"
-      ],
-      "broadcastStatus": "confirmed",
-      "local": false,
-      "national": false,
-      "note": "Transmisión desde 16:40.",
-      "sources": [
-        {
-          "name": "UEFA · calendario completo de fase liga",
-          "url": "https://www.uefa.com/uefachampionsleague/news/02a8-2174c9e9019d-f909a77bd77a-1000--2026-27-champions-league-all-the-league-phase-fixtures-a/"
-        },
-        {
-          "name": "ESPN Press Room Argentina · programación 20–27/11",
-          "url": "https://latinamerica.espnpressroom.com/press-releases/2026/11/programacion-destacada-del-20-al-27-de-noviembre/"
-        }
-      ],
-      "verifiedAt": "2026-11-20T10:00:00Z"
-    },
-    {
-      "id": "premier-padel-mexico-2026-11-25-augsburger-lebron",
-      "sport": "Pádel",
-      "competition": "Premier Padel · Mexico Major",
-      "title": "Augsburger / Lebrón vs. Gala / Rubini",
-      "date": "2026-11-25",
-      "time": "18:00",
-      "timeType": "event",
-      "channels": [],
-      "broadcastStatus": "pending",
-      "local": false,
-      "national": false,
-      "venue": "Arena GNP Seguros",
-      "city": "Acapulco, México",
-      "venueStatus": "confirmed",
-      "note": "Segunda ronda; inicio confirmado. Señal argentina del cruce pendiente.",
-      "sources": [
-        {
-          "name": "FIP · orden de juego Mexico Major 25/11",
-          "url": "https://www.padelfip.com/wp-content/uploads/2025/12/ORDER-OF-PLAY-WEDNESDAY-25-NOVEMBER-2026-3.pdf"
-        }
-      ],
-      "verifiedAt": "2026-11-25T10:00:36Z"
-    },
-    {
-      "id": "premier-padel-mexico-2026-11-25-stupaczuk-sanz",
-      "sport": "Pádel",
-      "competition": "Premier Padel · Mexico Major",
-      "title": "Stupaczuk / Sanz vs. Aguirre / Lijó",
-      "date": "2026-11-25",
-      "time": "18:00",
-      "timeType": "event",
-      "channels": [],
-      "broadcastStatus": "pending",
-      "local": false,
-      "national": false,
-      "venue": "Arena GNP Seguros",
-      "city": "Acapulco, México",
-      "venueStatus": "confirmed",
-      "note": "Segunda ronda; inicio confirmado. Señal argentina del cruce pendiente.",
-      "sources": [
-        {
-          "name": "FIP · orden de juego Mexico Major 25/11",
-          "url": "https://www.padelfip.com/wp-content/uploads/2025/12/ORDER-OF-PLAY-WEDNESDAY-25-NOVEMBER-2026-3.pdf"
-        }
-      ],
-      "verifiedAt": "2026-11-25T10:00:36Z"
-    },
-    {
-      "id": "premier-padel-mexico-2026-11-25-tapia-coello",
-      "sport": "Pádel",
-      "competition": "Premier Padel · Mexico Major",
-      "title": "Tapia / Coello vs. Quílez / Mouriño",
-      "date": "2026-11-25",
-      "time": "18:00",
-      "timeType": "event",
-      "channels": [],
-      "broadcastStatus": "pending",
-      "local": false,
-      "national": false,
-      "venue": "Arena GNP Seguros",
-      "city": "Acapulco, México",
-      "venueStatus": "confirmed",
-      "note": "Segunda ronda; inicio confirmado. Señal argentina del cruce pendiente.",
-      "sources": [
-        {
-          "name": "FIP · orden de juego Mexico Major 25/11",
-          "url": "https://www.padelfip.com/wp-content/uploads/2025/12/ORDER-OF-PLAY-WEDNESDAY-25-NOVEMBER-2026-3.pdf"
-        }
-      ],
-      "verifiedAt": "2026-11-25T10:00:36Z"
-    },
-    {
-      "id": "liga-profesional-2026-octavos-2026-11-25-boca-independiente-rivadavia",
-      "sport": "Fútbol",
-      "competition": "Liga Profesional",
-      "title": "Boca Juniors vs. Independiente Rivadavia · Octavos",
-      "date": "2026-11-25",
-      "time": "21:00",
-      "timeType": "event",
-      "channels": [
-        "ESPN Premium"
-      ],
-      "broadcastStatus": "confirmed",
-      "local": false,
-      "national": false,
-      "note": "Octavos a partido único.",
-      "sources": [
-        {
-          "name": "Liga Profesional · octavos de final",
-          "url": "https://www.ligaprofesional.ar/notas/temporada-2026/2026/11/11/programacion-de-los-octavos-de-final/"
-        }
-      ],
-      "verifiedAt": "2026-11-12T10:00:43Z"
-    },
-    {
       "id": "premier-padel-mexico-2026-11-26-josemaria-gonzalez",
       "sport": "Pádel",
       "competition": "Premier Padel · Mexico Major",
@@ -5122,10 +4749,62 @@
         }
       ],
       "verifiedAt": "2026-12-02T10:09:40Z"
+    },
+    {
+      "id": "carabao-cup-2026-12-16-crystal-palace-sunderland",
+      "sport": "Fútbol",
+      "competition": "Carabao Cup",
+      "title": "Crystal Palace vs. Sunderland",
+      "date": "2026-12-16",
+      "time": "16:30",
+      "timeType": "event",
+      "channels": [],
+      "broadcastStatus": "pending",
+      "local": false,
+      "national": false,
+      "venueStatus": "pending",
+      "note": "Cuartos de final; TV argentina y estadio pendientes.",
+      "sources": [
+        {
+          "name": "EFL · programación de cuartos de final",
+          "url": "https://www.efl.com/news/2026/november/04/carabao-cup-quarter-final-schedule-confirmed/"
+        },
+        {
+          "name": "EFL · fixture oficial de Carabao Cup",
+          "url": "https://www.efl.com/competitions/carabao-cup/"
+        }
+      ],
+      "verifiedAt": "2026-12-03T10:08:02Z"
+    },
+    {
+      "id": "carabao-cup-2026-12-16-liverpool-bournemouth",
+      "sport": "Fútbol",
+      "competition": "Carabao Cup",
+      "title": "Liverpool vs. Bournemouth",
+      "date": "2026-12-16",
+      "time": "17:00",
+      "timeType": "event",
+      "channels": [],
+      "broadcastStatus": "pending",
+      "local": false,
+      "national": false,
+      "venueStatus": "pending",
+      "note": "Cuartos de final; TV argentina y estadio pendientes.",
+      "sources": [
+        {
+          "name": "EFL · programación de cuartos de final",
+          "url": "https://www.efl.com/news/2026/november/04/carabao-cup-quarter-final-schedule-confirmed/"
+        },
+        {
+          "name": "EFL · fixture oficial de Carabao Cup",
+          "url": "https://www.efl.com/competitions/carabao-cup/"
+        }
+      ],
+      "verifiedAt": "2026-12-03T10:08:02Z"
     }
   ],
-  "updatedAt": "2026-12-02T10:09:40Z",
-  "coverageThrough": "2026-12-15",
+  "updatedAt": "2026-12-03T10:08:02Z",
+  "coverageThrough": "2026-12-16",
   "warnings": [
     "ESPN Argentina no publicó una grilla posterior al 27/11; emisiones no confirmadas siguen pendientes.",
     "F1 Abu Dhabi: horarios oficiales hasta el 6/12 confirmados; TV argentina pendiente.",
@@ -5136,7 +4815,7 @@
   ],
   "padelTopPairs": {
     "rankingDate": "2026-11-30",
-    "verifiedAt": "2026-12-02T10:09:40Z",
+    "verifiedAt": "2026-12-03T10:08:02Z",
     "sources": [
       {
         "name": "FIP · ranking mundial individual 30/11",
