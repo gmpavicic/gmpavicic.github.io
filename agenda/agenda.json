@@ -1,229 +1,6 @@
 {
   "events": [
     {
-      "id": "premier-padel-mexico-2026-11-26-josemaria-gonzalez",
-      "sport": "Pádel",
-      "competition": "Premier Padel · Mexico Major",
-      "title": "Josemaría / González vs. Rodríguez / Dal Pozzo",
-      "date": "2026-11-26",
-      "time": "19:00",
-      "timeType": "event",
-      "channels": [],
-      "broadcastStatus": "pending",
-      "local": false,
-      "national": false,
-      "venue": "Arena GNP Seguros",
-      "city": "Acapulco, México",
-      "venueStatus": "confirmed",
-      "note": "Octavos; inicio confirmado. Señal argentina pendiente.",
-      "sources": [
-        {
-          "name": "FIP · orden de juego Mexico Major 26/11",
-          "url": "https://www.padelfip.com/wp-content/uploads/2025/12/ORDER-OF-PLAY-THURSDAY-26-NOVEMBER-2026-2.pdf"
-        },
-        {
-          "name": "FIP · resultados y previa del 26/11",
-          "url": "https://www.padelfip.com/2026/11/day3-sanz-navarro-di-nenno-and-guerrero-victory-secures-their-place-at-the-finals-upsets-by-valenzuela-gil-and-sintes-zamora/"
-        }
-      ],
-      "verifiedAt": "2026-11-26T09:58:53Z"
-    },
-    {
-      "id": "premier-padel-mexico-2026-11-26-sanchez-ustero",
-      "sport": "Pádel",
-      "competition": "Premier Padel · Mexico Major",
-      "title": "Sánchez / Ustero vs. Virseda / Fassio",
-      "date": "2026-11-26",
-      "time": "19:00",
-      "timeType": "event",
-      "channels": [],
-      "broadcastStatus": "pending",
-      "local": false,
-      "national": false,
-      "venue": "Arena GNP Seguros",
-      "city": "Acapulco, México",
-      "venueStatus": "confirmed",
-      "note": "Octavos; inicio confirmado. Señal argentina pendiente.",
-      "sources": [
-        {
-          "name": "FIP · orden de juego Mexico Major 26/11",
-          "url": "https://www.padelfip.com/wp-content/uploads/2025/12/ORDER-OF-PLAY-THURSDAY-26-NOVEMBER-2026-2.pdf"
-        },
-        {
-          "name": "FIP · resultados y previa del 26/11",
-          "url": "https://www.padelfip.com/2026/11/day3-sanz-navarro-di-nenno-and-guerrero-victory-secures-their-place-at-the-finals-upsets-by-valenzuela-gil-and-sintes-zamora/"
-        }
-      ],
-      "verifiedAt": "2026-11-26T09:58:53Z"
-    },
-    {
-      "id": "60c3efdf3998f6ea",
-      "sport": "Básquet",
-      "competition": "Clasificatorios FIBA 2027",
-      "title": "Argentina vs. Bahamas",
-      "date": "2026-11-26",
-      "time": "21:40",
-      "timeType": "event",
-      "channels": [
-        "TyC Sports",
-        "DSports"
-      ],
-      "broadcastStatus": "confirmed",
-      "local": false,
-      "national": true,
-      "venue": "Espacio DAM",
-      "city": "Zárate",
-      "venueStatus": "confirmed",
-      "note": "Horario, sede y TV argentina confirmados por la CAB.",
-      "sources": [
-        {
-          "name": "CAB · Quinta Ventana y TV",
-          "url": "https://argentina.basketball/portada/noticia/36333/rumbo-a-qatar-2027-la-preseleccion-para-los-partidos-ante-bahamas-y-canada-en-zarate"
-        }
-      ],
-      "verifiedAt": "2026-11-18T10:02:06Z"
-    },
-    {
-      "id": "premier-padel-mexico-2026-11-26-brea-triay",
-      "sport": "Pádel",
-      "competition": "Premier Padel · Mexico Major",
-      "title": "Brea / Triay vs. Velasco / Eugenio",
-      "date": "2026-11-26",
-      "time": "22:00",
-      "timeType": "event",
-      "channels": [],
-      "broadcastStatus": "pending",
-      "local": false,
-      "national": false,
-      "venue": "Arena GNP Seguros",
-      "city": "Acapulco, México",
-      "venueStatus": "confirmed",
-      "note": "Octavos; no antes de las 22:00. Señal argentina pendiente.",
-      "sources": [
-        {
-          "name": "FIP · orden de juego Mexico Major 26/11",
-          "url": "https://www.padelfip.com/wp-content/uploads/2025/12/ORDER-OF-PLAY-THURSDAY-26-NOVEMBER-2026-2.pdf"
-        },
-        {
-          "name": "FIP · resultados y previa del 26/11",
-          "url": "https://www.padelfip.com/2026/11/day3-sanz-navarro-di-nenno-and-guerrero-victory-secures-their-place-at-the-finals-upsets-by-valenzuela-gil-and-sintes-zamora/"
-        }
-      ],
-      "verifiedAt": "2026-11-26T09:58:53Z"
-    },
-    {
-      "id": "premier-padel-mexico-2026-11-26-augsburger-lebron",
-      "sport": "Pádel",
-      "competition": "Premier Padel · Mexico Major",
-      "title": "Augsburger / Lebrón vs. Sánchez / Gutiérrez",
-      "date": "2026-11-26",
-      "time": null,
-      "timeType": "pending",
-      "channels": [],
-      "broadcastStatus": "pending",
-      "local": false,
-      "national": false,
-      "venue": "Arena GNP Seguros",
-      "city": "Acapulco, México",
-      "venueStatus": "confirmed",
-      "note": "Octavos; a continuación del partido previo. Hora y señal argentina pendientes.",
-      "sources": [
-        {
-          "name": "FIP · orden de juego Mexico Major 26/11",
-          "url": "https://www.padelfip.com/wp-content/uploads/2025/12/ORDER-OF-PLAY-THURSDAY-26-NOVEMBER-2026-2.pdf"
-        },
-        {
-          "name": "FIP · resultados y previa del 26/11",
-          "url": "https://www.padelfip.com/2026/11/day3-sanz-navarro-di-nenno-and-guerrero-victory-secures-their-place-at-the-finals-upsets-by-valenzuela-gil-and-sintes-zamora/"
-        }
-      ],
-      "verifiedAt": "2026-11-26T09:58:53Z"
-    },
-    {
-      "id": "premier-padel-mexico-2026-11-26-calvo-fernandez",
-      "sport": "Pádel",
-      "competition": "Premier Padel · Mexico Major",
-      "title": "Calvo / Fernández vs. Rufo / Iglesias",
-      "date": "2026-11-26",
-      "time": null,
-      "timeType": "pending",
-      "channels": [],
-      "broadcastStatus": "pending",
-      "local": false,
-      "national": false,
-      "venue": "Arena GNP Seguros",
-      "city": "Acapulco, México",
-      "venueStatus": "confirmed",
-      "note": "Octavos; a continuación del partido previo. Hora y señal argentina pendientes.",
-      "sources": [
-        {
-          "name": "FIP · orden de juego Mexico Major 26/11",
-          "url": "https://www.padelfip.com/wp-content/uploads/2025/12/ORDER-OF-PLAY-THURSDAY-26-NOVEMBER-2026-2.pdf"
-        },
-        {
-          "name": "FIP · resultados y previa del 26/11",
-          "url": "https://www.padelfip.com/2026/11/day3-sanz-navarro-di-nenno-and-guerrero-victory-secures-their-place-at-the-finals-upsets-by-valenzuela-gil-and-sintes-zamora/"
-        }
-      ],
-      "verifiedAt": "2026-11-26T09:58:53Z"
-    },
-    {
-      "id": "premier-padel-mexico-2026-11-26-stupaczuk-sanz",
-      "sport": "Pádel",
-      "competition": "Premier Padel · Mexico Major",
-      "title": "Stupaczuk / Sanz vs. Alfonso / Libaak",
-      "date": "2026-11-26",
-      "time": null,
-      "timeType": "pending",
-      "channels": [],
-      "broadcastStatus": "pending",
-      "local": false,
-      "national": false,
-      "venue": "Arena GNP Seguros",
-      "city": "Acapulco, México",
-      "venueStatus": "confirmed",
-      "note": "Octavos; a continuación del partido previo. Hora y señal argentina pendientes.",
-      "sources": [
-        {
-          "name": "FIP · orden de juego Mexico Major 26/11",
-          "url": "https://www.padelfip.com/wp-content/uploads/2025/12/ORDER-OF-PLAY-THURSDAY-26-NOVEMBER-2026-2.pdf"
-        },
-        {
-          "name": "FIP · resultados y previa del 26/11",
-          "url": "https://www.padelfip.com/2026/11/day3-sanz-navarro-di-nenno-and-guerrero-victory-secures-their-place-at-the-finals-upsets-by-valenzuela-gil-and-sintes-zamora/"
-        }
-      ],
-      "verifiedAt": "2026-11-26T09:58:53Z"
-    },
-    {
-      "id": "premier-padel-mexico-2026-11-26-tapia-coello",
-      "sport": "Pádel",
-      "competition": "Premier Padel · Mexico Major",
-      "title": "Tapia / Coello vs. Ruiz / García",
-      "date": "2026-11-26",
-      "time": null,
-      "timeType": "pending",
-      "channels": [],
-      "broadcastStatus": "pending",
-      "local": false,
-      "national": false,
-      "venue": "Arena GNP Seguros",
-      "city": "Acapulco, México",
-      "venueStatus": "confirmed",
-      "note": "Octavos; a continuación del partido previo. Hora y señal argentina pendientes.",
-      "sources": [
-        {
-          "name": "FIP · orden de juego Mexico Major 26/11",
-          "url": "https://www.padelfip.com/wp-content/uploads/2025/12/ORDER-OF-PLAY-THURSDAY-26-NOVEMBER-2026-2.pdf"
-        },
-        {
-          "name": "FIP · resultados y previa del 26/11",
-          "url": "https://www.padelfip.com/2026/11/day3-sanz-navarro-di-nenno-and-guerrero-victory-secures-their-place-at-the-finals-upsets-by-valenzuela-gil-and-sintes-zamora/"
-        }
-      ],
-      "verifiedAt": "2026-11-26T09:58:53Z"
-    },
-    {
       "id": "f1-qatar-2026-fp1",
       "sport": "Fórmula 1",
       "competition": "Fórmula 1 · GP de Qatar",
@@ -2372,14 +2149,17 @@
       "broadcastStatus": "pending",
       "local": false,
       "national": false,
+      "venue": "Yas Marina Circuit",
+      "city": "Abu Dhabi, Emiratos Árabes Unidos",
+      "venueStatus": "confirmed",
       "note": "TV argentina pendiente.",
       "sources": [
         {
-          "name": "Formula1.com · timetable oficial de Abu Dhabi",
-          "url": "https://www.formula1.com/en/latest/article/formula-1-etihad-airways-abu-dhabi-grand-prix-2026.5mmDojxBdiltjPgeIxAKOq"
+          "name": "Fórmula 1 · horario oficial de Abu Dhabi",
+          "url": "https://www.formula1.com/en/racing/2026/united-arab-emirates"
         }
       ],
-      "verifiedAt": "2026-11-21T09:56:52Z"
+      "verifiedAt": "2026-12-04T10:01:34Z"
     },
     {
       "id": "f1-abu-dhabi-2026-fp2",
@@ -2393,14 +2173,17 @@
       "broadcastStatus": "pending",
       "local": false,
       "national": false,
+      "venue": "Yas Marina Circuit",
+      "city": "Abu Dhabi, Emiratos Árabes Unidos",
+      "venueStatus": "confirmed",
       "note": "TV argentina pendiente.",
       "sources": [
         {
-          "name": "Formula1.com · timetable oficial de Abu Dhabi",
-          "url": "https://www.formula1.com/en/latest/article/formula-1-etihad-airways-abu-dhabi-grand-prix-2026.5mmDojxBdiltjPgeIxAKOq"
+          "name": "Fórmula 1 · horario oficial de Abu Dhabi",
+          "url": "https://www.formula1.com/en/racing/2026/united-arab-emirates"
         }
       ],
-      "verifiedAt": "2026-11-21T09:56:52Z"
+      "verifiedAt": "2026-12-04T10:01:34Z"
     },
     {
       "id": "bundesliga-2026-12-04-bayern-paderborn",
@@ -2514,7 +2297,7 @@
           "url": "https://www.formula1.com/en/racing/2026/united-arab-emirates"
         }
       ],
-      "verifiedAt": "2026-11-22T10:01:19Z"
+      "verifiedAt": "2026-12-04T10:01:34Z"
     },
     {
       "id": "los-pumas-7s-cape-town-2026-espana",
@@ -2629,7 +2412,7 @@
           "url": "https://www.formula1.com/en/racing/2026/united-arab-emirates"
         }
       ],
-      "verifiedAt": "2026-11-22T10:01:19Z"
+      "verifiedAt": "2026-12-04T10:01:34Z"
     },
     {
       "id": "laliga-2026-12-05-rayo-levante",
@@ -3101,14 +2884,28 @@
       "venue": "Yas Marina Circuit",
       "city": "Abu Dhabi, Emiratos Árabes Unidos",
       "venueStatus": "confirmed",
-      "note": "Carrera a 58 vueltas; TV argentina y lista oficial pendientes.",
+      "note": "58 vueltas; TV argentina pendiente. Grilla de Colapinto aún no publicada.",
       "sources": [
         {
           "name": "Fórmula 1 · horario oficial de Abu Dhabi",
           "url": "https://www.formula1.com/en/racing/2026/united-arab-emirates"
+        },
+        {
+          "name": "FIA · lista oficial de inscriptos de Abu Dhabi",
+          "url": "https://www.fia.com/system/files/decision-document/2026_abu_dhabi_grand_prix_-_entry_list.pdf"
         }
       ],
-      "verifiedAt": "2026-11-23T09:57:24Z"
+      "verifiedAt": "2026-12-04T10:01:34Z",
+      "f1Grid": {
+        "driver": "Franco Colapinto",
+        "startingPosition": null,
+        "status": "pending",
+        "source": {
+          "name": "FIA · lista oficial de inscriptos de Abu Dhabi",
+          "url": "https://www.fia.com/system/files/decision-document/2026_abu_dhabi_grand_prix_-_entry_list.pdf"
+        },
+        "verifiedAt": "2026-12-04T10:01:34Z"
+      }
     },
     {
       "id": "premier-league-2026-12-06-everton-fulham",
@@ -3839,6 +3636,96 @@
       "verifiedAt": "2026-11-26T09:58:53Z"
     },
     {
+      "id": "premier-padel-finals-2026-12-10-josemaria-gonzalez-alonso-guinart",
+      "sport": "Pádel",
+      "competition": "Premier Padel · Finals Barcelona",
+      "title": "Josemaría / González vs. Alonso / Guinart",
+      "date": "2026-12-10",
+      "time": "09:00",
+      "timeType": "event",
+      "channels": [
+        "Red Bull TV"
+      ],
+      "broadcastStatus": "confirmed",
+      "local": false,
+      "national": false,
+      "venue": "Palau Sant Jordi",
+      "city": "Barcelona, España",
+      "venueStatus": "confirmed",
+      "note": "Cuartos de final femeninos.",
+      "sources": [
+        {
+          "name": "FIP · orden de juego del jueves 10/12",
+          "url": "https://www.padelfip.com/wp-content/uploads/2025/12/ORDER-OF-PLAY-THURSDAY-10-DECEMBER-2026.pdf"
+        },
+        {
+          "name": "FIP · cuadro y cobertura de las Finals",
+          "url": "https://www.padelfip.com/2026/12/the-draws-triay-salazar-to-make-their-debut-against-ortega-araujo-coello-tapia-face-di-nenno-and-navarro/"
+        }
+      ],
+      "verifiedAt": "2026-12-04T10:01:34Z"
+    },
+    {
+      "id": "premier-padel-finals-2026-12-10-araujo-ortega-triay-salazar",
+      "sport": "Pádel",
+      "competition": "Premier Padel · Finals Barcelona",
+      "title": "Araujo / Ortega vs. Triay / Salazar",
+      "date": "2026-12-10",
+      "time": "13:00",
+      "timeType": "event",
+      "channels": [
+        "Red Bull TV"
+      ],
+      "broadcastStatus": "confirmed",
+      "local": false,
+      "national": false,
+      "venue": "Palau Sant Jordi",
+      "city": "Barcelona, España",
+      "venueStatus": "confirmed",
+      "note": "Cuartos de final femeninos; no antes de las 13:00.",
+      "sources": [
+        {
+          "name": "FIP · orden de juego del jueves 10/12",
+          "url": "https://www.padelfip.com/wp-content/uploads/2025/12/ORDER-OF-PLAY-THURSDAY-10-DECEMBER-2026.pdf"
+        },
+        {
+          "name": "FIP · cuadro y cobertura de las Finals",
+          "url": "https://www.padelfip.com/2026/12/the-draws-triay-salazar-to-make-their-debut-against-ortega-araujo-coello-tapia-face-di-nenno-and-navarro/"
+        }
+      ],
+      "verifiedAt": "2026-12-04T10:01:34Z"
+    },
+    {
+      "id": "premier-padel-finals-2026-12-10-guerrero-yanguas-stupaczuk-sanz",
+      "sport": "Pádel",
+      "competition": "Premier Padel · Finals Barcelona",
+      "title": "Guerrero / Yanguas vs. Stupaczuk / Sanz",
+      "date": "2026-12-10",
+      "time": null,
+      "timeType": "pending",
+      "channels": [
+        "Red Bull TV"
+      ],
+      "broadcastStatus": "confirmed",
+      "local": false,
+      "national": false,
+      "venue": "Palau Sant Jordi",
+      "city": "Barcelona, España",
+      "venueStatus": "confirmed",
+      "note": "Cuartos masculinos; a continuación del partido previo.",
+      "sources": [
+        {
+          "name": "FIP · orden de juego del jueves 10/12",
+          "url": "https://www.padelfip.com/wp-content/uploads/2025/12/ORDER-OF-PLAY-THURSDAY-10-DECEMBER-2026.pdf"
+        },
+        {
+          "name": "FIP · cuadro y cobertura de las Finals",
+          "url": "https://www.padelfip.com/2026/12/the-draws-triay-salazar-to-make-their-debut-against-ortega-araujo-coello-tapia-face-di-nenno-and-navarro/"
+        }
+      ],
+      "verifiedAt": "2026-12-04T10:01:34Z"
+    },
+    {
       "id": "pga-tour-q-school-2026",
       "sport": "Golf",
       "competition": "PGA Tour · Q-School",
@@ -3862,6 +3749,96 @@
         }
       ],
       "verifiedAt": "2026-11-28T10:04:17Z"
+    },
+    {
+      "id": "premier-padel-finals-2026-12-10-tapia-coello-navarro-di-nenno",
+      "sport": "Pádel",
+      "competition": "Premier Padel · Finals Barcelona",
+      "title": "Tapia / Coello vs. Navarro / Di Nenno",
+      "date": "2026-12-10",
+      "time": null,
+      "timeType": "pending",
+      "channels": [
+        "Red Bull TV"
+      ],
+      "broadcastStatus": "confirmed",
+      "local": false,
+      "national": false,
+      "venue": "Palau Sant Jordi",
+      "city": "Barcelona, España",
+      "venueStatus": "confirmed",
+      "note": "Cuartos masculinos; a continuación del partido previo.",
+      "sources": [
+        {
+          "name": "FIP · orden de juego del jueves 10/12",
+          "url": "https://www.padelfip.com/wp-content/uploads/2025/12/ORDER-OF-PLAY-THURSDAY-10-DECEMBER-2026.pdf"
+        },
+        {
+          "name": "FIP · cuadro y cobertura de las Finals",
+          "url": "https://www.padelfip.com/2026/12/the-draws-triay-salazar-to-make-their-debut-against-ortega-araujo-coello-tapia-face-di-nenno-and-navarro/"
+        }
+      ],
+      "verifiedAt": "2026-12-04T10:01:34Z"
+    },
+    {
+      "id": "premier-padel-finals-2026-12-11-icardo-jensen-sanchez-ustero",
+      "sport": "Pádel",
+      "competition": "Premier Padel · Finals Barcelona",
+      "title": "Icardo / Jensen vs. Sánchez / Ustero",
+      "date": "2026-12-11",
+      "time": "09:00",
+      "timeType": "event",
+      "channels": [
+        "Red Bull TV"
+      ],
+      "broadcastStatus": "confirmed",
+      "local": false,
+      "national": false,
+      "venue": "Palau Sant Jordi",
+      "city": "Barcelona, España",
+      "venueStatus": "confirmed",
+      "note": "Cuartos de final femeninos.",
+      "sources": [
+        {
+          "name": "FIP · orden de juego del viernes 11/12",
+          "url": "https://www.padelfip.com/wp-content/uploads/2025/12/ORDER-OF-PLAY-FRIDAY-11-DECEMBER-2026.pdf"
+        },
+        {
+          "name": "FIP · cuadro y cobertura de las Finals",
+          "url": "https://www.padelfip.com/2026/12/the-draws-triay-salazar-to-make-their-debut-against-ortega-araujo-coello-tapia-face-di-nenno-and-navarro/"
+        }
+      ],
+      "verifiedAt": "2026-12-04T10:01:34Z"
+    },
+    {
+      "id": "premier-padel-finals-2026-12-11-fernandez-calvo-osoro-virseda",
+      "sport": "Pádel",
+      "competition": "Premier Padel · Finals Barcelona",
+      "title": "Fernández / Calvo vs. Osoro / Virseda",
+      "date": "2026-12-11",
+      "time": "13:00",
+      "timeType": "event",
+      "channels": [
+        "Red Bull TV"
+      ],
+      "broadcastStatus": "confirmed",
+      "local": false,
+      "national": false,
+      "venue": "Palau Sant Jordi",
+      "city": "Barcelona, España",
+      "venueStatus": "confirmed",
+      "note": "Cuartos de final femeninos; no antes de las 13:00.",
+      "sources": [
+        {
+          "name": "FIP · orden de juego del viernes 11/12",
+          "url": "https://www.padelfip.com/wp-content/uploads/2025/12/ORDER-OF-PLAY-FRIDAY-11-DECEMBER-2026.pdf"
+        },
+        {
+          "name": "FIP · cuadro y cobertura de las Finals",
+          "url": "https://www.padelfip.com/2026/12/the-draws-triay-salazar-to-make-their-debut-against-ortega-araujo-coello-tapia-face-di-nenno-and-navarro/"
+        }
+      ],
+      "verifiedAt": "2026-12-04T10:01:34Z"
     },
     {
       "id": "bundesliga-2026-12-11-hamburgo-schalke",
@@ -3908,6 +3885,36 @@
       "verifiedAt": "2026-11-28T10:04:17Z"
     },
     {
+      "id": "premier-padel-finals-2026-12-11-alfonso-libaak-galan-chingotto",
+      "sport": "Pádel",
+      "competition": "Premier Padel · Finals Barcelona",
+      "title": "Alfonso / Libaak vs. Galán / Chingotto",
+      "date": "2026-12-11",
+      "time": null,
+      "timeType": "pending",
+      "channels": [
+        "Red Bull TV"
+      ],
+      "broadcastStatus": "confirmed",
+      "local": false,
+      "national": false,
+      "venue": "Palau Sant Jordi",
+      "city": "Barcelona, España",
+      "venueStatus": "confirmed",
+      "note": "Cuartos masculinos; a continuación del partido previo.",
+      "sources": [
+        {
+          "name": "FIP · orden de juego del viernes 11/12",
+          "url": "https://www.padelfip.com/wp-content/uploads/2025/12/ORDER-OF-PLAY-FRIDAY-11-DECEMBER-2026.pdf"
+        },
+        {
+          "name": "FIP · cuadro y cobertura de las Finals",
+          "url": "https://www.padelfip.com/2026/12/the-draws-triay-salazar-to-make-their-debut-against-ortega-araujo-coello-tapia-face-di-nenno-and-navarro/"
+        }
+      ],
+      "verifiedAt": "2026-12-04T10:01:34Z"
+    },
+    {
       "id": "grant-thornton-invitational-2026",
       "sport": "Golf",
       "competition": "PGA Tour",
@@ -3931,6 +3938,36 @@
         }
       ],
       "verifiedAt": "2026-11-28T10:04:17Z"
+    },
+    {
+      "id": "premier-padel-finals-2026-12-11-lebron-augsburger-arce-tello",
+      "sport": "Pádel",
+      "competition": "Premier Padel · Finals Barcelona",
+      "title": "Lebrón / Augsburger vs. Arce / Tello",
+      "date": "2026-12-11",
+      "time": null,
+      "timeType": "pending",
+      "channels": [
+        "Red Bull TV"
+      ],
+      "broadcastStatus": "confirmed",
+      "local": false,
+      "national": false,
+      "venue": "Palau Sant Jordi",
+      "city": "Barcelona, España",
+      "venueStatus": "confirmed",
+      "note": "Cuartos masculinos; a continuación del partido previo.",
+      "sources": [
+        {
+          "name": "FIP · orden de juego del viernes 11/12",
+          "url": "https://www.padelfip.com/wp-content/uploads/2025/12/ORDER-OF-PLAY-FRIDAY-11-DECEMBER-2026.pdf"
+        },
+        {
+          "name": "FIP · cuadro y cobertura de las Finals",
+          "url": "https://www.padelfip.com/2026/12/the-draws-triay-salazar-to-make-their-debut-against-ortega-araujo-coello-tapia-face-di-nenno-and-navarro/"
+        }
+      ],
+      "verifiedAt": "2026-12-04T10:01:34Z"
     },
     {
       "id": "laliga-2026-12-12-levante-alaves",
@@ -4725,6 +4762,32 @@
       "verifiedAt": "2026-12-01T10:11:49Z"
     },
     {
+      "id": "coppa-italia-2026-12-15-bologna-palermo",
+      "sport": "Fútbol",
+      "competition": "Coppa Italia",
+      "title": "Bologna vs. Palermo · Octavos",
+      "date": "2026-12-15",
+      "time": "17:00",
+      "timeType": "event",
+      "channels": [],
+      "broadcastStatus": "pending",
+      "local": false,
+      "national": false,
+      "venueStatus": "pending",
+      "note": "Octavos; TV argentina y estadio pendientes.",
+      "sources": [
+        {
+          "name": "Lega Serie A · calendario oficial de Coppa Italia",
+          "url": "https://www.legaseriea.it/coppa-italia/calendario-risultati"
+        },
+        {
+          "name": "Lega Serie A · comunicado oficial de octavos",
+          "url": "https://images.legaseriea.it/image/private/fl_attachment/prd/qjnvqhxncduomw2tziqz.pdf"
+        }
+      ],
+      "verifiedAt": "2026-12-04T10:01:34Z"
+    },
+    {
       "id": "carabao-cup-2026-12-15-manchester-city-bradford-city",
       "sport": "Fútbol",
       "competition": "Carabao Cup",
@@ -4801,29 +4864,82 @@
         }
       ],
       "verifiedAt": "2026-12-03T10:08:02Z"
+    },
+    {
+      "id": "coppa-italia-2026-12-16-napoli-fiorentina",
+      "sport": "Fútbol",
+      "competition": "Coppa Italia",
+      "title": "Napoli vs. Fiorentina · Octavos",
+      "date": "2026-12-16",
+      "time": "17:00",
+      "timeType": "event",
+      "channels": [],
+      "broadcastStatus": "pending",
+      "local": false,
+      "national": false,
+      "venueStatus": "pending",
+      "note": "Octavos; TV argentina y estadio pendientes.",
+      "sources": [
+        {
+          "name": "Lega Serie A · calendario oficial de Coppa Italia",
+          "url": "https://www.legaseriea.it/coppa-italia/calendario-risultati"
+        },
+        {
+          "name": "Lega Serie A · comunicado oficial de octavos",
+          "url": "https://images.legaseriea.it/image/private/fl_attachment/prd/qjnvqhxncduomw2tziqz.pdf"
+        }
+      ],
+      "verifiedAt": "2026-12-04T10:01:34Z"
+    },
+    {
+      "id": "carabao-cup-2026-12-17-fleetwood-town-everton",
+      "sport": "Fútbol",
+      "competition": "Carabao Cup",
+      "title": "Fleetwood Town vs. Everton",
+      "date": "2026-12-17",
+      "time": "17:00",
+      "timeType": "event",
+      "channels": [],
+      "broadcastStatus": "pending",
+      "local": false,
+      "national": false,
+      "venueStatus": "pending",
+      "note": "Cuartos de final; TV argentina y estadio pendientes.",
+      "sources": [
+        {
+          "name": "EFL · programación de cuartos de final",
+          "url": "https://www.efl.com/news/2026/november/04/carabao-cup-quarter-final-schedule-confirmed/"
+        },
+        {
+          "name": "EFL · fixture oficial de Carabao Cup",
+          "url": "https://www.efl.com/competitions/carabao-cup/"
+        }
+      ],
+      "verifiedAt": "2026-12-04T10:01:34Z"
     }
   ],
-  "updatedAt": "2026-12-03T10:08:02Z",
-  "coverageThrough": "2026-12-16",
+  "updatedAt": "2026-12-04T10:01:34Z",
+  "coverageThrough": "2026-12-17",
   "warnings": [
     "ESPN Argentina no publicó una grilla posterior al 27/11; emisiones no confirmadas siguen pendientes.",
-    "F1 Abu Dhabi: horarios oficiales hasta el 6/12 confirmados; TV argentina pendiente.",
+    "F1 Abu Dhabi: sesiones e inscriptos confirmados; TV argentina y grilla de carrera pendientes.",
     "Cabalén: no se publicó una nueva fecha confirmada dentro de los próximos 90 días.",
     "Korn Ferry Tour: temporada finalizada; sin torneos dentro de la ventana revisada.",
-    "Premier Padel Finals Barcelona: cuadro y horarios del 10–13/12 todavía pendientes.",
-    "Los Pumas 7s: fase de grupos del 5/12 confirmada; TV argentina pendiente."
+    "Premier Padel Finals: cuartos del 10–11/12 confirmados; semifinales y finales dependen de resultados.",
+    "Los Pumas 7s: fase de grupos del 5/12 confirmada; TV argentina pendiente.",
+    "Copa del Rey: sorteo de 1/16 el 4/12; cruces y horarios del 15–17/12 pendientes."
   ],
   "padelTopPairs": {
     "rankingDate": "2026-11-30",
-    "verifiedAt": "2026-12-03T10:08:02Z",
+    "verifiedAt": "2026-12-04T10:01:34Z",
     "sources": [
       {
         "name": "FIP · ranking mundial individual 30/11",
         "url": "https://www.padelfip.com/fip-rankings/"
       },
       {
-        "name": "FIP · cuadro oficial Mexico Major",
-        "url": "https://www.padelfip.com/events/mexico-major-2026/?tab=Draws"
+        "name": "FIP · cuadro oficial de Premier Padel Finals",
+        "url": "https://www.padelfip.com/events/premier-padel-finals-2026/?tab=Draws"
       }
     ],
     "pairs": [
@@ -4921,30 +5037,6 @@
       {
         "gender": "women",
         "rank": 1,
-        "points": 30920,
-        "players": [
-          {
-            "name": "Gemma Triay Pons",
-            "aliases": [
-              "Triay",
-              "Gemma Triay",
-              "Gemma Triay Pons"
-            ]
-          },
-          {
-            "name": "Delfina Brea Senesi",
-            "aliases": [
-              "Brea",
-              "Delfi Brea",
-              "Delfina Brea",
-              "Delfina Brea Senesi"
-            ]
-          }
-        ]
-      },
-      {
-        "gender": "women",
-        "rank": 2,
         "points": 27260,
         "players": [
           {
@@ -4969,7 +5061,7 @@
       },
       {
         "gender": "women",
-        "rank": 3,
+        "rank": 2,
         "points": 25640,
         "players": [
           {
@@ -4994,7 +5086,7 @@
       },
       {
         "gender": "women",
-        "rank": 4,
+        "rank": 3,
         "points": 21310,
         "players": [
           {
@@ -5012,6 +5104,30 @@
               "Calvo",
               "Martina Calvo",
               "Martina Calvo Santamaria"
+            ]
+          }
+        ]
+      },
+      {
+        "gender": "women",
+        "rank": 4,
+        "points": 18790,
+        "players": [
+          {
+            "name": "Gemma Triay Pons",
+            "aliases": [
+              "Triay",
+              "Gemma Triay",
+              "Gemma Triay Pons"
+            ]
+          },
+          {
+            "name": "Alejandra Salazar Bengoechea",
+            "aliases": [
+              "Salazar",
+              "Ale Salazar",
+              "Alejandra Salazar",
+              "Alejandra Salazar Bengoechea"
             ]
           }
         ]
