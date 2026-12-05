@@ -1,321 +1,6 @@
 {
   "events": [
     {
-      "id": "f1-qatar-2026-fp1",
-      "sport": "Fórmula 1",
-      "competition": "Fórmula 1 · GP de Qatar",
-      "title": "GP de Qatar · Práctica 1",
-      "date": "2026-11-27",
-      "time": "10:30",
-      "timeType": "event",
-      "channels": [
-        "Disney+ Premium (ESPN)"
-      ],
-      "broadcastStatus": "confirmed",
-      "local": false,
-      "national": false,
-      "venue": "Lusail International Circuit",
-      "city": "Lusail, Qatar",
-      "venueStatus": "confirmed",
-      "note": "Transmisión desde 10:25.",
-      "sources": [
-        {
-          "name": "Fórmula 1 · horario oficial de Qatar",
-          "url": "https://www.formula1.com/en/latest/article/formula-1-qatar-airways-qatar-grand-prix-2026.3XJyoYSnpJEcuZovstTdcG"
-        },
-        {
-          "name": "ESPN Press Room Argentina · programación 20–27/11",
-          "url": "https://latinamerica.espnpressroom.com/press-releases/2026/11/programacion-destacada-del-20-al-27-de-noviembre/"
-        }
-      ],
-      "verifiedAt": "2026-11-20T10:00:00Z"
-    },
-    {
-      "id": "f1-qatar-2026-fp2",
-      "sport": "Fórmula 1",
-      "competition": "Fórmula 1 · GP de Qatar",
-      "title": "GP de Qatar · Práctica 2",
-      "date": "2026-11-27",
-      "time": "14:00",
-      "timeType": "event",
-      "channels": [
-        "Disney+ Premium (ESPN)"
-      ],
-      "broadcastStatus": "confirmed",
-      "local": false,
-      "national": false,
-      "venue": "Lusail International Circuit",
-      "city": "Lusail, Qatar",
-      "venueStatus": "confirmed",
-      "note": "Transmisión desde 13:55.",
-      "sources": [
-        {
-          "name": "Fórmula 1 · horario oficial de Qatar",
-          "url": "https://www.formula1.com/en/latest/article/formula-1-qatar-airways-qatar-grand-prix-2026.3XJyoYSnpJEcuZovstTdcG"
-        },
-        {
-          "name": "ESPN Press Room Argentina · programación 20–27/11",
-          "url": "https://latinamerica.espnpressroom.com/press-releases/2026/11/programacion-destacada-del-20-al-27-de-noviembre/"
-        }
-      ],
-      "verifiedAt": "2026-11-20T10:00:00Z"
-    },
-    {
-      "id": "bundesliga-2026-11-27-bremen-monchengladbach",
-      "sport": "Fútbol",
-      "competition": "Bundesliga",
-      "title": "Werder Bremen vs. Borussia Mönchengladbach",
-      "date": "2026-11-27",
-      "time": "16:30",
-      "timeType": "event",
-      "channels": [
-        "Disney+ Premium (ESPN)"
-      ],
-      "broadcastStatus": "confirmed",
-      "local": false,
-      "national": false,
-      "note": "Transmisión desde 16:20.",
-      "sources": [
-        {
-          "name": "Bundesliga · fecha 11 oficial",
-          "url": "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/11"
-        },
-        {
-          "name": "ESPN Press Room Argentina · programación 20–27/11",
-          "url": "https://latinamerica.espnpressroom.com/press-releases/2026/11/programacion-destacada-del-20-al-27-de-noviembre/"
-        }
-      ],
-      "verifiedAt": "2026-11-20T10:00:00Z"
-    },
-    {
-      "id": "serie-a-2026-11-27-venezia-bologna",
-      "sport": "Fútbol",
-      "competition": "Serie A",
-      "title": "Venezia vs. Bologna",
-      "date": "2026-11-27",
-      "time": "16:45",
-      "timeType": "event",
-      "channels": [
-        "ESPN2",
-        "Disney+ Premium"
-      ],
-      "broadcastStatus": "confirmed",
-      "local": false,
-      "national": false,
-      "note": "Transmisión desde 16:30.",
-      "sources": [
-        {
-          "name": "Lega Serie A · calendario oficial de Venezia",
-          "url": "https://en.legaseriea.it/team/venezia/schedule"
-        },
-        {
-          "name": "ESPN Press Room Argentina · programación 20–27/11",
-          "url": "https://latinamerica.espnpressroom.com/press-releases/2026/11/programacion-destacada-del-20-al-27-de-noviembre/"
-        }
-      ],
-      "verifiedAt": "2026-11-20T10:00:00Z"
-    },
-    {
-      "id": "laliga-2026-11-27-levante-racing",
-      "sport": "Fútbol",
-      "competition": "LaLiga",
-      "title": "Levante vs. Racing de Santander",
-      "date": "2026-11-27",
-      "time": "17:00",
-      "timeType": "event",
-      "channels": [
-        "ESPN4",
-        "Disney+ Premium"
-      ],
-      "broadcastStatus": "confirmed",
-      "local": false,
-      "national": false,
-      "note": "Transmisión desde 16:50.",
-      "sources": [
-        {
-          "name": "LALIGA · horarios oficiales de la jornada 14",
-          "url": "https://www.laliga.com/es-US/noticias/horarios-de-la-decimocuarta-jornada-de-laliga-ea-sports-2026-27"
-        },
-        {
-          "name": "ESPN Press Room Argentina · programación 20–27/11",
-          "url": "https://latinamerica.espnpressroom.com/press-releases/2026/11/programacion-destacada-del-20-al-27-de-noviembre/"
-        }
-      ],
-      "verifiedAt": "2026-11-20T10:00:00Z"
-    },
-    {
-      "id": "premier-league-2026-11-27-nottingham-chelsea",
-      "sport": "Fútbol",
-      "competition": "Premier League",
-      "title": "Nottingham Forest vs. Chelsea",
-      "date": "2026-11-27",
-      "time": "17:00",
-      "timeType": "event",
-      "channels": [
-        "ESPN",
-        "Disney+ Premium"
-      ],
-      "broadcastStatus": "confirmed",
-      "local": false,
-      "national": false,
-      "note": "Transmisión desde 16:50.",
-      "sources": [
-        {
-          "name": "Premier League · fixture oficial 2026/27",
-          "url": "https://www.premierleague.com/en/news/4675097/all-380-fixtures-for-season-2026-27"
-        },
-        {
-          "name": "ESPN Press Room Argentina · programación 20–27/11",
-          "url": "https://latinamerica.espnpressroom.com/press-releases/2026/11/programacion-destacada-del-20-al-27-de-noviembre/"
-        }
-      ],
-      "verifiedAt": "2026-11-20T10:00:00Z"
-    },
-    {
-      "id": "premier-padel-mexico-2026-11-27-icardo-jensen-josemaria-gonzalez",
-      "sport": "Pádel",
-      "competition": "Premier Padel · Mexico Major",
-      "title": "Icardo / Jensen vs. Josemaría / González",
-      "date": "2026-11-27",
-      "time": "19:00",
-      "timeType": "event",
-      "channels": [],
-      "broadcastStatus": "pending",
-      "local": false,
-      "national": false,
-      "venue": "Arena GNP Seguros",
-      "city": "Acapulco, México",
-      "venueStatus": "confirmed",
-      "note": "Cuartos; inicio confirmado. Señal argentina pendiente.",
-      "sources": [
-        {
-          "name": "FIP · orden de juego Mexico Major 27/11",
-          "url": "https://www.padelfip.com/wp-content/uploads/2025/12/ORDER-OF-PLAY-FRIDAY-27-NOVEMBER-2026-2.pdf"
-        }
-      ],
-      "verifiedAt": "2026-11-27T10:02:01Z"
-    },
-    {
-      "id": "premier-padel-mexico-2026-11-27-sanchez-ustero-guinart-alonso",
-      "sport": "Pádel",
-      "competition": "Premier Padel · Mexico Major",
-      "title": "Sánchez / Ustero vs. Guinart / Alonso",
-      "date": "2026-11-27",
-      "time": "19:00",
-      "timeType": "event",
-      "channels": [],
-      "broadcastStatus": "pending",
-      "local": false,
-      "national": false,
-      "venue": "Arena GNP Seguros",
-      "city": "Acapulco, México",
-      "venueStatus": "confirmed",
-      "note": "Cuartos; inicio confirmado. Señal argentina pendiente.",
-      "sources": [
-        {
-          "name": "FIP · orden de juego Mexico Major 27/11",
-          "url": "https://www.padelfip.com/wp-content/uploads/2025/12/ORDER-OF-PLAY-FRIDAY-27-NOVEMBER-2026-2.pdf"
-        }
-      ],
-      "verifiedAt": "2026-11-27T10:02:01Z"
-    },
-    {
-      "id": "premier-padel-mexico-2026-11-27-brea-triay-caldera-goenaga",
-      "sport": "Pádel",
-      "competition": "Premier Padel · Mexico Major",
-      "title": "Brea / Triay vs. Caldera / Goenaga",
-      "date": "2026-11-27",
-      "time": "22:00",
-      "timeType": "event",
-      "channels": [],
-      "broadcastStatus": "pending",
-      "local": false,
-      "national": false,
-      "venue": "Arena GNP Seguros",
-      "city": "Acapulco, México",
-      "venueStatus": "confirmed",
-      "note": "Cuartos; no antes de las 22:00. Señal argentina pendiente.",
-      "sources": [
-        {
-          "name": "FIP · orden de juego Mexico Major 27/11",
-          "url": "https://www.padelfip.com/wp-content/uploads/2025/12/ORDER-OF-PLAY-FRIDAY-27-NOVEMBER-2026-2.pdf"
-        }
-      ],
-      "verifiedAt": "2026-11-27T10:02:01Z"
-    },
-    {
-      "id": "premier-padel-mexico-2026-11-27-jofre-esbri-augsburger-lebron",
-      "sport": "Pádel",
-      "competition": "Premier Padel · Mexico Major",
-      "title": "Jofre / Esbrí vs. Augsburger / Lebrón",
-      "date": "2026-11-27",
-      "time": null,
-      "timeType": "pending",
-      "channels": [],
-      "broadcastStatus": "pending",
-      "local": false,
-      "national": false,
-      "venue": "Arena GNP Seguros",
-      "city": "Acapulco, México",
-      "venueStatus": "confirmed",
-      "note": "Cuartos; a continuación del partido previo. Hora y señal argentina pendientes.",
-      "sources": [
-        {
-          "name": "FIP · orden de juego Mexico Major 27/11",
-          "url": "https://www.padelfip.com/wp-content/uploads/2025/12/ORDER-OF-PLAY-FRIDAY-27-NOVEMBER-2026-2.pdf"
-        }
-      ],
-      "verifiedAt": "2026-11-27T10:02:01Z"
-    },
-    {
-      "id": "premier-padel-mexico-2026-11-27-ortega-araujo-calvo-fernandez",
-      "sport": "Pádel",
-      "competition": "Premier Padel · Mexico Major",
-      "title": "Ortega / Araujo vs. Calvo / Fernández",
-      "date": "2026-11-27",
-      "time": null,
-      "timeType": "pending",
-      "channels": [],
-      "broadcastStatus": "pending",
-      "local": false,
-      "national": false,
-      "venue": "Arena GNP Seguros",
-      "city": "Acapulco, México",
-      "venueStatus": "confirmed",
-      "note": "Cuartos; a continuación del partido previo. Hora y señal argentina pendientes.",
-      "sources": [
-        {
-          "name": "FIP · orden de juego Mexico Major 27/11",
-          "url": "https://www.padelfip.com/wp-content/uploads/2025/12/ORDER-OF-PLAY-FRIDAY-27-NOVEMBER-2026-2.pdf"
-        }
-      ],
-      "verifiedAt": "2026-11-27T10:02:01Z"
-    },
-    {
-      "id": "premier-padel-mexico-2026-11-27-tapia-coello-valenzuela-gil",
-      "sport": "Pádel",
-      "competition": "Premier Padel · Mexico Major",
-      "title": "Tapia / Coello vs. Valenzuela / Gil",
-      "date": "2026-11-27",
-      "time": null,
-      "timeType": "pending",
-      "channels": [],
-      "broadcastStatus": "pending",
-      "local": false,
-      "national": false,
-      "venue": "Arena GNP Seguros",
-      "city": "Acapulco, México",
-      "venueStatus": "confirmed",
-      "note": "Cuartos; a continuación del partido previo. Hora y señal argentina pendientes.",
-      "sources": [
-        {
-          "name": "FIP · orden de juego Mexico Major 27/11",
-          "url": "https://www.padelfip.com/wp-content/uploads/2025/12/ORDER-OF-PLAY-FRIDAY-27-NOVEMBER-2026-2.pdf"
-        }
-      ],
-      "verifiedAt": "2026-11-27T10:02:01Z"
-    },
-    {
       "id": "los-pumas-7s-dubai-2026-sudafrica",
       "sport": "Rugby",
       "competition": "SVNS · Selección argentina",
@@ -2307,25 +1992,27 @@
       "date": "2026-12-05",
       "time": "07:52",
       "timeType": "event",
-      "channels": [],
-      "broadcastStatus": "pending",
+      "channels": [
+        "Disney+ Premium (ESPN)"
+      ],
+      "broadcastStatus": "confirmed",
       "local": false,
       "national": true,
       "venue": "DHL Stadium",
       "city": "Ciudad del Cabo, Sudáfrica",
       "venueStatus": "confirmed",
-      "note": "Seven de Ciudad del Cabo · fase de grupos; TV argentina pendiente.",
+      "note": "Seven de Ciudad del Cabo · fase de grupos.",
       "sources": [
         {
-          "name": "SVNS · fixture oficial de Ciudad del Cabo",
-          "url": "https://www.svns.com/en/fixtures-and-results/cape-town/matches"
+          "name": "World Rugby · fixture oficial de Ciudad del Cabo",
+          "url": "https://resources.worldrugby-rims.pulselive.com/worldrugby/document/2026/12/03/774c5300-d52e-4d73-b4ee-3bb8145f5754/HSBC-SVNS-Cape-Town-Tournament-overview-Men-s-.pdf"
         },
         {
-          "name": "Rugby Central · horario y sede",
-          "url": "https://rugbycentral.tv/competition/men-s-sevens-series-2026-27?country=ZA"
+          "name": "DeporTV · horarios y TV en Argentina",
+          "url": "https://deportv.gob.ar/rugby/puesto-dubai-pumas-juegan-seven-ciudad-cabo-partidos-horarios-tv-nid%3A19491"
         }
       ],
-      "verifiedAt": "2026-12-01T10:11:49Z"
+      "verifiedAt": "2026-12-05T10:03:46Z"
     },
     {
       "id": "laliga-2026-12-05-racing-deportivo",
@@ -2548,25 +2235,27 @@
       "date": "2026-12-05",
       "time": "11:35",
       "timeType": "event",
-      "channels": [],
-      "broadcastStatus": "pending",
+      "channels": [
+        "Disney+ Premium (ESPN)"
+      ],
+      "broadcastStatus": "confirmed",
       "local": false,
       "national": true,
       "venue": "DHL Stadium",
       "city": "Ciudad del Cabo, Sudáfrica",
       "venueStatus": "confirmed",
-      "note": "Seven de Ciudad del Cabo · fase de grupos; TV argentina pendiente.",
+      "note": "Seven de Ciudad del Cabo · fase de grupos.",
       "sources": [
         {
-          "name": "SVNS · fixture oficial de Ciudad del Cabo",
-          "url": "https://www.svns.com/en/fixtures-and-results/cape-town/matches"
+          "name": "World Rugby · fixture oficial de Ciudad del Cabo",
+          "url": "https://resources.worldrugby-rims.pulselive.com/worldrugby/document/2026/12/03/774c5300-d52e-4d73-b4ee-3bb8145f5754/HSBC-SVNS-Cape-Town-Tournament-overview-Men-s-.pdf"
         },
         {
-          "name": "Rugby Central · horario y sede",
-          "url": "https://rugbycentral.tv/competition/men-s-sevens-series-2026-27?country=ZA"
+          "name": "DeporTV · horarios y TV en Argentina",
+          "url": "https://deportv.gob.ar/rugby/puesto-dubai-pumas-juegan-seven-ciudad-cabo-partidos-horarios-tv-nid%3A19491"
         }
       ],
-      "verifiedAt": "2026-12-01T10:11:49Z"
+      "verifiedAt": "2026-12-05T10:03:46Z"
     },
     {
       "id": "premier-league-2026-12-05-aston-villa-crystal-palace",
@@ -2744,25 +2433,27 @@
       "date": "2026-12-05",
       "time": "14:54",
       "timeType": "event",
-      "channels": [],
-      "broadcastStatus": "pending",
+      "channels": [
+        "Disney+ Premium (ESPN)"
+      ],
+      "broadcastStatus": "confirmed",
       "local": false,
       "national": true,
       "venue": "DHL Stadium",
       "city": "Ciudad del Cabo, Sudáfrica",
       "venueStatus": "confirmed",
-      "note": "Seven de Ciudad del Cabo · fase de grupos; TV argentina pendiente.",
+      "note": "Seven de Ciudad del Cabo · fase de grupos.",
       "sources": [
         {
-          "name": "SVNS · fixture oficial de Ciudad del Cabo",
-          "url": "https://www.svns.com/en/fixtures-and-results/cape-town/matches"
+          "name": "World Rugby · fixture oficial de Ciudad del Cabo",
+          "url": "https://resources.worldrugby-rims.pulselive.com/worldrugby/document/2026/12/03/774c5300-d52e-4d73-b4ee-3bb8145f5754/HSBC-SVNS-Cape-Town-Tournament-overview-Men-s-.pdf"
         },
         {
-          "name": "Rugby Central · horario y sede",
-          "url": "https://rugbycentral.tv/competition/men-s-sevens-series-2026-27?country=ZA"
+          "name": "DeporTV · horarios y TV en Argentina",
+          "url": "https://deportv.gob.ar/rugby/puesto-dubai-pumas-juegan-seven-ciudad-cabo-partidos-horarios-tv-nid%3A19491"
         }
       ],
-      "verifiedAt": "2026-12-01T10:11:49Z"
+      "verifiedAt": "2026-12-05T10:03:46Z"
     },
     {
       "id": "serie-a-2026-12-05-napoli-lecce",
@@ -2904,7 +2595,7 @@
           "name": "FIA · lista oficial de inscriptos de Abu Dhabi",
           "url": "https://www.fia.com/system/files/decision-document/2026_abu_dhabi_grand_prix_-_entry_list.pdf"
         },
-        "verifiedAt": "2026-12-04T10:01:34Z"
+        "verifiedAt": "2026-12-05T10:03:46Z"
       }
     },
     {
@@ -3634,6 +3325,31 @@
         }
       ],
       "verifiedAt": "2026-11-26T09:58:53Z"
+    },
+    {
+      "id": "next-gen-atp-finals-2026",
+      "sport": "Tenis",
+      "competition": "ATP · Next Gen Finals",
+      "title": "Next Gen ATP Finals",
+      "date": "2026-12-09",
+      "endDate": "2026-12-13",
+      "time": null,
+      "timeType": "pending",
+      "channels": [],
+      "broadcastStatus": "pending",
+      "local": false,
+      "national": false,
+      "venue": "Pala Calafiore",
+      "city": "Reggio Calabria, Italia",
+      "venueStatus": "confirmed",
+      "note": "Sorteo 7/12; cruces y TV argentina pendientes.",
+      "sources": [
+        {
+          "name": "ATP · guía oficial de Next Gen Finals 2026",
+          "url": "https://www.nextgenatpfinals.com/en/news/next-gen-atp-finals-2026-history-draw-schedule"
+        }
+      ],
+      "verifiedAt": "2026-12-05T10:03:46Z"
     },
     {
       "id": "premier-padel-finals-2026-12-10-josemaria-gonzalez-alonso-guinart",
@@ -4762,6 +4478,72 @@
       "verifiedAt": "2026-12-01T10:11:49Z"
     },
     {
+      "id": "copa-del-rey-2026-2026-12-15-europa-malaga",
+      "sport": "Fútbol",
+      "competition": "Copa del Rey",
+      "title": "CE Europa vs. Málaga CF · Dieciseisavos",
+      "date": "2026-12-15",
+      "time": "15:00",
+      "timeType": "event",
+      "channels": [],
+      "broadcastStatus": "pending",
+      "local": false,
+      "national": false,
+      "venueStatus": "pending",
+      "note": "Partido único; TV argentina y estadio pendientes.",
+      "sources": [
+        {
+          "name": "RFEF · horarios oficiales de dieciseisavos",
+          "url": "https://rfef.es/es/noticias/fechas-horarios-y-televisiones-de-los-dieciseisavos-de-copa"
+        }
+      ],
+      "verifiedAt": "2026-12-05T10:03:46Z"
+    },
+    {
+      "id": "copa-del-rey-2026-2026-12-15-zamora-real-betis",
+      "sport": "Fútbol",
+      "competition": "Copa del Rey",
+      "title": "Zamora CF vs. Real Betis · Dieciseisavos",
+      "date": "2026-12-15",
+      "time": "15:00",
+      "timeType": "event",
+      "channels": [],
+      "broadcastStatus": "pending",
+      "local": false,
+      "national": false,
+      "venueStatus": "pending",
+      "note": "Partido único; TV argentina y estadio pendientes.",
+      "sources": [
+        {
+          "name": "RFEF · horarios oficiales de dieciseisavos",
+          "url": "https://rfef.es/es/noticias/fechas-horarios-y-televisiones-de-los-dieciseisavos-de-copa"
+        }
+      ],
+      "verifiedAt": "2026-12-05T10:03:46Z"
+    },
+    {
+      "id": "copa-del-rey-2026-2026-12-15-antequera-villarreal",
+      "sport": "Fútbol",
+      "competition": "Copa del Rey",
+      "title": "Antequera CF vs. Villarreal CF · Dieciseisavos",
+      "date": "2026-12-15",
+      "time": "17:00",
+      "timeType": "event",
+      "channels": [],
+      "broadcastStatus": "pending",
+      "local": false,
+      "national": false,
+      "venueStatus": "pending",
+      "note": "Partido único; TV argentina y estadio pendientes.",
+      "sources": [
+        {
+          "name": "RFEF · horarios oficiales de dieciseisavos",
+          "url": "https://rfef.es/es/noticias/fechas-horarios-y-televisiones-de-los-dieciseisavos-de-copa"
+        }
+      ],
+      "verifiedAt": "2026-12-05T10:03:46Z"
+    },
+    {
       "id": "coppa-italia-2026-12-15-bologna-palermo",
       "sport": "Fútbol",
       "competition": "Coppa Italia",
@@ -4786,6 +4568,28 @@
         }
       ],
       "verifiedAt": "2026-12-04T10:01:34Z"
+    },
+    {
+      "id": "copa-del-rey-2026-2026-12-15-cartagena-sevilla",
+      "sport": "Fútbol",
+      "competition": "Copa del Rey",
+      "title": "FC Cartagena vs. Sevilla FC · Dieciseisavos",
+      "date": "2026-12-15",
+      "time": "17:00",
+      "timeType": "event",
+      "channels": [],
+      "broadcastStatus": "pending",
+      "local": false,
+      "national": false,
+      "venueStatus": "pending",
+      "note": "Partido único; TV argentina y estadio pendientes.",
+      "sources": [
+        {
+          "name": "RFEF · horarios oficiales de dieciseisavos",
+          "url": "https://rfef.es/es/noticias/fechas-horarios-y-televisiones-de-los-dieciseisavos-de-copa"
+        }
+      ],
+      "verifiedAt": "2026-12-05T10:03:46Z"
     },
     {
       "id": "carabao-cup-2026-12-15-manchester-city-bradford-city",
@@ -4814,6 +4618,94 @@
       "verifiedAt": "2026-12-02T10:09:40Z"
     },
     {
+      "id": "copa-del-rey-2026-2026-12-15-zaragoza-barcelona",
+      "sport": "Fútbol",
+      "competition": "Copa del Rey",
+      "title": "Real Zaragoza vs. Barcelona · Dieciseisavos",
+      "date": "2026-12-15",
+      "time": "17:00",
+      "timeType": "event",
+      "channels": [],
+      "broadcastStatus": "pending",
+      "local": false,
+      "national": false,
+      "venueStatus": "pending",
+      "note": "Partido único; TV argentina y estadio pendientes.",
+      "sources": [
+        {
+          "name": "RFEF · horarios oficiales de dieciseisavos",
+          "url": "https://rfef.es/es/noticias/fechas-horarios-y-televisiones-de-los-dieciseisavos-de-copa"
+        }
+      ],
+      "verifiedAt": "2026-12-05T10:03:46Z"
+    },
+    {
+      "id": "copa-del-rey-2026-2026-12-16-castellon-albacete",
+      "sport": "Fútbol",
+      "competition": "Copa del Rey",
+      "title": "CD Castellón vs. Albacete Balompié · Dieciseisavos",
+      "date": "2026-12-16",
+      "time": "15:00",
+      "timeType": "event",
+      "channels": [],
+      "broadcastStatus": "pending",
+      "local": false,
+      "national": false,
+      "venueStatus": "pending",
+      "note": "Partido único; TV argentina y estadio pendientes.",
+      "sources": [
+        {
+          "name": "RFEF · horarios oficiales de dieciseisavos",
+          "url": "https://rfef.es/es/noticias/fechas-horarios-y-televisiones-de-los-dieciseisavos-de-copa"
+        }
+      ],
+      "verifiedAt": "2026-12-05T10:03:46Z"
+    },
+    {
+      "id": "copa-del-rey-2026-2026-12-16-girona-alaves",
+      "sport": "Fútbol",
+      "competition": "Copa del Rey",
+      "title": "Girona FC vs. Deportivo Alavés · Dieciseisavos",
+      "date": "2026-12-16",
+      "time": "15:00",
+      "timeType": "event",
+      "channels": [],
+      "broadcastStatus": "pending",
+      "local": false,
+      "national": false,
+      "venueStatus": "pending",
+      "note": "Partido único; TV argentina y estadio pendientes.",
+      "sources": [
+        {
+          "name": "RFEF · horarios oficiales de dieciseisavos",
+          "url": "https://rfef.es/es/noticias/fechas-horarios-y-televisiones-de-los-dieciseisavos-de-copa"
+        }
+      ],
+      "verifiedAt": "2026-12-05T10:03:46Z"
+    },
+    {
+      "id": "copa-del-rey-2026-2026-12-16-reus-real-sociedad",
+      "sport": "Fútbol",
+      "competition": "Copa del Rey",
+      "title": "Reus FC Reddis vs. Real Sociedad · Dieciseisavos",
+      "date": "2026-12-16",
+      "time": "15:00",
+      "timeType": "event",
+      "channels": [],
+      "broadcastStatus": "pending",
+      "local": false,
+      "national": false,
+      "venueStatus": "pending",
+      "note": "Partido único; TV argentina y estadio pendientes.",
+      "sources": [
+        {
+          "name": "RFEF · horarios oficiales de dieciseisavos",
+          "url": "https://rfef.es/es/noticias/fechas-horarios-y-televisiones-de-los-dieciseisavos-de-copa"
+        }
+      ],
+      "verifiedAt": "2026-12-05T10:03:46Z"
+    },
+    {
       "id": "carabao-cup-2026-12-16-crystal-palace-sunderland",
       "sport": "Fútbol",
       "competition": "Carabao Cup",
@@ -4838,6 +4730,50 @@
         }
       ],
       "verifiedAt": "2026-12-03T10:08:02Z"
+    },
+    {
+      "id": "copa-del-rey-2026-2026-12-16-arosa-atletico",
+      "sport": "Fútbol",
+      "competition": "Copa del Rey",
+      "title": "Arosa SC vs. Atlético de Madrid · Dieciseisavos",
+      "date": "2026-12-16",
+      "time": "17:00",
+      "timeType": "event",
+      "channels": [],
+      "broadcastStatus": "pending",
+      "local": false,
+      "national": false,
+      "venueStatus": "pending",
+      "note": "Partido único; TV argentina y estadio pendientes.",
+      "sources": [
+        {
+          "name": "RFEF · horarios oficiales de dieciseisavos",
+          "url": "https://rfef.es/es/noticias/fechas-horarios-y-televisiones-de-los-dieciseisavos-de-copa"
+        }
+      ],
+      "verifiedAt": "2026-12-05T10:03:46Z"
+    },
+    {
+      "id": "copa-del-rey-2026-2026-12-16-mirandes-deportivo",
+      "sport": "Fútbol",
+      "competition": "Copa del Rey",
+      "title": "CD Mirandés vs. Deportivo La Coruña · Dieciseisavos",
+      "date": "2026-12-16",
+      "time": "17:00",
+      "timeType": "event",
+      "channels": [],
+      "broadcastStatus": "pending",
+      "local": false,
+      "national": false,
+      "venueStatus": "pending",
+      "note": "Partido único; TV argentina y estadio pendientes.",
+      "sources": [
+        {
+          "name": "RFEF · horarios oficiales de dieciseisavos",
+          "url": "https://rfef.es/es/noticias/fechas-horarios-y-televisiones-de-los-dieciseisavos-de-copa"
+        }
+      ],
+      "verifiedAt": "2026-12-05T10:03:46Z"
     },
     {
       "id": "carabao-cup-2026-12-16-liverpool-bournemouth",
@@ -4892,6 +4828,72 @@
       "verifiedAt": "2026-12-04T10:01:34Z"
     },
     {
+      "id": "copa-del-rey-2026-2026-12-16-rayo-majadahonda-osasuna",
+      "sport": "Fútbol",
+      "competition": "Copa del Rey",
+      "title": "Rayo Majadahonda vs. Osasuna · Dieciseisavos",
+      "date": "2026-12-16",
+      "time": "17:00",
+      "timeType": "event",
+      "channels": [],
+      "broadcastStatus": "pending",
+      "local": false,
+      "national": false,
+      "venueStatus": "pending",
+      "note": "Partido único; TV argentina y estadio pendientes.",
+      "sources": [
+        {
+          "name": "RFEF · horarios oficiales de dieciseisavos",
+          "url": "https://rfef.es/es/noticias/fechas-horarios-y-televisiones-de-los-dieciseisavos-de-copa"
+        }
+      ],
+      "verifiedAt": "2026-12-05T10:03:46Z"
+    },
+    {
+      "id": "copa-del-rey-2026-2026-12-16-sant-andreu-valencia",
+      "sport": "Fútbol",
+      "competition": "Copa del Rey",
+      "title": "UE Sant Andreu vs. Valencia CF · Dieciseisavos",
+      "date": "2026-12-16",
+      "time": "17:00",
+      "timeType": "event",
+      "channels": [],
+      "broadcastStatus": "pending",
+      "local": false,
+      "national": false,
+      "venueStatus": "pending",
+      "note": "Partido único; TV argentina y estadio pendientes.",
+      "sources": [
+        {
+          "name": "RFEF · horarios oficiales de dieciseisavos",
+          "url": "https://rfef.es/es/noticias/fechas-horarios-y-televisiones-de-los-dieciseisavos-de-copa"
+        }
+      ],
+      "verifiedAt": "2026-12-05T10:03:46Z"
+    },
+    {
+      "id": "copa-del-rey-2026-2026-12-17-cadiz-sporting",
+      "sport": "Fútbol",
+      "competition": "Copa del Rey",
+      "title": "Cádiz CF vs. Sporting de Gijón · Dieciseisavos",
+      "date": "2026-12-17",
+      "time": "15:00",
+      "timeType": "event",
+      "channels": [],
+      "broadcastStatus": "pending",
+      "local": false,
+      "national": false,
+      "venueStatus": "pending",
+      "note": "Partido único; TV argentina y estadio pendientes.",
+      "sources": [
+        {
+          "name": "RFEF · horarios oficiales de dieciseisavos",
+          "url": "https://rfef.es/es/noticias/fechas-horarios-y-televisiones-de-los-dieciseisavos-de-copa"
+        }
+      ],
+      "verifiedAt": "2026-12-05T10:03:46Z"
+    },
+    {
       "id": "carabao-cup-2026-12-17-fleetwood-town-everton",
       "sport": "Fútbol",
       "competition": "Carabao Cup",
@@ -4916,18 +4918,204 @@
         }
       ],
       "verifiedAt": "2026-12-04T10:01:34Z"
+    },
+    {
+      "id": "copa-del-rey-2026-2026-12-17-granada-athletic",
+      "sport": "Fútbol",
+      "competition": "Copa del Rey",
+      "title": "Granada CF vs. Athletic Club · Dieciseisavos",
+      "date": "2026-12-17",
+      "time": "17:00",
+      "timeType": "event",
+      "channels": [],
+      "broadcastStatus": "pending",
+      "local": false,
+      "national": false,
+      "venueStatus": "pending",
+      "note": "Partido único; TV argentina y estadio pendientes.",
+      "sources": [
+        {
+          "name": "RFEF · horarios oficiales de dieciseisavos",
+          "url": "https://rfef.es/es/noticias/fechas-horarios-y-televisiones-de-los-dieciseisavos-de-copa"
+        }
+      ],
+      "verifiedAt": "2026-12-05T10:03:46Z"
+    },
+    {
+      "id": "copa-del-rey-2026-2026-12-17-real-avila-real-madrid",
+      "sport": "Fútbol",
+      "competition": "Copa del Rey",
+      "title": "Real Ávila CF vs. Real Madrid · Dieciseisavos",
+      "date": "2026-12-17",
+      "time": "17:00",
+      "timeType": "event",
+      "channels": [],
+      "broadcastStatus": "pending",
+      "local": false,
+      "national": false,
+      "venueStatus": "pending",
+      "note": "Partido único; TV argentina y estadio pendientes.",
+      "sources": [
+        {
+          "name": "RFEF · horarios oficiales de dieciseisavos",
+          "url": "https://rfef.es/es/noticias/fechas-horarios-y-televisiones-de-los-dieciseisavos-de-copa"
+        }
+      ],
+      "verifiedAt": "2026-12-05T10:03:46Z"
+    },
+    {
+      "id": "serie-a-2026-12-18-frosinone-lazio",
+      "sport": "Fútbol",
+      "competition": "Serie A",
+      "title": "Frosinone vs. Lazio",
+      "date": "2026-12-18",
+      "time": "14:30",
+      "timeType": "event",
+      "channels": [],
+      "broadcastStatus": "pending",
+      "local": false,
+      "national": false,
+      "venueStatus": "pending",
+      "note": "TV argentina y estadio pendientes.",
+      "sources": [
+        {
+          "name": "Lega Serie A · calendario oficial de Lazio",
+          "url": "https://www.legaseriea.it/team/lazio/schedule"
+        }
+      ],
+      "verifiedAt": "2026-12-05T10:03:46Z"
+    },
+    {
+      "id": "bundesliga-2026-12-18-bayern-bremen",
+      "sport": "Fútbol",
+      "competition": "Bundesliga",
+      "title": "Bayern München vs. Werder Bremen",
+      "date": "2026-12-18",
+      "time": "16:30",
+      "timeType": "event",
+      "channels": [],
+      "broadcastStatus": "pending",
+      "local": false,
+      "national": false,
+      "venueStatus": "pending",
+      "note": "TV argentina y estadio pendientes.",
+      "sources": [
+        {
+          "name": "Bundesliga · fecha 14 oficial",
+          "url": "https://www.bundesliga.com/en/bundesliga/matchday/cn/14"
+        }
+      ],
+      "verifiedAt": "2026-12-05T10:03:46Z"
+    },
+    {
+      "id": "serie-a-2026-12-18-lecce-inter",
+      "sport": "Fútbol",
+      "competition": "Serie A",
+      "title": "Lecce vs. Inter",
+      "date": "2026-12-18",
+      "time": "16:45",
+      "timeType": "event",
+      "channels": [],
+      "broadcastStatus": "pending",
+      "local": false,
+      "national": false,
+      "venueStatus": "pending",
+      "note": "TV argentina y estadio pendientes.",
+      "sources": [
+        {
+          "name": "Lega Serie A · calendario oficial de Inter",
+          "url": "https://www.legaseriea.it/team/INTER/schedule"
+        }
+      ],
+      "verifiedAt": "2026-12-05T10:03:46Z"
+    },
+    {
+      "id": "copa-davis-2027-argentina-eslovaquia",
+      "sport": "Tenis",
+      "competition": "Copa Davis · Selección argentina",
+      "title": "Argentina vs. Eslovaquia · Qualifiers",
+      "date": "2027-02-05",
+      "endDate": "2027-02-07",
+      "time": null,
+      "timeType": "pending",
+      "channels": [],
+      "broadcastStatus": "pending",
+      "local": false,
+      "national": true,
+      "venueStatus": "pending",
+      "note": "Serie en Argentina; fecha exacta, sede, horarios y TV pendientes.",
+      "sources": [
+        {
+          "name": "Copa Davis · sorteo oficial de Qualifiers 2027",
+          "url": "https://www.daviscup.com/es/noticias/argentina-sera-anfitriona-de-eslovaquia-chile-peru-y-ecuador-seran-visitantes"
+        }
+      ],
+      "verifiedAt": "2026-12-05T10:03:46Z"
+    },
+    {
+      "id": "argentina-basquet-2027-02-25-puerto-rico",
+      "sport": "Básquet",
+      "competition": "Clasificatorios FIBA 2027",
+      "title": "Puerto Rico vs. Argentina",
+      "date": "2027-02-25",
+      "time": null,
+      "timeType": "pending",
+      "channels": [],
+      "broadcastStatus": "pending",
+      "local": false,
+      "national": true,
+      "venueStatus": "pending",
+      "note": "Horario, sede y TV argentina pendientes.",
+      "sources": [
+        {
+          "name": "FIBA · ventana 6 de los Clasificatorios 2027",
+          "url": "https://www.fiba.basketball/en/events/fiba-basketball-world-cup-2027-americas-qualifiers/news/schedule-dates-tip-off-times-venues-for-americas-qualifiers-window-6"
+        },
+        {
+          "name": "CAB · próximos partidos de Argentina",
+          "url": "https://www.argentina.basketball/portada/noticia/36347/la-seleccion-argentina-sello-su-clasificacion-a-la-copa-del-mundo-de-qatar-2027"
+        }
+      ],
+      "verifiedAt": "2026-12-05T10:03:46Z"
+    },
+    {
+      "id": "argentina-basquet-2027-02-28-bahamas",
+      "sport": "Básquet",
+      "competition": "Clasificatorios FIBA 2027",
+      "title": "Bahamas vs. Argentina",
+      "date": "2027-02-28",
+      "time": null,
+      "timeType": "pending",
+      "channels": [],
+      "broadcastStatus": "pending",
+      "local": false,
+      "national": true,
+      "venueStatus": "pending",
+      "note": "Horario, sede y TV argentina pendientes.",
+      "sources": [
+        {
+          "name": "FIBA · ventana 6 de los Clasificatorios 2027",
+          "url": "https://www.fiba.basketball/en/events/fiba-basketball-world-cup-2027-americas-qualifiers/news/schedule-dates-tip-off-times-venues-for-americas-qualifiers-window-6"
+        },
+        {
+          "name": "CAB · próximos partidos de Argentina",
+          "url": "https://www.argentina.basketball/portada/noticia/36347/la-seleccion-argentina-sello-su-clasificacion-a-la-copa-del-mundo-de-qatar-2027"
+        }
+      ],
+      "verifiedAt": "2026-12-05T10:03:46Z"
     }
   ],
-  "updatedAt": "2026-12-04T10:01:34Z",
-  "coverageThrough": "2026-12-17",
+  "updatedAt": "2026-12-05T10:03:46Z",
+  "coverageThrough": "2026-12-18",
   "warnings": [
     "ESPN Argentina no publicó una grilla posterior al 27/11; emisiones no confirmadas siguen pendientes.",
-    "F1 Abu Dhabi: sesiones e inscriptos confirmados; TV argentina y grilla de carrera pendientes.",
+    "F1 Abu Dhabi: inscriptos confirmados; TV argentina y grilla oficial de carrera pendientes.",
     "Cabalén: no se publicó una nueva fecha confirmada dentro de los próximos 90 días.",
     "Korn Ferry Tour: temporada finalizada; sin torneos dentro de la ventana revisada.",
-    "Premier Padel Finals: cuartos del 10–11/12 confirmados; semifinales y finales dependen de resultados.",
-    "Los Pumas 7s: fase de grupos del 5/12 confirmada; TV argentina pendiente.",
-    "Copa del Rey: sorteo de 1/16 el 4/12; cruces y horarios del 15–17/12 pendientes."
+    "Premier Padel Finals: cuartos confirmados; semifinales y finales dependen de resultados.",
+    "Copa del Rey: Andorra–Tenerife sigue sin fecha ni hora; TV argentina pendiente para toda la ronda.",
+    "Next Gen ATP Finals: sorteo el 7/12; cruces y TV argentina pendientes.",
+    "Selecciones de básquet y Davis en febrero: horarios, sedes y TV todavía pendientes."
   ],
   "padelTopPairs": {
     "rankingDate": "2026-11-30",
