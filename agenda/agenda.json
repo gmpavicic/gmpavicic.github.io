@@ -1,132 +1,6 @@
 {
   "events": [
     {
-      "id": "dfb-pokal-2026-12-01-kiel-koln",
-      "sport": "Fútbol",
-      "competition": "DFB-Pokal",
-      "title": "Holstein Kiel vs. FC Köln · Octavos",
-      "date": "2026-12-01",
-      "time": "14:00",
-      "timeType": "event",
-      "channels": [],
-      "broadcastStatus": "pending",
-      "local": false,
-      "national": false,
-      "note": "Octavos; TV argentina pendiente.",
-      "sources": [
-        {
-          "name": "DFB · octavos oficiales",
-          "url": "https://datencenter.dfb.de/de/competitions/dfb-pokal/seasons/2026-27/matchday/achtelfinale"
-        }
-      ],
-      "verifiedAt": "2026-11-18T10:02:06Z"
-    },
-    {
-      "id": "dfb-pokal-2026-12-01-stuttgart-dresden",
-      "sport": "Fútbol",
-      "competition": "DFB-Pokal",
-      "title": "VfB Stuttgart vs. Dynamo Dresden · Octavos",
-      "date": "2026-12-01",
-      "time": "14:00",
-      "timeType": "event",
-      "channels": [],
-      "broadcastStatus": "pending",
-      "local": false,
-      "national": false,
-      "note": "Octavos; TV argentina pendiente.",
-      "sources": [
-        {
-          "name": "DFB · octavos oficiales",
-          "url": "https://datencenter.dfb.de/de/competitions/dfb-pokal/seasons/2026-27/matchday/achtelfinale"
-        }
-      ],
-      "verifiedAt": "2026-11-18T10:02:06Z"
-    },
-    {
-      "id": "coppa-italia-2026-12-01-inter-genoa",
-      "sport": "Fútbol",
-      "competition": "Coppa Italia",
-      "title": "Inter vs. Genoa · Octavos",
-      "date": "2026-12-01",
-      "time": "16:00",
-      "timeType": "event",
-      "channels": [],
-      "broadcastStatus": "pending",
-      "local": false,
-      "national": false,
-      "note": "Octavos; TV argentina pendiente.",
-      "sources": [
-        {
-          "name": "Lega Serie A · calendario oficial de Coppa Italia",
-          "url": "https://www.legaseriea.it/coppa-italia/calendario-risultati"
-        }
-      ],
-      "verifiedAt": "2026-11-19T10:00:00Z"
-    },
-    {
-      "id": "dfb-pokal-2026-12-01-bayern-hertha",
-      "sport": "Fútbol",
-      "competition": "DFB-Pokal",
-      "title": "Bayern München vs. Hertha BSC · Octavos",
-      "date": "2026-12-01",
-      "time": "16:45",
-      "timeType": "event",
-      "channels": [],
-      "broadcastStatus": "pending",
-      "local": false,
-      "national": false,
-      "note": "Octavos; TV argentina pendiente.",
-      "sources": [
-        {
-          "name": "DFB · octavos oficiales",
-          "url": "https://datencenter.dfb.de/de/competitions/dfb-pokal/seasons/2026-27/matchday/achtelfinale"
-        }
-      ],
-      "verifiedAt": "2026-11-18T10:02:06Z"
-    },
-    {
-      "id": "dfb-pokal-2026-12-01-monchengladbach-darmstadt",
-      "sport": "Fútbol",
-      "competition": "DFB-Pokal",
-      "title": "Borussia Mönchengladbach vs. Darmstadt 98 · Octavos",
-      "date": "2026-12-01",
-      "time": "16:45",
-      "timeType": "event",
-      "channels": [],
-      "broadcastStatus": "pending",
-      "local": false,
-      "national": false,
-      "note": "Octavos; TV argentina pendiente.",
-      "sources": [
-        {
-          "name": "DFB · octavos oficiales",
-          "url": "https://datencenter.dfb.de/de/competitions/dfb-pokal/seasons/2026-27/matchday/achtelfinale"
-        }
-      ],
-      "verifiedAt": "2026-11-18T10:02:06Z"
-    },
-    {
-      "id": "premier-league-2026-12-01-coventry-ipswich",
-      "sport": "Fútbol",
-      "competition": "Premier League",
-      "title": "Coventry City vs. Ipswich Town",
-      "date": "2026-12-01",
-      "time": "17:00",
-      "timeType": "event",
-      "channels": [],
-      "broadcastStatus": "pending",
-      "local": false,
-      "national": false,
-      "note": "TV argentina pendiente.",
-      "sources": [
-        {
-          "name": "Premier League · programación oficial de diciembre",
-          "url": "https://www.premierleague.com/en/news/4743152"
-        }
-      ],
-      "verifiedAt": "2026-11-18T10:02:06Z"
-    },
-    {
       "id": "dfb-pokal-2026-12-02-kaiserslautern-freiburg",
       "sport": "Fútbol",
       "competition": "DFB-Pokal",
@@ -1907,7 +1781,7 @@
       "venue": "Pala Calafiore",
       "city": "Reggio Calabria, Italia",
       "venueStatus": "confirmed",
-      "note": "Round robin · Grupo Azul; primer turno. TV argentina pendiente.",
+      "note": "Round robin · Grupo Azul; primer turno. ESPN tiene los derechos; señal argentina exacta pendiente.",
       "sources": [
         {
           "name": "Next Gen ATP Finals · sorteo oficial 2026",
@@ -1916,9 +1790,13 @@
         {
           "name": "Next Gen ATP Finals · programación oficial",
           "url": "https://tickets.nextgenatpfinals.com/en/schedule/"
+        },
+        {
+          "name": "Next Gen ATP Finals · TV oficial para Argentina",
+          "url": "https://www.nextgenatpfinals.com/en/tv-schedule"
         }
       ],
-      "verifiedAt": "2026-12-08T10:02:22Z"
+      "verifiedAt": "2026-12-09T10:03:07Z"
     },
     {
       "id": "football-ucl-2026-12-09-real-betis-como",
@@ -2124,7 +2002,7 @@
       "venue": "Pala Calafiore",
       "city": "Reggio Calabria, Italia",
       "venueStatus": "confirmed",
-      "note": "Round robin · Grupo Rojo; no antes de 15:30. TV argentina pendiente.",
+      "note": "Grupo Rojo; no antes de 15:30. ESPN tiene los derechos; señal argentina exacta pendiente.",
       "sources": [
         {
           "name": "Next Gen ATP Finals · sorteo oficial 2026",
@@ -2133,9 +2011,13 @@
         {
           "name": "Next Gen ATP Finals · programación oficial",
           "url": "https://tickets.nextgenatpfinals.com/en/schedule/"
+        },
+        {
+          "name": "Next Gen ATP Finals · TV oficial para Argentina",
+          "url": "https://www.nextgenatpfinals.com/en/tv-schedule"
         }
       ],
-      "verifiedAt": "2026-12-08T10:02:22Z"
+      "verifiedAt": "2026-12-09T10:03:07Z"
     },
     {
       "id": "next-gen-atp-finals-2026-12-09-landaluce-schwaerzler",
@@ -2152,7 +2034,7 @@
       "venue": "Pala Calafiore",
       "city": "Reggio Calabria, Italia",
       "venueStatus": "confirmed",
-      "note": "Round robin · Grupo Rojo; a continuación, hora y TV argentina pendientes.",
+      "note": "Round robin; a continuación, sin hora fija. ESPN tiene los derechos; señal argentina exacta pendiente.",
       "sources": [
         {
           "name": "Next Gen ATP Finals · sorteo oficial 2026",
@@ -2161,9 +2043,13 @@
         {
           "name": "Next Gen ATP Finals · programación oficial",
           "url": "https://tickets.nextgenatpfinals.com/en/schedule/"
+        },
+        {
+          "name": "Next Gen ATP Finals · TV oficial para Argentina",
+          "url": "https://www.nextgenatpfinals.com/en/tv-schedule"
         }
       ],
-      "verifiedAt": "2026-12-08T10:02:22Z"
+      "verifiedAt": "2026-12-09T10:03:07Z"
     },
     {
       "id": "next-gen-atp-finals-2026-12-09-sakamoto-kumstat",
@@ -2180,7 +2066,7 @@
       "venue": "Pala Calafiore",
       "city": "Reggio Calabria, Italia",
       "venueStatus": "confirmed",
-      "note": "Round robin · Grupo Azul; a continuación, hora y TV argentina pendientes.",
+      "note": "Round robin; a continuación, sin hora fija. ESPN tiene los derechos; señal argentina exacta pendiente.",
       "sources": [
         {
           "name": "Next Gen ATP Finals · sorteo oficial 2026",
@@ -2189,9 +2075,13 @@
         {
           "name": "Next Gen ATP Finals · programación oficial",
           "url": "https://tickets.nextgenatpfinals.com/en/schedule/"
+        },
+        {
+          "name": "Next Gen ATP Finals · TV oficial para Argentina",
+          "url": "https://www.nextgenatpfinals.com/en/tv-schedule"
         }
       ],
-      "verifiedAt": "2026-12-08T10:02:22Z"
+      "verifiedAt": "2026-12-09T10:03:07Z"
     },
     {
       "id": "premier-padel-finals-2026-12-10-josemaria-gonzalez-alonso-guinart",
@@ -4723,6 +4613,41 @@
       "verifiedAt": "2026-12-08T10:02:22Z"
     },
     {
+      "id": "supercoppa-italiana-2026-12-22-inter-lazio",
+      "sport": "Fútbol",
+      "competition": "Supercoppa Italiana",
+      "title": "Inter vs. Lazio · Final",
+      "date": "2026-12-22",
+      "time": "17:00",
+      "timeType": "event",
+      "channels": [
+        "DSports",
+        "DGO"
+      ],
+      "broadcastStatus": "confirmed",
+      "local": false,
+      "national": false,
+      "venue": "Stadio Giuseppe Meazza",
+      "city": "Milán, Italia",
+      "venueStatus": "confirmed",
+      "note": "Final a partido único; horario de Córdoba y transmisión argentina confirmados.",
+      "sources": [
+        {
+          "name": "Lega Serie A · fecha, hora y sede oficiales",
+          "url": "https://www.legaseriea.it/supercoppa/news/la-ea-sports-fc-supercup-2026-2027"
+        },
+        {
+          "name": "DSports · derechos para Sudamérica",
+          "url": "https://television.com.ar/noticias/tv-paga/la-federacion-alemana-de-futbol-dfb-alcanzo-un-nuevo-acuerdo-con-dsports/"
+        },
+        {
+          "name": "DIRECTV Argentina · acceso a DSports y DGO",
+          "url": "https://www.directvla.com/ar/ayuda/articles?id=7e867842-475e-48be-b6fd-902317f8e352"
+        }
+      ],
+      "verifiedAt": "2026-12-09T10:03:07Z"
+    },
+    {
       "id": "copa-davis-2027-argentina-eslovaquia",
       "sport": "Tenis",
       "competition": "Copa Davis · Selección argentina",
@@ -4798,16 +4723,16 @@
       "verifiedAt": "2026-12-05T10:03:46Z"
     }
   ],
-  "updatedAt": "2026-12-08T10:02:22Z",
-  "coverageThrough": "2026-12-21",
+  "updatedAt": "2026-12-09T10:03:07Z",
+  "coverageThrough": "2026-12-22",
   "warnings": [
-    "ESPN Argentina: la grilla del 5 al 12/12 no fue accesible completa; emisiones no confirmadas siguen pendientes.",
+    "ESPN Argentina: la grilla reciente no fue accesible completa; emisiones no confirmadas siguen pendientes.",
     "Trofeo de Campeones: rival, horario y TV pendientes; sede confirmada en el Kempes.",
     "Cabalén: no se publicó una nueva fecha confirmada dentro de los próximos 90 días.",
     "Korn Ferry Tour: temporada finalizada; sin torneos dentro de la ventana revisada.",
     "Premier Padel Finals: cuartos confirmados; semifinales y finales dependen de resultados.",
     "Copa del Rey: TV argentina pendiente para toda la ronda.",
-    "Next Gen ATP Finals: tres cruces iniciales no tienen hora exacta; TV argentina pendiente.",
+    "Next Gen ATP Finals: tres cruces iniciales no tienen hora fija; señal ESPN exacta en Argentina pendiente.",
     "Selecciones de básquet y Davis en febrero: horarios, sedes y TV todavía pendientes."
   ],
   "padelTopPairs": {
