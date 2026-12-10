@@ -1,321 +1,6 @@
 {
   "events": [
     {
-      "id": "dfb-pokal-2026-12-02-kaiserslautern-freiburg",
-      "sport": "Fútbol",
-      "competition": "DFB-Pokal",
-      "title": "Kaiserslautern vs. SC Freiburg · Octavos",
-      "date": "2026-12-02",
-      "time": "14:00",
-      "timeType": "event",
-      "channels": [],
-      "broadcastStatus": "pending",
-      "local": false,
-      "national": false,
-      "note": "Octavos; TV argentina pendiente.",
-      "sources": [
-        {
-          "name": "DFB · octavos oficiales",
-          "url": "https://datencenter.dfb.de/de/competitions/dfb-pokal/seasons/2026-27/matchday/achtelfinale"
-        }
-      ],
-      "verifiedAt": "2026-11-19T10:00:00Z"
-    },
-    {
-      "id": "dfb-pokal-2026-12-02-leverkusen-leipzig",
-      "sport": "Fútbol",
-      "competition": "DFB-Pokal",
-      "title": "Bayer Leverkusen vs. RB Leipzig · Octavos",
-      "date": "2026-12-02",
-      "time": "14:00",
-      "timeType": "event",
-      "channels": [],
-      "broadcastStatus": "pending",
-      "local": false,
-      "national": false,
-      "note": "Octavos; TV argentina pendiente.",
-      "sources": [
-        {
-          "name": "DFB · octavos oficiales",
-          "url": "https://datencenter.dfb.de/de/competitions/dfb-pokal/seasons/2026-27/matchday/achtelfinale"
-        }
-      ],
-      "verifiedAt": "2026-11-19T10:00:00Z"
-    },
-    {
-      "id": "laliga-2026-12-02-real-sociedad-real-madrid",
-      "sport": "Fútbol",
-      "competition": "LaLiga",
-      "title": "Real Sociedad vs. Real Madrid",
-      "date": "2026-12-02",
-      "time": "15:00",
-      "timeType": "event",
-      "channels": [],
-      "broadcastStatus": "pending",
-      "local": false,
-      "national": false,
-      "note": "Jornada 23 adelantada; TV argentina pendiente.",
-      "sources": [
-        {
-          "name": "LALIGA · partidos adelantados de la jornada 23",
-          "url": "https://www.laliga.com/es-PE/noticias/horarios-de-los-partidos-adelantados-de-la-jornada-23-de-laliga-ea-sports"
-        }
-      ],
-      "verifiedAt": "2026-11-19T10:00:00Z"
-    },
-    {
-      "id": "coppa-italia-2026-12-02-como-cremonese",
-      "sport": "Fútbol",
-      "competition": "Coppa Italia",
-      "title": "Como vs. Cremonese · Octavos",
-      "date": "2026-12-02",
-      "time": "16:00",
-      "timeType": "event",
-      "channels": [],
-      "broadcastStatus": "pending",
-      "local": false,
-      "national": false,
-      "note": "Octavos; TV argentina pendiente.",
-      "sources": [
-        {
-          "name": "Lega Serie A · calendario oficial de Coppa Italia",
-          "url": "https://www.legaseriea.it/coppa-italia/calendario-risultati"
-        }
-      ],
-      "verifiedAt": "2026-11-19T10:00:00Z"
-    },
-    {
-      "id": "premier-league-2026-12-02-chelsea-palace",
-      "sport": "Fútbol",
-      "competition": "Premier League",
-      "title": "Chelsea vs. Crystal Palace",
-      "date": "2026-12-02",
-      "time": "16:30",
-      "timeType": "event",
-      "channels": [],
-      "broadcastStatus": "pending",
-      "local": false,
-      "national": false,
-      "note": "TV argentina pendiente.",
-      "sources": [
-        {
-          "name": "Premier League · programación oficial de diciembre",
-          "url": "https://www.premierleague.com/en/news/4743152"
-        }
-      ],
-      "verifiedAt": "2026-11-19T10:00:00Z"
-    },
-    {
-      "id": "premier-league-2026-12-02-hull-forest",
-      "sport": "Fútbol",
-      "competition": "Premier League",
-      "title": "Hull City vs. Nottingham Forest",
-      "date": "2026-12-02",
-      "time": "16:30",
-      "timeType": "event",
-      "channels": [],
-      "broadcastStatus": "pending",
-      "local": false,
-      "national": false,
-      "note": "TV argentina pendiente.",
-      "sources": [
-        {
-          "name": "Premier League · programación oficial de diciembre",
-          "url": "https://www.premierleague.com/en/news/4743152"
-        }
-      ],
-      "verifiedAt": "2026-11-19T10:00:00Z"
-    },
-    {
-      "id": "premier-league-2026-12-02-liverpool-sunderland",
-      "sport": "Fútbol",
-      "competition": "Premier League",
-      "title": "Liverpool vs. Sunderland",
-      "date": "2026-12-02",
-      "time": "16:30",
-      "timeType": "event",
-      "channels": [],
-      "broadcastStatus": "pending",
-      "local": false,
-      "national": false,
-      "note": "TV argentina pendiente.",
-      "sources": [
-        {
-          "name": "Premier League · programación oficial de diciembre",
-          "url": "https://www.premierleague.com/en/news/4743152"
-        }
-      ],
-      "verifiedAt": "2026-11-19T10:00:00Z"
-    },
-    {
-      "id": "premier-league-2026-12-02-man-city-leeds",
-      "sport": "Fútbol",
-      "competition": "Premier League",
-      "title": "Manchester City vs. Leeds United",
-      "date": "2026-12-02",
-      "time": "16:30",
-      "timeType": "event",
-      "channels": [],
-      "broadcastStatus": "pending",
-      "local": false,
-      "national": false,
-      "note": "TV argentina pendiente.",
-      "sources": [
-        {
-          "name": "Premier League · programación oficial de diciembre",
-          "url": "https://www.premierleague.com/en/news/4743152"
-        }
-      ],
-      "verifiedAt": "2026-11-19T10:00:00Z"
-    },
-    {
-      "id": "dfb-pokal-2026-12-02-bochum-augsburg",
-      "sport": "Fútbol",
-      "competition": "DFB-Pokal",
-      "title": "VfL Bochum vs. FC Augsburg · Octavos",
-      "date": "2026-12-02",
-      "time": "16:45",
-      "timeType": "event",
-      "channels": [],
-      "broadcastStatus": "pending",
-      "local": false,
-      "national": false,
-      "note": "Octavos; TV argentina pendiente.",
-      "sources": [
-        {
-          "name": "DFB · octavos oficiales",
-          "url": "https://datencenter.dfb.de/de/competitions/dfb-pokal/seasons/2026-27/matchday/achtelfinale"
-        }
-      ],
-      "verifiedAt": "2026-11-19T10:00:00Z"
-    },
-    {
-      "id": "dfb-pokal-2026-12-02-frankfurt-dortmund",
-      "sport": "Fútbol",
-      "competition": "DFB-Pokal",
-      "title": "Eintracht Frankfurt vs. Borussia Dortmund · Octavos",
-      "date": "2026-12-02",
-      "time": "16:45",
-      "timeType": "event",
-      "channels": [],
-      "broadcastStatus": "pending",
-      "local": false,
-      "national": false,
-      "note": "Octavos; TV argentina pendiente.",
-      "sources": [
-        {
-          "name": "DFB · octavos oficiales",
-          "url": "https://datencenter.dfb.de/de/competitions/dfb-pokal/seasons/2026-27/matchday/achtelfinale"
-        }
-      ],
-      "verifiedAt": "2026-11-19T10:00:00Z"
-    },
-    {
-      "id": "premier-league-2026-12-02-aston-villa-everton",
-      "sport": "Fútbol",
-      "competition": "Premier League",
-      "title": "Aston Villa vs. Everton",
-      "date": "2026-12-02",
-      "time": "17:15",
-      "timeType": "event",
-      "channels": [],
-      "broadcastStatus": "pending",
-      "local": false,
-      "national": false,
-      "note": "TV argentina pendiente.",
-      "sources": [
-        {
-          "name": "Premier League · programación oficial de diciembre",
-          "url": "https://www.premierleague.com/en/news/4743152"
-        }
-      ],
-      "verifiedAt": "2026-11-19T10:00:00Z"
-    },
-    {
-      "id": "premier-league-2026-12-02-bournemouth-brighton",
-      "sport": "Fútbol",
-      "competition": "Premier League",
-      "title": "Bournemouth vs. Brighton & Hove Albion",
-      "date": "2026-12-02",
-      "time": "17:15",
-      "timeType": "event",
-      "channels": [],
-      "broadcastStatus": "pending",
-      "local": false,
-      "national": false,
-      "note": "TV argentina pendiente.",
-      "sources": [
-        {
-          "name": "Premier League · programación oficial de diciembre",
-          "url": "https://www.premierleague.com/en/news/4743152"
-        }
-      ],
-      "verifiedAt": "2026-11-19T10:00:00Z"
-    },
-    {
-      "id": "premier-league-2026-12-02-brentford-arsenal",
-      "sport": "Fútbol",
-      "competition": "Premier League",
-      "title": "Brentford vs. Arsenal",
-      "date": "2026-12-02",
-      "time": "17:15",
-      "timeType": "event",
-      "channels": [],
-      "broadcastStatus": "pending",
-      "local": false,
-      "national": false,
-      "note": "TV argentina pendiente.",
-      "sources": [
-        {
-          "name": "Premier League · programación oficial de diciembre",
-          "url": "https://www.premierleague.com/en/news/4743152"
-        }
-      ],
-      "verifiedAt": "2026-11-19T10:00:00Z"
-    },
-    {
-      "id": "premier-league-2026-12-02-newcastle-man-utd",
-      "sport": "Fútbol",
-      "competition": "Premier League",
-      "title": "Newcastle United vs. Manchester United",
-      "date": "2026-12-02",
-      "time": "17:15",
-      "timeType": "event",
-      "channels": [],
-      "broadcastStatus": "pending",
-      "local": false,
-      "national": false,
-      "note": "TV argentina pendiente.",
-      "sources": [
-        {
-          "name": "Premier League · programación oficial de diciembre",
-          "url": "https://www.premierleague.com/en/news/4743152"
-        }
-      ],
-      "verifiedAt": "2026-11-19T10:00:00Z"
-    },
-    {
-      "id": "laliga-2026-12-02-barcelona-atletico",
-      "sport": "Fútbol",
-      "competition": "LaLiga",
-      "title": "Barcelona vs. Atlético de Madrid",
-      "date": "2026-12-02",
-      "time": "17:30",
-      "timeType": "event",
-      "channels": [],
-      "broadcastStatus": "pending",
-      "local": false,
-      "national": false,
-      "note": "Jornada 23 adelantada; TV argentina pendiente.",
-      "sources": [
-        {
-          "name": "LALIGA · partidos adelantados de la jornada 23",
-          "url": "https://www.laliga.com/es-PE/noticias/horarios-de-los-partidos-adelantados-de-la-jornada-23-de-laliga-ea-sports"
-        }
-      ],
-      "verifiedAt": "2026-11-19T10:00:00Z"
-    },
-    {
       "id": "pga-hero-world-challenge-2026",
       "sport": "Golf",
       "competition": "PGA Tour",
@@ -683,10 +368,10 @@
       "verifiedAt": "2026-11-22T10:01:19Z"
     },
     {
-      "id": "bundesliga-2026-12-05-augsburg-koln",
+      "id": "bundesliga-2026-12-05-leverkusen-monchengladbach",
       "sport": "Fútbol",
       "competition": "Bundesliga",
-      "title": "FC Augsburg vs. FC Köln",
+      "title": "Bayer Leverkusen vs. Borussia Mönchengladbach",
       "date": "2026-12-05",
       "time": "11:30",
       "timeType": "event",
@@ -704,10 +389,10 @@
       "verifiedAt": "2026-11-22T10:01:19Z"
     },
     {
-      "id": "bundesliga-2026-12-05-freiburg-hoffenheim",
+      "id": "bundesliga-2026-12-05-augsburg-koln",
       "sport": "Fútbol",
       "competition": "Bundesliga",
-      "title": "SC Freiburg vs. Hoffenheim",
+      "title": "FC Augsburg vs. FC Köln",
       "date": "2026-12-05",
       "time": "11:30",
       "timeType": "event",
@@ -746,10 +431,10 @@
       "verifiedAt": "2026-11-22T10:01:19Z"
     },
     {
-      "id": "bundesliga-2026-12-05-leverkusen-monchengladbach",
+      "id": "bundesliga-2026-12-05-freiburg-hoffenheim",
       "sport": "Fútbol",
       "competition": "Bundesliga",
-      "title": "Bayer Leverkusen vs. Borussia Mönchengladbach",
+      "title": "SC Freiburg vs. Hoffenheim",
       "date": "2026-12-05",
       "time": "11:30",
       "timeType": "event",
@@ -1221,27 +906,6 @@
       "verifiedAt": "2026-11-23T09:57:24Z"
     },
     {
-      "id": "premier-league-2026-12-06-newcastle-sunderland",
-      "sport": "Fútbol",
-      "competition": "Premier League",
-      "title": "Newcastle United vs. Sunderland",
-      "date": "2026-12-06",
-      "time": "11:00",
-      "timeType": "event",
-      "channels": [],
-      "broadcastStatus": "pending",
-      "local": false,
-      "national": false,
-      "note": "TV argentina pendiente.",
-      "sources": [
-        {
-          "name": "Premier League · fixture oficial 2026/27",
-          "url": "https://www.premierleague.com/en/news/4675097/all-380-fixtures-for-season-2026-27"
-        }
-      ],
-      "verifiedAt": "2026-11-23T09:57:24Z"
-    },
-    {
       "id": "serie-a-2026-12-06-lazio-atalanta",
       "sport": "Fútbol",
       "competition": "Serie A",
@@ -1258,6 +922,27 @@
         {
           "name": "Lega Serie A · programación oficial",
           "url": "https://www.legaseriea.it/serie-a/news/anticipi-e-posticipi-fino-alla-fine-del-girone-di-andata"
+        }
+      ],
+      "verifiedAt": "2026-11-23T09:57:24Z"
+    },
+    {
+      "id": "premier-league-2026-12-06-newcastle-sunderland",
+      "sport": "Fútbol",
+      "competition": "Premier League",
+      "title": "Newcastle United vs. Sunderland",
+      "date": "2026-12-06",
+      "time": "11:00",
+      "timeType": "event",
+      "channels": [],
+      "broadcastStatus": "pending",
+      "local": false,
+      "national": false,
+      "note": "TV argentina pendiente.",
+      "sources": [
+        {
+          "name": "Premier League · fixture oficial 2026/27",
+          "url": "https://www.premierleague.com/en/news/4675097/all-380-fixtures-for-season-2026-27"
         }
       ],
       "verifiedAt": "2026-11-23T09:57:24Z"
@@ -1335,27 +1020,6 @@
       "verifiedAt": "2026-12-07T10:01:31Z"
     },
     {
-      "id": "bundesliga-2026-12-06-elversberg-stuttgart",
-      "sport": "Fútbol",
-      "competition": "Bundesliga",
-      "title": "SV Elversberg vs. VfB Stuttgart",
-      "date": "2026-12-06",
-      "time": "13:30",
-      "timeType": "event",
-      "channels": [],
-      "broadcastStatus": "pending",
-      "local": false,
-      "national": false,
-      "note": "TV argentina pendiente.",
-      "sources": [
-        {
-          "name": "Bundesliga · jornada 12",
-          "url": "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/12"
-        }
-      ],
-      "verifiedAt": "2026-11-23T09:57:24Z"
-    },
-    {
       "id": "laliga-2026-12-06-getafe-valencia",
       "sport": "Fútbol",
       "competition": "LaLiga",
@@ -1372,6 +1036,27 @@
         {
           "name": "LaLiga · jornada 15",
           "url": "https://www.laliga.com/en-GB/laliga-easports/results/2026-27/gameweek-15"
+        }
+      ],
+      "verifiedAt": "2026-11-23T09:57:24Z"
+    },
+    {
+      "id": "bundesliga-2026-12-06-elversberg-stuttgart",
+      "sport": "Fútbol",
+      "competition": "Bundesliga",
+      "title": "SV Elversberg vs. VfB Stuttgart",
+      "date": "2026-12-06",
+      "time": "13:30",
+      "timeType": "event",
+      "channels": [],
+      "broadcastStatus": "pending",
+      "local": false,
+      "national": false,
+      "note": "TV argentina pendiente.",
+      "sources": [
+        {
+          "name": "Bundesliga · jornada 12",
+          "url": "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/12"
         }
       ],
       "verifiedAt": "2026-11-23T09:57:24Z"
@@ -2114,6 +1799,67 @@
       "verifiedAt": "2026-12-04T10:01:34Z"
     },
     {
+      "id": "next-gen-atp-finals-2026-12-10-sakamoto-basile",
+      "sport": "Tenis",
+      "competition": "ATP · Next Gen Finals",
+      "title": "Rei Sakamoto vs. Pierluigi Basile",
+      "date": "2026-12-10",
+      "time": "10:00",
+      "timeType": "event",
+      "channels": [],
+      "broadcastStatus": "pending",
+      "local": false,
+      "national": false,
+      "venue": "Pala Calafiore",
+      "city": "Reggio Calabria, Italia",
+      "venueStatus": "confirmed",
+      "note": "Round robin · Grupo Azul; primer turno. ESPN tiene los derechos; señal argentina exacta pendiente.",
+      "sources": [
+        {
+          "name": "Next Gen ATP Finals · orden de juego oficial",
+          "url": "https://www.nextgenatpfinals.com/en/news/landaluce-blanch-kouame-kumstat-next-gen-atp-finals-2026-day-2-preview"
+        },
+        {
+          "name": "Next Gen ATP Finals · programación oficial",
+          "url": "https://www.nextgenatpfinals.com/en/scores-centre/schedule"
+        },
+        {
+          "name": "Next Gen ATP Finals · TV oficial para Argentina",
+          "url": "https://www.nextgenatpfinals.com/en/tv-schedule"
+        }
+      ],
+      "verifiedAt": "2026-12-10T10:03:41Z"
+    },
+    {
+      "id": "pga-tour-q-school-2026",
+      "sport": "Golf",
+      "competition": "PGA Tour · Q-School",
+      "title": "PGA Tour Q-School presented by Korn Ferry",
+      "date": "2026-12-10",
+      "endDate": "2026-12-13",
+      "time": "10:15",
+      "timeType": "event",
+      "channels": [],
+      "broadcastStatus": "pending",
+      "local": false,
+      "national": false,
+      "venue": "Dye's Valley Course y Sawgrass Country Club",
+      "city": "Ponte Vedra Beach, Florida",
+      "venueStatus": "confirmed",
+      "note": "Final Stage; primeras salidas 10:15. TV argentina pendiente.",
+      "sources": [
+        {
+          "name": "PGA Tour · Final Stage 2026",
+          "url": "https://www.pgatour.com/article/news/how-it-works/how-it-works-2026-pga-tour-q-school-presented-by-korn-ferry"
+        },
+        {
+          "name": "PGA Tour · tee-times oficiales",
+          "url": "https://www.pgatour.com/tournaments/2026/pga-tour-q-school-presented-by-korn-ferry/R2026088/tee-times"
+        }
+      ],
+      "verifiedAt": "2026-12-10T10:03:41Z"
+    },
+    {
       "id": "premier-padel-finals-2026-12-10-araujo-ortega-triay-salazar",
       "sport": "Pádel",
       "competition": "Premier Padel · Finals Barcelona",
@@ -2144,29 +1890,36 @@
       "verifiedAt": "2026-12-04T10:01:34Z"
     },
     {
-      "id": "pga-tour-q-school-2026",
-      "sport": "Golf",
-      "competition": "PGA Tour · Q-School",
-      "title": "PGA Tour Q-School presented by Korn Ferry",
+      "id": "next-gen-atp-finals-2026-12-10-cina-schwaerzler",
+      "sport": "Tenis",
+      "competition": "ATP · Next Gen Finals",
+      "title": "Federico Cina vs. Joel Schwaerzler",
       "date": "2026-12-10",
-      "endDate": "2026-12-13",
-      "time": null,
-      "timeType": "pending",
+      "time": "15:30",
+      "timeType": "event",
       "channels": [],
       "broadcastStatus": "pending",
       "local": false,
       "national": false,
-      "venue": "Dye's Valley Course y Sawgrass Country Club",
-      "city": "Ponte Vedra Beach, Florida",
+      "venue": "Pala Calafiore",
+      "city": "Reggio Calabria, Italia",
       "venueStatus": "confirmed",
-      "note": "Final Stage; tee-times y TV argentina pendientes.",
+      "note": "Grupo Rojo; no antes de 15:30. ESPN tiene los derechos; señal argentina exacta pendiente.",
       "sources": [
         {
-          "name": "PGA Tour · Final Stage 2026",
-          "url": "https://www.pgatour.com/article/news/how-it-works/how-it-works-2026-pga-tour-q-school-presented-by-korn-ferry"
+          "name": "Next Gen ATP Finals · orden de juego oficial",
+          "url": "https://www.nextgenatpfinals.com/en/news/landaluce-blanch-kouame-kumstat-next-gen-atp-finals-2026-day-2-preview"
+        },
+        {
+          "name": "Next Gen ATP Finals · programación oficial",
+          "url": "https://www.nextgenatpfinals.com/en/scores-centre/schedule"
+        },
+        {
+          "name": "Next Gen ATP Finals · TV oficial para Argentina",
+          "url": "https://www.nextgenatpfinals.com/en/tv-schedule"
         }
       ],
-      "verifiedAt": "2026-11-28T10:04:17Z"
+      "verifiedAt": "2026-12-10T10:03:41Z"
     },
     {
       "id": "premier-padel-finals-2026-12-10-guerrero-yanguas-stupaczuk-sanz",
@@ -2197,6 +1950,70 @@
         }
       ],
       "verifiedAt": "2026-12-04T10:01:34Z"
+    },
+    {
+      "id": "next-gen-atp-finals-2026-12-10-landaluce-blanch",
+      "sport": "Tenis",
+      "competition": "ATP · Next Gen Finals",
+      "title": "Martin Landaluce vs. Darwin Blanch",
+      "date": "2026-12-10",
+      "time": null,
+      "timeType": "pending",
+      "channels": [],
+      "broadcastStatus": "pending",
+      "local": false,
+      "national": false,
+      "venue": "Pala Calafiore",
+      "city": "Reggio Calabria, Italia",
+      "venueStatus": "confirmed",
+      "note": "Grupo Rojo; a continuación, sin hora fija. ESPN tiene los derechos; señal argentina exacta pendiente.",
+      "sources": [
+        {
+          "name": "Next Gen ATP Finals · orden de juego oficial",
+          "url": "https://www.nextgenatpfinals.com/en/news/landaluce-blanch-kouame-kumstat-next-gen-atp-finals-2026-day-2-preview"
+        },
+        {
+          "name": "Next Gen ATP Finals · programación oficial",
+          "url": "https://www.nextgenatpfinals.com/en/scores-centre/schedule"
+        },
+        {
+          "name": "Next Gen ATP Finals · TV oficial para Argentina",
+          "url": "https://www.nextgenatpfinals.com/en/tv-schedule"
+        }
+      ],
+      "verifiedAt": "2026-12-10T10:03:41Z"
+    },
+    {
+      "id": "next-gen-atp-finals-2026-12-10-kouame-kumstat",
+      "sport": "Tenis",
+      "competition": "ATP · Next Gen Finals",
+      "title": "Moise Kouame vs. Jan Kumstat",
+      "date": "2026-12-10",
+      "time": null,
+      "timeType": "pending",
+      "channels": [],
+      "broadcastStatus": "pending",
+      "local": false,
+      "national": false,
+      "venue": "Pala Calafiore",
+      "city": "Reggio Calabria, Italia",
+      "venueStatus": "confirmed",
+      "note": "Grupo Azul; a continuación, sin hora fija. ESPN tiene los derechos; señal argentina exacta pendiente.",
+      "sources": [
+        {
+          "name": "Next Gen ATP Finals · orden de juego oficial",
+          "url": "https://www.nextgenatpfinals.com/en/news/landaluce-blanch-kouame-kumstat-next-gen-atp-finals-2026-day-2-preview"
+        },
+        {
+          "name": "Next Gen ATP Finals · programación oficial",
+          "url": "https://www.nextgenatpfinals.com/en/scores-centre/schedule"
+        },
+        {
+          "name": "Next Gen ATP Finals · TV oficial para Argentina",
+          "url": "https://www.nextgenatpfinals.com/en/tv-schedule"
+        }
+      ],
+      "verifiedAt": "2026-12-10T10:03:41Z"
     },
     {
       "id": "premier-padel-finals-2026-12-10-tapia-coello-navarro-di-nenno",
@@ -2257,6 +2074,35 @@
         }
       ],
       "verifiedAt": "2026-12-04T10:01:34Z"
+    },
+    {
+      "id": "grant-thornton-invitational-2026",
+      "sport": "Golf",
+      "competition": "PGA Tour",
+      "title": "Grant Thornton Invitational",
+      "date": "2026-12-11",
+      "endDate": "2026-12-13",
+      "time": "11:00",
+      "timeType": "event",
+      "channels": [],
+      "broadcastStatus": "pending",
+      "local": false,
+      "national": false,
+      "venue": "Tiburón Golf Club",
+      "city": "Naples, Florida",
+      "venueStatus": "confirmed",
+      "note": "Torneo por equipos mixtos; primeras salidas 11:00. TV argentina pendiente.",
+      "sources": [
+        {
+          "name": "Grant Thornton Invitational · calendario oficial",
+          "url": "https://grantthorntoninvitational.com/tournament-info/schedule-of-events/"
+        },
+        {
+          "name": "PGA Tour · horarios oficiales",
+          "url": "https://www.pgatour.com/leaderboard"
+        }
+      ],
+      "verifiedAt": "2026-12-10T10:03:41Z"
     },
     {
       "id": "premier-padel-finals-2026-12-11-fernandez-calvo-osoro-virseda",
@@ -2328,31 +2174,6 @@
         {
           "name": "LaLiga · horarios oficiales de la jornada 16",
           "url": "https://www.laliga.com/noticias/horarios-de-la-decimosexta-jornada-de-laliga-ea-sports-2026-27"
-        }
-      ],
-      "verifiedAt": "2026-11-28T10:04:17Z"
-    },
-    {
-      "id": "grant-thornton-invitational-2026",
-      "sport": "Golf",
-      "competition": "PGA Tour",
-      "title": "Grant Thornton Invitational",
-      "date": "2026-12-11",
-      "endDate": "2026-12-13",
-      "time": null,
-      "timeType": "pending",
-      "channels": [],
-      "broadcastStatus": "pending",
-      "local": false,
-      "national": false,
-      "venue": "Tiburón Golf Club",
-      "city": "Naples, Florida",
-      "venueStatus": "confirmed",
-      "note": "Torneo por equipos mixtos; tee-times y TV argentina pendientes.",
-      "sources": [
-        {
-          "name": "Grant Thornton Invitational · calendario oficial",
-          "url": "https://grantthorntoninvitational.com/tournament-info/schedule-of-events/"
         }
       ],
       "verifiedAt": "2026-11-28T10:04:17Z"
@@ -2889,28 +2710,6 @@
       "verifiedAt": "2026-11-30T10:06:54Z"
     },
     {
-      "id": "premier-league-2026-12-13-sunderland-nottingham-forest",
-      "sport": "Fútbol",
-      "competition": "Premier League",
-      "title": "Sunderland vs. Nottingham Forest",
-      "date": "2026-12-13",
-      "time": "11:00",
-      "timeType": "event",
-      "channels": [],
-      "broadcastStatus": "pending",
-      "local": false,
-      "national": false,
-      "venueStatus": "pending",
-      "note": "TV argentina y estadio pendientes.",
-      "sources": [
-        {
-          "name": "Premier League · programación oficial de diciembre",
-          "url": "https://www.premierleague.com/en/news/4743152/fixture-amendments-for-premier-league-matches-in-december/"
-        }
-      ],
-      "verifiedAt": "2026-11-30T10:06:54Z"
-    },
-    {
       "id": "serie-a-2026-12-13-inter-torino",
       "sport": "Fútbol",
       "competition": "Serie A",
@@ -2928,6 +2727,28 @@
         {
           "name": "Lega Serie A · calendario oficial de Inter",
           "url": "https://www.legaseriea.it/team/INTER/schedule"
+        }
+      ],
+      "verifiedAt": "2026-11-30T10:06:54Z"
+    },
+    {
+      "id": "premier-league-2026-12-13-sunderland-nottingham-forest",
+      "sport": "Fútbol",
+      "competition": "Premier League",
+      "title": "Sunderland vs. Nottingham Forest",
+      "date": "2026-12-13",
+      "time": "11:00",
+      "timeType": "event",
+      "channels": [],
+      "broadcastStatus": "pending",
+      "local": false,
+      "national": false,
+      "venueStatus": "pending",
+      "note": "TV argentina y estadio pendientes.",
+      "sources": [
+        {
+          "name": "Premier League · programación oficial de diciembre",
+          "url": "https://www.premierleague.com/en/news/4743152/fixture-amendments-for-premier-league-matches-in-december/"
         }
       ],
       "verifiedAt": "2026-11-30T10:06:54Z"
@@ -2977,28 +2798,6 @@
       "verifiedAt": "2026-11-30T10:06:54Z"
     },
     {
-      "id": "bundesliga-2026-12-13-hoffenheim-bayern",
-      "sport": "Fútbol",
-      "competition": "Bundesliga",
-      "title": "TSG Hoffenheim vs. Bayern München",
-      "date": "2026-12-13",
-      "time": "13:30",
-      "timeType": "event",
-      "channels": [],
-      "broadcastStatus": "pending",
-      "local": false,
-      "national": false,
-      "venueStatus": "pending",
-      "note": "TV argentina y estadio pendientes.",
-      "sources": [
-        {
-          "name": "Bundesliga · fecha 13 oficial",
-          "url": "https://www.bundesliga.com/en/bundesliga/matchday/cn/13"
-        }
-      ],
-      "verifiedAt": "2026-11-30T10:06:54Z"
-    },
-    {
       "id": "premier-league-2026-12-13-coventry-aston-villa",
       "sport": "Fútbol",
       "competition": "Premier League",
@@ -3016,6 +2815,28 @@
         {
           "name": "Premier League · programación oficial de diciembre",
           "url": "https://www.premierleague.com/en/news/4743152/fixture-amendments-for-premier-league-matches-in-december/"
+        }
+      ],
+      "verifiedAt": "2026-11-30T10:06:54Z"
+    },
+    {
+      "id": "bundesliga-2026-12-13-hoffenheim-bayern",
+      "sport": "Fútbol",
+      "competition": "Bundesliga",
+      "title": "TSG Hoffenheim vs. Bayern München",
+      "date": "2026-12-13",
+      "time": "13:30",
+      "timeType": "event",
+      "channels": [],
+      "broadcastStatus": "pending",
+      "local": false,
+      "national": false,
+      "venueStatus": "pending",
+      "note": "TV argentina y estadio pendientes.",
+      "sources": [
+        {
+          "name": "Bundesliga · fecha 13 oficial",
+          "url": "https://www.bundesliga.com/en/bundesliga/matchday/cn/13"
         }
       ],
       "verifiedAt": "2026-11-30T10:06:54Z"
@@ -3285,80 +3106,10 @@
       "verifiedAt": "2026-12-05T10:03:46Z"
     },
     {
-      "id": "carabao-cup-2026-12-15-manchester-city-bradford-city",
-      "sport": "Fútbol",
-      "competition": "Carabao Cup",
-      "title": "Manchester City vs. Bradford City",
-      "date": "2026-12-15",
-      "time": "17:00",
-      "timeType": "event",
-      "channels": [],
-      "broadcastStatus": "pending",
-      "local": false,
-      "national": false,
-      "venueStatus": "pending",
-      "note": "Cuartos de final; TV argentina y estadio pendientes.",
-      "sources": [
-        {
-          "name": "EFL · programación de cuartos de final",
-          "url": "https://www.efl.com/news/2026/november/04/carabao-cup-quarter-final-schedule-confirmed/"
-        },
-        {
-          "name": "EFL · fixture oficial de Carabao Cup",
-          "url": "https://www.efl.com/competitions/carabao-cup/"
-        }
-      ],
-      "verifiedAt": "2026-12-02T10:09:40Z"
-    },
-    {
       "id": "copa-del-rey-2026-2026-12-15-antequera-villarreal",
       "sport": "Fútbol",
       "competition": "Copa del Rey",
       "title": "Antequera CF vs. Villarreal CF · Dieciseisavos",
-      "date": "2026-12-15",
-      "time": "17:00",
-      "timeType": "event",
-      "channels": [],
-      "broadcastStatus": "pending",
-      "local": false,
-      "national": false,
-      "venueStatus": "pending",
-      "note": "Partido único; TV argentina y estadio pendientes.",
-      "sources": [
-        {
-          "name": "RFEF · horarios oficiales de dieciseisavos",
-          "url": "https://rfef.es/es/noticias/fechas-horarios-y-televisiones-de-los-dieciseisavos-de-copa"
-        }
-      ],
-      "verifiedAt": "2026-12-05T10:03:46Z"
-    },
-    {
-      "id": "copa-del-rey-2026-2026-12-15-cartagena-sevilla",
-      "sport": "Fútbol",
-      "competition": "Copa del Rey",
-      "title": "FC Cartagena vs. Sevilla FC · Dieciseisavos",
-      "date": "2026-12-15",
-      "time": "17:00",
-      "timeType": "event",
-      "channels": [],
-      "broadcastStatus": "pending",
-      "local": false,
-      "national": false,
-      "venueStatus": "pending",
-      "note": "Partido único; TV argentina y estadio pendientes.",
-      "sources": [
-        {
-          "name": "RFEF · horarios oficiales de dieciseisavos",
-          "url": "https://rfef.es/es/noticias/fechas-horarios-y-televisiones-de-los-dieciseisavos-de-copa"
-        }
-      ],
-      "verifiedAt": "2026-12-05T10:03:46Z"
-    },
-    {
-      "id": "copa-del-rey-2026-2026-12-15-zaragoza-barcelona",
-      "sport": "Fútbol",
-      "competition": "Copa del Rey",
-      "title": "Real Zaragoza vs. Barcelona · Dieciseisavos",
       "date": "2026-12-15",
       "time": "17:00",
       "timeType": "event",
@@ -3401,6 +3152,76 @@
         }
       ],
       "verifiedAt": "2026-12-04T10:01:34Z"
+    },
+    {
+      "id": "copa-del-rey-2026-2026-12-15-cartagena-sevilla",
+      "sport": "Fútbol",
+      "competition": "Copa del Rey",
+      "title": "FC Cartagena vs. Sevilla FC · Dieciseisavos",
+      "date": "2026-12-15",
+      "time": "17:00",
+      "timeType": "event",
+      "channels": [],
+      "broadcastStatus": "pending",
+      "local": false,
+      "national": false,
+      "venueStatus": "pending",
+      "note": "Partido único; TV argentina y estadio pendientes.",
+      "sources": [
+        {
+          "name": "RFEF · horarios oficiales de dieciseisavos",
+          "url": "https://rfef.es/es/noticias/fechas-horarios-y-televisiones-de-los-dieciseisavos-de-copa"
+        }
+      ],
+      "verifiedAt": "2026-12-05T10:03:46Z"
+    },
+    {
+      "id": "carabao-cup-2026-12-15-manchester-city-bradford-city",
+      "sport": "Fútbol",
+      "competition": "Carabao Cup",
+      "title": "Manchester City vs. Bradford City",
+      "date": "2026-12-15",
+      "time": "17:00",
+      "timeType": "event",
+      "channels": [],
+      "broadcastStatus": "pending",
+      "local": false,
+      "national": false,
+      "venueStatus": "pending",
+      "note": "Cuartos de final; TV argentina y estadio pendientes.",
+      "sources": [
+        {
+          "name": "EFL · programación de cuartos de final",
+          "url": "https://www.efl.com/news/2026/november/04/carabao-cup-quarter-final-schedule-confirmed/"
+        },
+        {
+          "name": "EFL · fixture oficial de Carabao Cup",
+          "url": "https://www.efl.com/competitions/carabao-cup/"
+        }
+      ],
+      "verifiedAt": "2026-12-02T10:09:40Z"
+    },
+    {
+      "id": "copa-del-rey-2026-2026-12-15-zaragoza-barcelona",
+      "sport": "Fútbol",
+      "competition": "Copa del Rey",
+      "title": "Real Zaragoza vs. Barcelona · Dieciseisavos",
+      "date": "2026-12-15",
+      "time": "17:00",
+      "timeType": "event",
+      "channels": [],
+      "broadcastStatus": "pending",
+      "local": false,
+      "national": false,
+      "venueStatus": "pending",
+      "note": "Partido único; TV argentina y estadio pendientes.",
+      "sources": [
+        {
+          "name": "RFEF · horarios oficiales de dieciseisavos",
+          "url": "https://rfef.es/es/noticias/fechas-horarios-y-televisiones-de-los-dieciseisavos-de-copa"
+        }
+      ],
+      "verifiedAt": "2026-12-05T10:03:46Z"
     },
     {
       "id": "copa-del-rey-2026-2026-12-16-castellon-albacete",
@@ -3495,32 +3316,6 @@
       "verifiedAt": "2026-12-03T10:08:02Z"
     },
     {
-      "id": "carabao-cup-2026-12-16-liverpool-bournemouth",
-      "sport": "Fútbol",
-      "competition": "Carabao Cup",
-      "title": "Liverpool vs. Bournemouth",
-      "date": "2026-12-16",
-      "time": "17:00",
-      "timeType": "event",
-      "channels": [],
-      "broadcastStatus": "pending",
-      "local": false,
-      "national": false,
-      "venueStatus": "pending",
-      "note": "Cuartos de final; TV argentina y estadio pendientes.",
-      "sources": [
-        {
-          "name": "EFL · programación de cuartos de final",
-          "url": "https://www.efl.com/news/2026/november/04/carabao-cup-quarter-final-schedule-confirmed/"
-        },
-        {
-          "name": "EFL · fixture oficial de Carabao Cup",
-          "url": "https://www.efl.com/competitions/carabao-cup/"
-        }
-      ],
-      "verifiedAt": "2026-12-03T10:08:02Z"
-    },
-    {
       "id": "copa-del-rey-2026-2026-12-16-arosa-atletico",
       "sport": "Fútbol",
       "competition": "Copa del Rey",
@@ -3563,6 +3358,58 @@
         }
       ],
       "verifiedAt": "2026-12-05T10:03:46Z"
+    },
+    {
+      "id": "carabao-cup-2026-12-16-liverpool-bournemouth",
+      "sport": "Fútbol",
+      "competition": "Carabao Cup",
+      "title": "Liverpool vs. Bournemouth",
+      "date": "2026-12-16",
+      "time": "17:00",
+      "timeType": "event",
+      "channels": [],
+      "broadcastStatus": "pending",
+      "local": false,
+      "national": false,
+      "venueStatus": "pending",
+      "note": "Cuartos de final; TV argentina y estadio pendientes.",
+      "sources": [
+        {
+          "name": "EFL · programación de cuartos de final",
+          "url": "https://www.efl.com/news/2026/november/04/carabao-cup-quarter-final-schedule-confirmed/"
+        },
+        {
+          "name": "EFL · fixture oficial de Carabao Cup",
+          "url": "https://www.efl.com/competitions/carabao-cup/"
+        }
+      ],
+      "verifiedAt": "2026-12-03T10:08:02Z"
+    },
+    {
+      "id": "coppa-italia-2026-12-16-napoli-fiorentina",
+      "sport": "Fútbol",
+      "competition": "Coppa Italia",
+      "title": "Napoli vs. Fiorentina · Octavos",
+      "date": "2026-12-16",
+      "time": "17:00",
+      "timeType": "event",
+      "channels": [],
+      "broadcastStatus": "pending",
+      "local": false,
+      "national": false,
+      "venueStatus": "pending",
+      "note": "Octavos; TV argentina y estadio pendientes.",
+      "sources": [
+        {
+          "name": "Lega Serie A · calendario oficial de Coppa Italia",
+          "url": "https://www.legaseriea.it/coppa-italia/calendario-risultati"
+        },
+        {
+          "name": "Lega Serie A · comunicado oficial de octavos",
+          "url": "https://images.legaseriea.it/image/private/fl_attachment/prd/qjnvqhxncduomw2tziqz.pdf"
+        }
+      ],
+      "verifiedAt": "2026-12-04T10:01:34Z"
     },
     {
       "id": "copa-del-rey-2026-2026-12-16-rayo-majadahonda-osasuna",
@@ -3609,30 +3456,26 @@
       "verifiedAt": "2026-12-05T10:03:46Z"
     },
     {
-      "id": "coppa-italia-2026-12-16-napoli-fiorentina",
+      "id": "copa-del-rey-2026-2026-12-17-cadiz-sporting",
       "sport": "Fútbol",
-      "competition": "Coppa Italia",
-      "title": "Napoli vs. Fiorentina · Octavos",
-      "date": "2026-12-16",
-      "time": "17:00",
+      "competition": "Copa del Rey",
+      "title": "Cádiz CF vs. Sporting de Gijón · Dieciseisavos",
+      "date": "2026-12-17",
+      "time": "15:00",
       "timeType": "event",
       "channels": [],
       "broadcastStatus": "pending",
       "local": false,
       "national": false,
       "venueStatus": "pending",
-      "note": "Octavos; TV argentina y estadio pendientes.",
+      "note": "Partido único; TV argentina y estadio pendientes.",
       "sources": [
         {
-          "name": "Lega Serie A · calendario oficial de Coppa Italia",
-          "url": "https://www.legaseriea.it/coppa-italia/calendario-risultati"
-        },
-        {
-          "name": "Lega Serie A · comunicado oficial de octavos",
-          "url": "https://images.legaseriea.it/image/private/fl_attachment/prd/qjnvqhxncduomw2tziqz.pdf"
+          "name": "RFEF · horarios oficiales de dieciseisavos",
+          "url": "https://rfef.es/es/noticias/fechas-horarios-y-televisiones-de-los-dieciseisavos-de-copa"
         }
       ],
-      "verifiedAt": "2026-12-04T10:01:34Z"
+      "verifiedAt": "2026-12-05T10:03:46Z"
     },
     {
       "id": "copa-del-rey-2026-2026-12-17-andorra-tenerife",
@@ -3655,28 +3498,6 @@
         }
       ],
       "verifiedAt": "2026-12-08T10:02:22Z"
-    },
-    {
-      "id": "copa-del-rey-2026-2026-12-17-cadiz-sporting",
-      "sport": "Fútbol",
-      "competition": "Copa del Rey",
-      "title": "Cádiz CF vs. Sporting de Gijón · Dieciseisavos",
-      "date": "2026-12-17",
-      "time": "15:00",
-      "timeType": "event",
-      "channels": [],
-      "broadcastStatus": "pending",
-      "local": false,
-      "national": false,
-      "venueStatus": "pending",
-      "note": "Partido único; TV argentina y estadio pendientes.",
-      "sources": [
-        {
-          "name": "RFEF · horarios oficiales de dieciseisavos",
-          "url": "https://rfef.es/es/noticias/fechas-horarios-y-televisiones-de-los-dieciseisavos-de-copa"
-        }
-      ],
-      "verifiedAt": "2026-12-05T10:03:46Z"
     },
     {
       "id": "carabao-cup-2026-12-17-fleetwood-town-everton",
@@ -3859,50 +3680,6 @@
       "verifiedAt": "2026-12-06T10:05:33Z"
     },
     {
-      "id": "bundesliga-2026-12-19-augsburg-paderborn",
-      "sport": "Fútbol",
-      "competition": "Bundesliga",
-      "title": "FC Augsburg vs. SC Paderborn 07",
-      "date": "2026-12-19",
-      "time": "11:30",
-      "timeType": "event",
-      "channels": [],
-      "broadcastStatus": "pending",
-      "local": false,
-      "national": false,
-      "venueStatus": "pending",
-      "note": "TV argentina y estadio pendientes.",
-      "sources": [
-        {
-          "name": "Bundesliga · fecha 14 oficial",
-          "url": "https://www.bundesliga.com/en/bundesliga/matchday/cn/14"
-        }
-      ],
-      "verifiedAt": "2026-12-06T10:05:33Z"
-    },
-    {
-      "id": "bundesliga-2026-12-19-elversberg-hamburg",
-      "sport": "Fútbol",
-      "competition": "Bundesliga",
-      "title": "SV Elversberg vs. Hamburger SV",
-      "date": "2026-12-19",
-      "time": "11:30",
-      "timeType": "event",
-      "channels": [],
-      "broadcastStatus": "pending",
-      "local": false,
-      "national": false,
-      "venueStatus": "pending",
-      "note": "TV argentina y estadio pendientes.",
-      "sources": [
-        {
-          "name": "Bundesliga · fecha 14 oficial",
-          "url": "https://www.bundesliga.com/en/bundesliga/matchday/cn/14"
-        }
-      ],
-      "verifiedAt": "2026-12-06T10:05:33Z"
-    },
-    {
       "id": "bundesliga-2026-12-19-leverkusen-frankfurt",
       "sport": "Fútbol",
       "competition": "Bundesliga",
@@ -3925,10 +3702,54 @@
       "verifiedAt": "2026-12-06T10:05:33Z"
     },
     {
+      "id": "bundesliga-2026-12-19-augsburg-paderborn",
+      "sport": "Fútbol",
+      "competition": "Bundesliga",
+      "title": "FC Augsburg vs. SC Paderborn 07",
+      "date": "2026-12-19",
+      "time": "11:30",
+      "timeType": "event",
+      "channels": [],
+      "broadcastStatus": "pending",
+      "local": false,
+      "national": false,
+      "venueStatus": "pending",
+      "note": "TV argentina y estadio pendientes.",
+      "sources": [
+        {
+          "name": "Bundesliga · fecha 14 oficial",
+          "url": "https://www.bundesliga.com/en/bundesliga/matchday/cn/14"
+        }
+      ],
+      "verifiedAt": "2026-12-06T10:05:33Z"
+    },
+    {
       "id": "bundesliga-2026-12-19-mainz-koln",
       "sport": "Fútbol",
       "competition": "Bundesliga",
       "title": "Mainz 05 vs. FC Köln",
+      "date": "2026-12-19",
+      "time": "11:30",
+      "timeType": "event",
+      "channels": [],
+      "broadcastStatus": "pending",
+      "local": false,
+      "national": false,
+      "venueStatus": "pending",
+      "note": "TV argentina y estadio pendientes.",
+      "sources": [
+        {
+          "name": "Bundesliga · fecha 14 oficial",
+          "url": "https://www.bundesliga.com/en/bundesliga/matchday/cn/14"
+        }
+      ],
+      "verifiedAt": "2026-12-06T10:05:33Z"
+    },
+    {
+      "id": "bundesliga-2026-12-19-elversberg-hamburg",
+      "sport": "Fútbol",
+      "competition": "Bundesliga",
+      "title": "SV Elversberg vs. Hamburger SV",
       "date": "2026-12-19",
       "time": "11:30",
       "timeType": "event",
@@ -4079,10 +3900,10 @@
       "verifiedAt": "2026-12-06T10:05:33Z"
     },
     {
-      "id": "bundesliga-2026-12-19-leipzig-dortmund",
+      "id": "premier-league-2026-12-19-liverpool-tottenham",
       "sport": "Fútbol",
-      "competition": "Bundesliga",
-      "title": "RB Leipzig vs. Borussia Dortmund",
+      "competition": "Premier League",
+      "title": "Liverpool vs. Tottenham Hotspur",
       "date": "2026-12-19",
       "time": "14:30",
       "timeType": "event",
@@ -4094,8 +3915,8 @@
       "note": "TV argentina y estadio pendientes.",
       "sources": [
         {
-          "name": "Bundesliga · fecha 14 oficial",
-          "url": "https://www.bundesliga.com/en/bundesliga/matchday/cn/14"
+          "name": "Premier League · programación oficial de diciembre",
+          "url": "https://www.premierleague.com/en/news/4743152"
         }
       ],
       "verifiedAt": "2026-12-06T10:05:33Z"
@@ -4123,10 +3944,10 @@
       "verifiedAt": "2026-12-06T10:05:33Z"
     },
     {
-      "id": "premier-league-2026-12-19-liverpool-tottenham",
+      "id": "bundesliga-2026-12-19-leipzig-dortmund",
       "sport": "Fútbol",
-      "competition": "Premier League",
-      "title": "Liverpool vs. Tottenham Hotspur",
+      "competition": "Bundesliga",
+      "title": "RB Leipzig vs. Borussia Dortmund",
       "date": "2026-12-19",
       "time": "14:30",
       "timeType": "event",
@@ -4138,8 +3959,8 @@
       "note": "TV argentina y estadio pendientes.",
       "sources": [
         {
-          "name": "Premier League · programación oficial de diciembre",
-          "url": "https://www.premierleague.com/en/news/4743152"
+          "name": "Bundesliga · fecha 14 oficial",
+          "url": "https://www.bundesliga.com/en/bundesliga/matchday/cn/14"
         }
       ],
       "verifiedAt": "2026-12-06T10:05:33Z"
@@ -4393,28 +4214,6 @@
       "verifiedAt": "2026-12-07T10:01:31Z"
     },
     {
-      "id": "bundesliga-2026-12-20-union-hoffenheim",
-      "sport": "Fútbol",
-      "competition": "Bundesliga",
-      "title": "Union Berlin vs. TSG Hoffenheim",
-      "date": "2026-12-20",
-      "time": "13:30",
-      "timeType": "event",
-      "channels": [],
-      "broadcastStatus": "pending",
-      "local": false,
-      "national": false,
-      "venueStatus": "pending",
-      "note": "TV argentina y estadio pendientes.",
-      "sources": [
-        {
-          "name": "Bundesliga · fecha 14 oficial",
-          "url": "https://www.bundesliga.com/en/bundesliga/matchday/cn/14"
-        }
-      ],
-      "verifiedAt": "2026-12-07T10:01:31Z"
-    },
-    {
       "id": "premier-league-2026-12-20-arsenal-manchester-united",
       "sport": "Fútbol",
       "competition": "Premier League",
@@ -4432,6 +4231,28 @@
         {
           "name": "Premier League · programación oficial de diciembre",
           "url": "https://www.premierleague.com/en/news/4743152"
+        }
+      ],
+      "verifiedAt": "2026-12-07T10:01:31Z"
+    },
+    {
+      "id": "bundesliga-2026-12-20-union-hoffenheim",
+      "sport": "Fútbol",
+      "competition": "Bundesliga",
+      "title": "Union Berlin vs. TSG Hoffenheim",
+      "date": "2026-12-20",
+      "time": "13:30",
+      "timeType": "event",
+      "channels": [],
+      "broadcastStatus": "pending",
+      "local": false,
+      "national": false,
+      "venueStatus": "pending",
+      "note": "TV argentina y estadio pendientes.",
+      "sources": [
+        {
+          "name": "Bundesliga · fecha 14 oficial",
+          "url": "https://www.bundesliga.com/en/bundesliga/matchday/cn/14"
         }
       ],
       "verifiedAt": "2026-12-07T10:01:31Z"
@@ -4723,8 +4544,8 @@
       "verifiedAt": "2026-12-05T10:03:46Z"
     }
   ],
-  "updatedAt": "2026-12-09T10:03:07Z",
-  "coverageThrough": "2026-12-22",
+  "updatedAt": "2026-12-10T10:03:41Z",
+  "coverageThrough": "2026-12-23",
   "warnings": [
     "ESPN Argentina: la grilla reciente no fue accesible completa; emisiones no confirmadas siguen pendientes.",
     "Trofeo de Campeones: rival, horario y TV pendientes; sede confirmada en el Kempes.",
@@ -4732,7 +4553,7 @@
     "Korn Ferry Tour: temporada finalizada; sin torneos dentro de la ventana revisada.",
     "Premier Padel Finals: cuartos confirmados; semifinales y finales dependen de resultados.",
     "Copa del Rey: TV argentina pendiente para toda la ronda.",
-    "Next Gen ATP Finals: tres cruces iniciales no tienen hora fija; señal ESPN exacta en Argentina pendiente.",
+    "Next Gen ATP Finals: los segundos cruces de cada sesión no tienen hora fija; señal ESPN exacta en Argentina pendiente.",
     "Selecciones de básquet y Davis en febrero: horarios, sedes y TV todavía pendientes."
   ],
   "padelTopPairs": {
