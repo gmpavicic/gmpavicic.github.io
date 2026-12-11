@@ -1,73 +1,6 @@
 {
   "events": [
     {
-      "id": "pga-hero-world-challenge-2026",
-      "sport": "Golf",
-      "competition": "PGA Tour",
-      "title": "Hero World Challenge",
-      "date": "2026-12-03",
-      "endDate": "2026-12-06",
-      "time": "12:46",
-      "timeType": "event",
-      "channels": [],
-      "broadcastStatus": "pending",
-      "local": false,
-      "national": false,
-      "venue": "Albany Golf Course",
-      "city": "New Providence, Bahamas",
-      "venueStatus": "confirmed",
-      "note": "Ronda final: primera salida 12:46; TV argentina pendiente.",
-      "sources": [
-        {
-          "name": "PGA Tour · tee-times oficiales, ronda final",
-          "url": "https://www.pgatour.com/tournaments/2026/hero-world-challenge/R2026478/tee-times"
-        }
-      ],
-      "verifiedAt": "2026-12-06T10:05:33Z"
-    },
-    {
-      "id": "coppa-italia-2026-12-03-juventus-sassuolo",
-      "sport": "Fútbol",
-      "competition": "Coppa Italia",
-      "title": "Juventus vs. Sassuolo · Octavos",
-      "date": "2026-12-03",
-      "time": "16:00",
-      "timeType": "event",
-      "channels": [],
-      "broadcastStatus": "pending",
-      "local": false,
-      "national": false,
-      "note": "TV argentina pendiente.",
-      "sources": [
-        {
-          "name": "Lega Serie A · calendario oficial de Coppa Italia",
-          "url": "https://www.legaseriea.it/coppa-italia/calendario-risultati"
-        }
-      ],
-      "verifiedAt": "2026-11-20T10:00:00Z"
-    },
-    {
-      "id": "premier-league-2026-12-03-tottenham-fulham",
-      "sport": "Fútbol",
-      "competition": "Premier League",
-      "title": "Tottenham Hotspur vs. Fulham",
-      "date": "2026-12-03",
-      "time": "17:00",
-      "timeType": "event",
-      "channels": [],
-      "broadcastStatus": "pending",
-      "local": false,
-      "national": false,
-      "note": "TV argentina pendiente.",
-      "sources": [
-        {
-          "name": "Premier League · fixture oficial de diciembre",
-          "url": "https://www.premierleague.com/en/news/4743152/fixture-amendments-for-premier-league-matches-in-december/"
-        }
-      ],
-      "verifiedAt": "2026-11-20T10:00:00Z"
-    },
-    {
       "id": "f1-abu-dhabi-2026-fp1",
       "sport": "Fórmula 1",
       "competition": "Fórmula 1 · GP de Abu Dhabi",
@@ -1846,7 +1779,7 @@
       "venue": "Dye's Valley Course y Sawgrass Country Club",
       "city": "Ponte Vedra Beach, Florida",
       "venueStatus": "confirmed",
-      "note": "Final Stage; primeras salidas 10:15. TV argentina pendiente.",
+      "note": "Final Stage; segunda ronda, primeras salidas 10:15. TV argentina pendiente.",
       "sources": [
         {
           "name": "PGA Tour · Final Stage 2026",
@@ -1857,7 +1790,7 @@
           "url": "https://www.pgatour.com/tournaments/2026/pga-tour-q-school-presented-by-korn-ferry/R2026088/tee-times"
         }
       ],
-      "verifiedAt": "2026-12-10T10:03:41Z"
+      "verifiedAt": "2026-12-11T10:07:06Z"
     },
     {
       "id": "premier-padel-finals-2026-12-10-araujo-ortega-triay-salazar",
@@ -2071,9 +2004,45 @@
         {
           "name": "FIP · cuadro y cobertura de las Finals",
           "url": "https://www.padelfip.com/2026/12/the-draws-triay-salazar-to-make-their-debut-against-ortega-araujo-coello-tapia-face-di-nenno-and-navarro/"
+        },
+        {
+          "name": "Red Bull TV Argentina · transmisión oficial",
+          "url": "https://www.redbull.com/ar-es/events/premier-padel-barcelona-finals-2026/premier-padel-2024-donde-verlo"
         }
       ],
-      "verifiedAt": "2026-12-04T10:01:34Z"
+      "verifiedAt": "2026-12-11T10:07:06Z"
+    },
+    {
+      "id": "next-gen-atp-finals-2026-12-11-kumstat-basile",
+      "sport": "Tenis",
+      "competition": "ATP · Next Gen Finals",
+      "title": "Jan Kumstat vs. Pierluigi Basile",
+      "date": "2026-12-11",
+      "time": "10:00",
+      "timeType": "event",
+      "channels": [],
+      "broadcastStatus": "pending",
+      "local": false,
+      "national": false,
+      "venue": "Pala Calafiore",
+      "city": "Reggio Calabria, Italia",
+      "venueStatus": "confirmed",
+      "note": "Round robin · Grupo Azul; primer turno. ESPN tiene los derechos; señal argentina exacta pendiente.",
+      "sources": [
+        {
+          "name": "Next Gen ATP Finals · orden de juego oficial",
+          "url": "https://www.nextgenatpfinals.com/en/news/kouame-sakamoto-landaluce-cina-next-gen-atp-finals-day-3-preview"
+        },
+        {
+          "name": "Next Gen ATP Finals · programación oficial",
+          "url": "https://www.nextgenatpfinals.com/en/scores-centre/schedule"
+        },
+        {
+          "name": "Next Gen ATP Finals · TV oficial para Argentina",
+          "url": "https://www.nextgenatpfinals.com/en/tv-schedule"
+        }
+      ],
+      "verifiedAt": "2026-12-11T10:07:06Z"
     },
     {
       "id": "grant-thornton-invitational-2026",
@@ -2091,7 +2060,7 @@
       "venue": "Tiburón Golf Club",
       "city": "Naples, Florida",
       "venueStatus": "confirmed",
-      "note": "Torneo por equipos mixtos; primeras salidas 11:00. TV argentina pendiente.",
+      "note": "Torneo por equipos mixtos; primera ronda, salidas desde las 11:00. TV argentina pendiente.",
       "sources": [
         {
           "name": "Grant Thornton Invitational · calendario oficial",
@@ -2102,7 +2071,7 @@
           "url": "https://www.pgatour.com/leaderboard"
         }
       ],
-      "verifiedAt": "2026-12-10T10:03:41Z"
+      "verifiedAt": "2026-12-11T10:07:06Z"
     },
     {
       "id": "premier-padel-finals-2026-12-11-fernandez-calvo-osoro-virseda",
@@ -2130,9 +2099,45 @@
         {
           "name": "FIP · cuadro y cobertura de las Finals",
           "url": "https://www.padelfip.com/2026/12/the-draws-triay-salazar-to-make-their-debut-against-ortega-araujo-coello-tapia-face-di-nenno-and-navarro/"
+        },
+        {
+          "name": "Red Bull TV Argentina · transmisión oficial",
+          "url": "https://www.redbull.com/ar-es/events/premier-padel-barcelona-finals-2026/premier-padel-2024-donde-verlo"
         }
       ],
-      "verifiedAt": "2026-12-04T10:01:34Z"
+      "verifiedAt": "2026-12-11T10:07:06Z"
+    },
+    {
+      "id": "next-gen-atp-finals-2026-12-11-landaluce-cina",
+      "sport": "Tenis",
+      "competition": "ATP · Next Gen Finals",
+      "title": "Martin Landaluce vs. Federico Cina",
+      "date": "2026-12-11",
+      "time": "15:30",
+      "timeType": "event",
+      "channels": [],
+      "broadcastStatus": "pending",
+      "local": false,
+      "national": false,
+      "venue": "Pala Calafiore",
+      "city": "Reggio Calabria, Italia",
+      "venueStatus": "confirmed",
+      "note": "Grupo Rojo; no antes de 15:30. ESPN tiene los derechos; señal argentina exacta pendiente.",
+      "sources": [
+        {
+          "name": "Next Gen ATP Finals · orden de juego oficial",
+          "url": "https://www.nextgenatpfinals.com/en/news/kouame-sakamoto-landaluce-cina-next-gen-atp-finals-day-3-preview"
+        },
+        {
+          "name": "Next Gen ATP Finals · programación oficial",
+          "url": "https://www.nextgenatpfinals.com/en/scores-centre/schedule"
+        },
+        {
+          "name": "Next Gen ATP Finals · TV oficial para Argentina",
+          "url": "https://www.nextgenatpfinals.com/en/tv-schedule"
+        }
+      ],
+      "verifiedAt": "2026-12-11T10:07:06Z"
     },
     {
       "id": "bundesliga-2026-12-11-hamburgo-schalke",
@@ -2204,9 +2209,45 @@
         {
           "name": "FIP · cuadro y cobertura de las Finals",
           "url": "https://www.padelfip.com/2026/12/the-draws-triay-salazar-to-make-their-debut-against-ortega-araujo-coello-tapia-face-di-nenno-and-navarro/"
+        },
+        {
+          "name": "Red Bull TV Argentina · transmisión oficial",
+          "url": "https://www.redbull.com/ar-es/events/premier-padel-barcelona-finals-2026/premier-padel-2024-donde-verlo"
         }
       ],
-      "verifiedAt": "2026-12-04T10:01:34Z"
+      "verifiedAt": "2026-12-11T10:07:06Z"
+    },
+    {
+      "id": "next-gen-atp-finals-2026-12-11-blanch-schwaerzler",
+      "sport": "Tenis",
+      "competition": "ATP · Next Gen Finals",
+      "title": "Darwin Blanch vs. Joel Schwaerzler",
+      "date": "2026-12-11",
+      "time": null,
+      "timeType": "pending",
+      "channels": [],
+      "broadcastStatus": "pending",
+      "local": false,
+      "national": false,
+      "venue": "Pala Calafiore",
+      "city": "Reggio Calabria, Italia",
+      "venueStatus": "confirmed",
+      "note": "Grupo Rojo; a continuación, sin hora fija. ESPN tiene los derechos; señal argentina exacta pendiente.",
+      "sources": [
+        {
+          "name": "Next Gen ATP Finals · orden de juego oficial",
+          "url": "https://www.nextgenatpfinals.com/en/news/kouame-sakamoto-landaluce-cina-next-gen-atp-finals-day-3-preview"
+        },
+        {
+          "name": "Next Gen ATP Finals · programación oficial",
+          "url": "https://www.nextgenatpfinals.com/en/scores-centre/schedule"
+        },
+        {
+          "name": "Next Gen ATP Finals · TV oficial para Argentina",
+          "url": "https://www.nextgenatpfinals.com/en/tv-schedule"
+        }
+      ],
+      "verifiedAt": "2026-12-11T10:07:06Z"
     },
     {
       "id": "premier-padel-finals-2026-12-11-lebron-augsburger-arce-tello",
@@ -2234,9 +2275,45 @@
         {
           "name": "FIP · cuadro y cobertura de las Finals",
           "url": "https://www.padelfip.com/2026/12/the-draws-triay-salazar-to-make-their-debut-against-ortega-araujo-coello-tapia-face-di-nenno-and-navarro/"
+        },
+        {
+          "name": "Red Bull TV Argentina · transmisión oficial",
+          "url": "https://www.redbull.com/ar-es/events/premier-padel-barcelona-finals-2026/premier-padel-2024-donde-verlo"
         }
       ],
-      "verifiedAt": "2026-12-04T10:01:34Z"
+      "verifiedAt": "2026-12-11T10:07:06Z"
+    },
+    {
+      "id": "next-gen-atp-finals-2026-12-11-kouame-sakamoto",
+      "sport": "Tenis",
+      "competition": "ATP · Next Gen Finals",
+      "title": "Moise Kouame vs. Rei Sakamoto",
+      "date": "2026-12-11",
+      "time": null,
+      "timeType": "pending",
+      "channels": [],
+      "broadcastStatus": "pending",
+      "local": false,
+      "national": false,
+      "venue": "Pala Calafiore",
+      "city": "Reggio Calabria, Italia",
+      "venueStatus": "confirmed",
+      "note": "Grupo Azul; a continuación, sin hora fija. ESPN tiene los derechos; señal argentina exacta pendiente.",
+      "sources": [
+        {
+          "name": "Next Gen ATP Finals · orden de juego oficial",
+          "url": "https://www.nextgenatpfinals.com/en/news/kouame-sakamoto-landaluce-cina-next-gen-atp-finals-day-3-preview"
+        },
+        {
+          "name": "Next Gen ATP Finals · programación oficial",
+          "url": "https://www.nextgenatpfinals.com/en/scores-centre/schedule"
+        },
+        {
+          "name": "Next Gen ATP Finals · TV oficial para Argentina",
+          "url": "https://www.nextgenatpfinals.com/en/tv-schedule"
+        }
+      ],
+      "verifiedAt": "2026-12-11T10:07:06Z"
     },
     {
       "id": "laliga-2026-12-12-levante-alaves",
@@ -2620,6 +2697,66 @@
         }
       ],
       "verifiedAt": "2026-12-08T10:02:22Z"
+    },
+    {
+      "id": "premier-padel-finals-2026-12-12-gonzalez-josemaria-ortega-araujo",
+      "sport": "Pádel",
+      "competition": "Premier Padel · Finals Barcelona",
+      "title": "González / Josemaría vs. Ortega / Araújo",
+      "date": "2026-12-12",
+      "time": null,
+      "timeType": "pending",
+      "channels": [
+        "Red Bull TV"
+      ],
+      "broadcastStatus": "confirmed",
+      "local": false,
+      "national": false,
+      "venue": "Palau Sant Jordi",
+      "city": "Barcelona, España",
+      "venueStatus": "confirmed",
+      "note": "Semifinal femenina; horario exacto pendiente.",
+      "sources": [
+        {
+          "name": "FIP · semifinal femenina confirmada",
+          "url": "https://www.padelfip.com/es/2026/12/la-despedida-de-salazar-y-el-abrazo-del-palau-sant-jordi-a-gemma-que-te-recuperes-pronto-ortega-y-araujo-a-semifinales/"
+        },
+        {
+          "name": "Red Bull TV Argentina · transmisión oficial",
+          "url": "https://www.redbull.com/ar-es/events/premier-padel-barcelona-finals-2026/premier-padel-2024-donde-verlo"
+        }
+      ],
+      "verifiedAt": "2026-12-11T10:07:06Z"
+    },
+    {
+      "id": "premier-padel-finals-2026-12-12-tapia-coello-stupaczuk-sanz",
+      "sport": "Pádel",
+      "competition": "Premier Padel · Finals Barcelona",
+      "title": "Tapia / Coello vs. Stupaczuk / Sanz",
+      "date": "2026-12-12",
+      "time": null,
+      "timeType": "pending",
+      "channels": [
+        "Red Bull TV"
+      ],
+      "broadcastStatus": "confirmed",
+      "local": false,
+      "national": false,
+      "venue": "Palau Sant Jordi",
+      "city": "Barcelona, España",
+      "venueStatus": "confirmed",
+      "note": "Semifinal masculina; horario exacto pendiente.",
+      "sources": [
+        {
+          "name": "FIP · semifinal masculina confirmada",
+          "url": "https://www.padelfip.com/es/2026/12/day1-coello-y-tapia-empiezan-con-fuerza-los-numeros-uno-se-mediran-en-semifinales-a-stupaczuk-y-sanz/"
+        },
+        {
+          "name": "Red Bull TV Argentina · transmisión oficial",
+          "url": "https://www.redbull.com/ar-es/events/premier-padel-barcelona-finals-2026/premier-padel-2024-donde-verlo"
+        }
+      ],
+      "verifiedAt": "2026-12-11T10:07:06Z"
     },
     {
       "id": "serie-a-2026-12-13-lazio-roma",
@@ -4544,21 +4681,21 @@
       "verifiedAt": "2026-12-05T10:03:46Z"
     }
   ],
-  "updatedAt": "2026-12-10T10:03:41Z",
-  "coverageThrough": "2026-12-23",
+  "updatedAt": "2026-12-11T10:07:06Z",
+  "coverageThrough": "2026-12-24",
   "warnings": [
     "ESPN Argentina: la grilla reciente no fue accesible completa; emisiones no confirmadas siguen pendientes.",
     "Trofeo de Campeones: rival, horario y TV pendientes; sede confirmada en el Kempes.",
     "Cabalén: no se publicó una nueva fecha confirmada dentro de los próximos 90 días.",
     "Korn Ferry Tour: temporada finalizada; sin torneos dentro de la ventana revisada.",
-    "Premier Padel Finals: cuartos confirmados; semifinales y finales dependen de resultados.",
+    "Premier Padel Finals: dos semifinales confirmadas; las restantes y las finales dependen de resultados.",
     "Copa del Rey: TV argentina pendiente para toda la ronda.",
     "Next Gen ATP Finals: los segundos cruces de cada sesión no tienen hora fija; señal ESPN exacta en Argentina pendiente.",
     "Selecciones de básquet y Davis en febrero: horarios, sedes y TV todavía pendientes."
   ],
   "padelTopPairs": {
     "rankingDate": "2026-12-07",
-    "verifiedAt": "2026-12-08T10:02:22Z",
+    "verifiedAt": "2026-12-11T10:07:06Z",
     "sources": [
       {
         "name": "FIP · ranking mundial individual 7/12",
