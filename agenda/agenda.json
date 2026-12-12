@@ -1,144 +1,6 @@
 {
   "events": [
     {
-      "id": "f1-abu-dhabi-2026-fp1",
-      "sport": "Fórmula 1",
-      "competition": "Fórmula 1 · GP de Abu Dhabi",
-      "title": "GP de Abu Dhabi · Práctica 1",
-      "date": "2026-12-04",
-      "time": "06:30",
-      "timeType": "event",
-      "channels": [],
-      "broadcastStatus": "pending",
-      "local": false,
-      "national": false,
-      "venue": "Yas Marina Circuit",
-      "city": "Abu Dhabi, Emiratos Árabes Unidos",
-      "venueStatus": "confirmed",
-      "note": "TV argentina pendiente.",
-      "sources": [
-        {
-          "name": "Fórmula 1 · horario oficial de Abu Dhabi",
-          "url": "https://www.formula1.com/en/racing/2026/united-arab-emirates"
-        }
-      ],
-      "verifiedAt": "2026-12-04T10:01:34Z"
-    },
-    {
-      "id": "f1-abu-dhabi-2026-fp2",
-      "sport": "Fórmula 1",
-      "competition": "Fórmula 1 · GP de Abu Dhabi",
-      "title": "GP de Abu Dhabi · Práctica 2",
-      "date": "2026-12-04",
-      "time": "10:00",
-      "timeType": "event",
-      "channels": [],
-      "broadcastStatus": "pending",
-      "local": false,
-      "national": false,
-      "venue": "Yas Marina Circuit",
-      "city": "Abu Dhabi, Emiratos Árabes Unidos",
-      "venueStatus": "confirmed",
-      "note": "TV argentina pendiente.",
-      "sources": [
-        {
-          "name": "Fórmula 1 · horario oficial de Abu Dhabi",
-          "url": "https://www.formula1.com/en/racing/2026/united-arab-emirates"
-        }
-      ],
-      "verifiedAt": "2026-12-04T10:01:34Z"
-    },
-    {
-      "id": "bundesliga-2026-12-04-bayern-paderborn",
-      "sport": "Fútbol",
-      "competition": "Bundesliga",
-      "title": "Bayern München vs. SC Paderborn 07",
-      "date": "2026-12-04",
-      "time": "16:30",
-      "timeType": "event",
-      "channels": [],
-      "broadcastStatus": "pending",
-      "local": false,
-      "national": false,
-      "venue": "Allianz Arena",
-      "city": "Múnich, Alemania",
-      "venueStatus": "confirmed",
-      "note": "Fecha 12; TV argentina pendiente.",
-      "sources": [
-        {
-          "name": "Bundesliga · fecha 12 oficial",
-          "url": "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/12"
-        }
-      ],
-      "verifiedAt": "2026-11-21T09:56:52Z"
-    },
-    {
-      "id": "serie-a-2026-12-04-bologna-roma",
-      "sport": "Fútbol",
-      "competition": "Serie A",
-      "title": "Bologna vs. Roma",
-      "date": "2026-12-04",
-      "time": "16:45",
-      "timeType": "event",
-      "channels": [],
-      "broadcastStatus": "pending",
-      "local": false,
-      "national": false,
-      "note": "Fecha 14; TV argentina pendiente.",
-      "sources": [
-        {
-          "name": "Lega Serie A · calendario oficial",
-          "url": "https://www.legaseriea.it/team/Bologna/schedule"
-        }
-      ],
-      "verifiedAt": "2026-11-21T09:56:52Z"
-    },
-    {
-      "id": "laliga-2026-12-04-alaves-espanyol",
-      "sport": "Fútbol",
-      "competition": "LaLiga",
-      "title": "Deportivo Alavés vs. Espanyol",
-      "date": "2026-12-04",
-      "time": "17:00",
-      "timeType": "event",
-      "channels": [],
-      "broadcastStatus": "pending",
-      "local": false,
-      "national": false,
-      "note": "Jornada 15; TV argentina pendiente.",
-      "sources": [
-        {
-          "name": "LALIGA · horarios oficiales de la jornada 15",
-          "url": "https://www.laliga.com/noticias/horarios-de-la-decimoquinta-jornada-de-laliga-ea-sports-2026-27"
-        }
-      ],
-      "verifiedAt": "2026-11-21T09:56:52Z"
-    },
-    {
-      "id": "argentina-femenina-uruguay-2026-12-04",
-      "sport": "Fútbol",
-      "competition": "Amistoso · Selección argentina femenina",
-      "title": "Argentina vs. Uruguay",
-      "date": "2026-12-04",
-      "time": "19:00",
-      "timeType": "event",
-      "channels": [],
-      "broadcastStatus": "pending",
-      "local": false,
-      "national": true,
-      "venue": "Estadio Claudio Fabián Tapia · Barracas Central",
-      "city": "Buenos Aires",
-      "venueStatus": "confirmed",
-      "note": "Amistoso internacional; TV argentina pendiente.",
-      "sources": [
-        {
-          "name": "AFA · amistoso ante Uruguay",
-          "url": "https://www.afa.com.ar/es/posts/la-seleccion-femenina-cerrara-la-fecha-fifa-ante-uruguay-en-barracas-central"
-        }
-      ],
-      "verifiedAt": "2026-11-28T10:04:17Z"
-    },
-    {
       "id": "f1-abu-dhabi-2026-p3",
       "sport": "Fórmula 1",
       "competition": "Fórmula 1 · GP de Abu Dhabi",
@@ -1779,7 +1641,7 @@
       "venue": "Dye's Valley Course y Sawgrass Country Club",
       "city": "Ponte Vedra Beach, Florida",
       "venueStatus": "confirmed",
-      "note": "Final Stage; segunda ronda, primeras salidas 10:15. TV argentina pendiente.",
+      "note": "Final Stage; salidas del sábado desde las 10:15. TV argentina pendiente.",
       "sources": [
         {
           "name": "PGA Tour · Final Stage 2026",
@@ -1790,7 +1652,7 @@
           "url": "https://www.pgatour.com/tournaments/2026/pga-tour-q-school-presented-by-korn-ferry/R2026088/tee-times"
         }
       ],
-      "verifiedAt": "2026-12-11T10:07:06Z"
+      "verifiedAt": "2026-12-12T10:00:39Z"
     },
     {
       "id": "premier-padel-finals-2026-12-10-araujo-ortega-triay-salazar",
@@ -2045,35 +1907,6 @@
       "verifiedAt": "2026-12-11T10:07:06Z"
     },
     {
-      "id": "grant-thornton-invitational-2026",
-      "sport": "Golf",
-      "competition": "PGA Tour",
-      "title": "Grant Thornton Invitational",
-      "date": "2026-12-11",
-      "endDate": "2026-12-13",
-      "time": "11:00",
-      "timeType": "event",
-      "channels": [],
-      "broadcastStatus": "pending",
-      "local": false,
-      "national": false,
-      "venue": "Tiburón Golf Club",
-      "city": "Naples, Florida",
-      "venueStatus": "confirmed",
-      "note": "Torneo por equipos mixtos; primera ronda, salidas desde las 11:00. TV argentina pendiente.",
-      "sources": [
-        {
-          "name": "Grant Thornton Invitational · calendario oficial",
-          "url": "https://grantthorntoninvitational.com/tournament-info/schedule-of-events/"
-        },
-        {
-          "name": "PGA Tour · horarios oficiales",
-          "url": "https://www.pgatour.com/leaderboard"
-        }
-      ],
-      "verifiedAt": "2026-12-11T10:07:06Z"
-    },
-    {
       "id": "premier-padel-finals-2026-12-11-fernandez-calvo-osoro-virseda",
       "sport": "Pádel",
       "competition": "Premier Padel · Finals Barcelona",
@@ -2106,6 +1939,35 @@
         }
       ],
       "verifiedAt": "2026-12-11T10:07:06Z"
+    },
+    {
+      "id": "grant-thornton-invitational-2026",
+      "sport": "Golf",
+      "competition": "PGA Tour",
+      "title": "Grant Thornton Invitational",
+      "date": "2026-12-11",
+      "endDate": "2026-12-13",
+      "time": "13:00",
+      "timeType": "broadcast",
+      "channels": [],
+      "broadcastStatus": "pending",
+      "local": false,
+      "national": false,
+      "venue": "Tiburón Golf Club",
+      "city": "Naples, Florida",
+      "venueStatus": "confirmed",
+      "note": "Segunda ronda; producción oficial desde las 13:00. TV argentina pendiente.",
+      "sources": [
+        {
+          "name": "Grant Thornton Invitational · calendario oficial",
+          "url": "https://grantthorntoninvitational.com/tournament-info/schedule-of-events/"
+        },
+        {
+          "name": "PGA Tour · horarios oficiales",
+          "url": "https://www.pgatour.com/leaderboard"
+        }
+      ],
+      "verifiedAt": "2026-12-12T10:00:39Z"
     },
     {
       "id": "next-gen-atp-finals-2026-12-11-landaluce-cina",
@@ -2316,6 +2178,36 @@
       "verifiedAt": "2026-12-11T10:07:06Z"
     },
     {
+      "id": "premier-padel-finals-2026-12-12-gonzalez-josemaria-ortega-araujo",
+      "sport": "Pádel",
+      "competition": "Premier Padel · Finals Barcelona",
+      "title": "González / Josemaría vs. Ortega / Araújo",
+      "date": "2026-12-12",
+      "time": "07:00",
+      "timeType": "event",
+      "channels": [
+        "Red Bull TV"
+      ],
+      "broadcastStatus": "confirmed",
+      "local": false,
+      "national": false,
+      "venue": "Palau Sant Jordi",
+      "city": "Barcelona, España",
+      "venueStatus": "confirmed",
+      "note": "Semifinal femenina; primer turno.",
+      "sources": [
+        {
+          "name": "FIP · orden de juego oficial del sábado 12/12",
+          "url": "https://www.padelfip.com/wp-content/uploads/2025/12/ORDER-OF-PLAY-SATURDAY-12-DECEMBER-2026-1.pdf"
+        },
+        {
+          "name": "Red Bull TV Argentina · transmisión oficial",
+          "url": "https://www.redbull.com/ar-es/events/premier-padel-barcelona-finals-2026/premier-padel-2024-donde-verlo"
+        }
+      ],
+      "verifiedAt": "2026-12-12T10:00:39Z"
+    },
+    {
       "id": "laliga-2026-12-12-levante-alaves",
       "sport": "Fútbol",
       "competition": "LaLiga",
@@ -2446,6 +2338,36 @@
         }
       ],
       "verifiedAt": "2026-11-29T10:03:52Z"
+    },
+    {
+      "id": "premier-padel-finals-2026-12-12-fernandez-calvo-icardo-jensen",
+      "sport": "Pádel",
+      "competition": "Premier Padel · Finals Barcelona",
+      "title": "Fernández / Calvo vs. Icardo / Jensen",
+      "date": "2026-12-12",
+      "time": "12:00",
+      "timeType": "event",
+      "channels": [
+        "Red Bull TV"
+      ],
+      "broadcastStatus": "confirmed",
+      "local": false,
+      "national": false,
+      "venue": "Palau Sant Jordi",
+      "city": "Barcelona, España",
+      "venueStatus": "confirmed",
+      "note": "Semifinal femenina; no antes de las 12:00.",
+      "sources": [
+        {
+          "name": "FIP · orden de juego oficial del sábado 12/12",
+          "url": "https://www.padelfip.com/wp-content/uploads/2025/12/ORDER-OF-PLAY-SATURDAY-12-DECEMBER-2026-1.pdf"
+        },
+        {
+          "name": "Red Bull TV Argentina · transmisión oficial",
+          "url": "https://www.redbull.com/ar-es/events/premier-padel-barcelona-finals-2026/premier-padel-2024-donde-verlo"
+        }
+      ],
+      "verifiedAt": "2026-12-12T10:00:39Z"
     },
     {
       "id": "premier-league-2026-12-12-fulham-brentford",
@@ -2624,6 +2546,78 @@
       "verifiedAt": "2026-11-29T10:03:52Z"
     },
     {
+      "id": "next-gen-atp-finals-2026-12-12-landaluce-sakamoto",
+      "sport": "Tenis",
+      "competition": "ATP · Next Gen Finals",
+      "title": "Martin Landaluce vs. Rei Sakamoto",
+      "date": "2026-12-12",
+      "time": "15:00",
+      "timeType": "event",
+      "channels": [],
+      "broadcastStatus": "pending",
+      "local": false,
+      "national": false,
+      "venue": "Pala Calafiore",
+      "city": "Reggio Calabria, Italia",
+      "venueStatus": "confirmed",
+      "note": "Semifinal; ESPN tiene los derechos y la señal argentina exacta sigue pendiente.",
+      "sources": [
+        {
+          "name": "Next Gen ATP Finals · semifinales y cuadro oficial",
+          "url": "https://www.nextgenatpfinals.com/en/news/kouame-sakamoto-next-gen-atp-finals-2026-friday"
+        },
+        {
+          "name": "Next Gen ATP Finals · orden de juego oficial",
+          "url": "https://www.nextgenatpfinals.com/en/scores-centre/schedule"
+        },
+        {
+          "name": "Next Gen ATP Finals · horarios oficiales",
+          "url": "https://www.nextgenatpfinals.com/en/news/next-gen-atp-finals-2026-history-draw-schedule"
+        },
+        {
+          "name": "Next Gen ATP Finals · TV oficial para Argentina",
+          "url": "https://www.nextgenatpfinals.com/en/tv-schedule"
+        }
+      ],
+      "verifiedAt": "2026-12-12T10:00:39Z"
+    },
+    {
+      "id": "next-gen-atp-finals-2026-12-12-kumstat-blanch",
+      "sport": "Tenis",
+      "competition": "ATP · Next Gen Finals",
+      "title": "Jan Kumstat vs. Darwin Blanch",
+      "date": "2026-12-12",
+      "time": "16:30",
+      "timeType": "event",
+      "channels": [],
+      "broadcastStatus": "pending",
+      "local": false,
+      "national": false,
+      "venue": "Pala Calafiore",
+      "city": "Reggio Calabria, Italia",
+      "venueStatus": "confirmed",
+      "note": "Semifinal; no antes de las 16:30. Señal ESPN exacta en Argentina pendiente.",
+      "sources": [
+        {
+          "name": "Next Gen ATP Finals · semifinales y cuadro oficial",
+          "url": "https://www.nextgenatpfinals.com/en/news/kouame-sakamoto-next-gen-atp-finals-2026-friday"
+        },
+        {
+          "name": "Next Gen ATP Finals · orden de juego oficial",
+          "url": "https://www.nextgenatpfinals.com/en/scores-centre/schedule"
+        },
+        {
+          "name": "Next Gen ATP Finals · horarios oficiales",
+          "url": "https://www.nextgenatpfinals.com/en/news/next-gen-atp-finals-2026-history-draw-schedule"
+        },
+        {
+          "name": "Next Gen ATP Finals · TV oficial para Argentina",
+          "url": "https://www.nextgenatpfinals.com/en/tv-schedule"
+        }
+      ],
+      "verifiedAt": "2026-12-12T10:00:39Z"
+    },
+    {
       "id": "serie-a-2026-12-12-como-bologna",
       "sport": "Fútbol",
       "competition": "Serie A",
@@ -2699,10 +2693,10 @@
       "verifiedAt": "2026-12-08T10:02:22Z"
     },
     {
-      "id": "premier-padel-finals-2026-12-12-gonzalez-josemaria-ortega-araujo",
+      "id": "premier-padel-finals-2026-12-12-lebron-augsburger-galan-chingotto",
       "sport": "Pádel",
       "competition": "Premier Padel · Finals Barcelona",
-      "title": "González / Josemaría vs. Ortega / Araújo",
+      "title": "Lebrón / Augsburger vs. Galán / Chingotto",
       "date": "2026-12-12",
       "time": null,
       "timeType": "pending",
@@ -2715,18 +2709,18 @@
       "venue": "Palau Sant Jordi",
       "city": "Barcelona, España",
       "venueStatus": "confirmed",
-      "note": "Semifinal femenina; horario exacto pendiente.",
+      "note": "Semifinal masculina; a continuación, sin hora fija.",
       "sources": [
         {
-          "name": "FIP · semifinal femenina confirmada",
-          "url": "https://www.padelfip.com/es/2026/12/la-despedida-de-salazar-y-el-abrazo-del-palau-sant-jordi-a-gemma-que-te-recuperes-pronto-ortega-y-araujo-a-semifinales/"
+          "name": "FIP · orden de juego oficial del sábado 12/12",
+          "url": "https://www.padelfip.com/wp-content/uploads/2025/12/ORDER-OF-PLAY-SATURDAY-12-DECEMBER-2026-1.pdf"
         },
         {
           "name": "Red Bull TV Argentina · transmisión oficial",
           "url": "https://www.redbull.com/ar-es/events/premier-padel-barcelona-finals-2026/premier-padel-2024-donde-verlo"
         }
       ],
-      "verifiedAt": "2026-12-11T10:07:06Z"
+      "verifiedAt": "2026-12-12T10:00:39Z"
     },
     {
       "id": "premier-padel-finals-2026-12-12-tapia-coello-stupaczuk-sanz",
@@ -2745,18 +2739,18 @@
       "venue": "Palau Sant Jordi",
       "city": "Barcelona, España",
       "venueStatus": "confirmed",
-      "note": "Semifinal masculina; horario exacto pendiente.",
+      "note": "Semifinal masculina; a continuación, sin hora fija.",
       "sources": [
         {
-          "name": "FIP · semifinal masculina confirmada",
-          "url": "https://www.padelfip.com/es/2026/12/day1-coello-y-tapia-empiezan-con-fuerza-los-numeros-uno-se-mediran-en-semifinales-a-stupaczuk-y-sanz/"
+          "name": "FIP · orden de juego oficial del sábado 12/12",
+          "url": "https://www.padelfip.com/wp-content/uploads/2025/12/ORDER-OF-PLAY-SATURDAY-12-DECEMBER-2026-1.pdf"
         },
         {
           "name": "Red Bull TV Argentina · transmisión oficial",
           "url": "https://www.redbull.com/ar-es/events/premier-padel-barcelona-finals-2026/premier-padel-2024-donde-verlo"
         }
       ],
-      "verifiedAt": "2026-12-11T10:07:06Z"
+      "verifiedAt": "2026-12-12T10:00:39Z"
     },
     {
       "id": "serie-a-2026-12-13-lazio-roma",
@@ -4681,21 +4675,21 @@
       "verifiedAt": "2026-12-05T10:03:46Z"
     }
   ],
-  "updatedAt": "2026-12-11T10:07:06Z",
-  "coverageThrough": "2026-12-24",
+  "updatedAt": "2026-12-12T10:00:39Z",
+  "coverageThrough": "2026-12-25",
   "warnings": [
     "ESPN Argentina: la grilla reciente no fue accesible completa; emisiones no confirmadas siguen pendientes.",
     "Trofeo de Campeones: rival, horario y TV pendientes; sede confirmada en el Kempes.",
     "Cabalén: no se publicó una nueva fecha confirmada dentro de los próximos 90 días.",
     "Korn Ferry Tour: temporada finalizada; sin torneos dentro de la ventana revisada.",
-    "Premier Padel Finals: dos semifinales confirmadas; las restantes y las finales dependen de resultados.",
+    "Premier Padel Finals: cuatro semifinales confirmadas; las finales dependen de resultados.",
     "Copa del Rey: TV argentina pendiente para toda la ronda.",
-    "Next Gen ATP Finals: los segundos cruces de cada sesión no tienen hora fija; señal ESPN exacta en Argentina pendiente.",
+    "Next Gen ATP Finals: semifinales confirmadas; señal ESPN exacta en Argentina pendiente.",
     "Selecciones de básquet y Davis en febrero: horarios, sedes y TV todavía pendientes."
   ],
   "padelTopPairs": {
     "rankingDate": "2026-12-07",
-    "verifiedAt": "2026-12-11T10:07:06Z",
+    "verifiedAt": "2026-12-12T10:00:39Z",
     "sources": [
       {
         "name": "FIP · ranking mundial individual 7/12",
