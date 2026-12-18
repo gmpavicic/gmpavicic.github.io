@@ -1,283 +1,6 @@
 {
   "events": [
     {
-      "id": "premier-padel-finals-2026-12-10-josemaria-gonzalez-alonso-guinart",
-      "sport": "Pádel",
-      "competition": "Premier Padel · Finals Barcelona",
-      "title": "Josemaría / González vs. Alonso / Guinart",
-      "date": "2026-12-10",
-      "time": "09:00",
-      "timeType": "event",
-      "channels": [
-        "Red Bull TV"
-      ],
-      "broadcastStatus": "confirmed",
-      "local": false,
-      "national": false,
-      "venue": "Palau Sant Jordi",
-      "city": "Barcelona, España",
-      "venueStatus": "confirmed",
-      "note": "Cuartos de final femeninos.",
-      "sources": [
-        {
-          "name": "FIP · orden de juego del jueves 10/12",
-          "url": "https://www.padelfip.com/wp-content/uploads/2025/12/ORDER-OF-PLAY-THURSDAY-10-DECEMBER-2026.pdf"
-        },
-        {
-          "name": "FIP · cuadro y cobertura de las Finals",
-          "url": "https://www.padelfip.com/2026/12/the-draws-triay-salazar-to-make-their-debut-against-ortega-araujo-coello-tapia-face-di-nenno-and-navarro/"
-        }
-      ],
-      "verifiedAt": "2026-12-04T10:01:34Z"
-    },
-    {
-      "id": "pga-tour-q-school-2026",
-      "sport": "Golf",
-      "competition": "PGA Tour · Q-School",
-      "title": "PGA Tour Q-School presented by Korn Ferry",
-      "date": "2026-12-10",
-      "endDate": "2026-12-13",
-      "time": "09:20",
-      "timeType": "event",
-      "channels": [],
-      "broadcastStatus": "pending",
-      "local": false,
-      "national": false,
-      "venue": "Dye's Valley Course y Sawgrass Country Club",
-      "city": "Ponte Vedra Beach, Florida",
-      "venueStatus": "confirmed",
-      "note": "Ronda final; salidas ajustadas por clima desde las 09:20. TV argentina pendiente.",
-      "sources": [
-        {
-          "name": "PGA Tour · horarios y cobertura de la ronda final",
-          "url": "https://www.pgatour.com/article/news/latest/2026/12/07/how-to-watch-pga-tour-q-school-presented-by-korn-ferry-tv-times-coverage-details-leaderboard-updates"
-        },
-        {
-          "name": "PGA Tour · tee-times oficiales",
-          "url": "https://www.pgatour.com/korn-ferry-tour/tournaments/2026/pga-tour-q-school-presented-by-korn-ferry/R2026088/tee-times"
-        }
-      ],
-      "verifiedAt": "2026-12-13T10:03:07Z"
-    },
-    {
-      "id": "next-gen-atp-finals-2026-12-10-sakamoto-basile",
-      "sport": "Tenis",
-      "competition": "ATP · Next Gen Finals",
-      "title": "Rei Sakamoto vs. Pierluigi Basile",
-      "date": "2026-12-10",
-      "time": "10:00",
-      "timeType": "event",
-      "channels": [],
-      "broadcastStatus": "pending",
-      "local": false,
-      "national": false,
-      "venue": "Pala Calafiore",
-      "city": "Reggio Calabria, Italia",
-      "venueStatus": "confirmed",
-      "note": "Round robin · Grupo Azul; primer turno. ESPN tiene los derechos; señal argentina exacta pendiente.",
-      "sources": [
-        {
-          "name": "Next Gen ATP Finals · orden de juego oficial",
-          "url": "https://www.nextgenatpfinals.com/en/news/landaluce-blanch-kouame-kumstat-next-gen-atp-finals-2026-day-2-preview"
-        },
-        {
-          "name": "Next Gen ATP Finals · programación oficial",
-          "url": "https://www.nextgenatpfinals.com/en/scores-centre/schedule"
-        },
-        {
-          "name": "Next Gen ATP Finals · TV oficial para Argentina",
-          "url": "https://www.nextgenatpfinals.com/en/tv-schedule"
-        }
-      ],
-      "verifiedAt": "2026-12-10T10:03:41Z"
-    },
-    {
-      "id": "premier-padel-finals-2026-12-10-araujo-ortega-triay-salazar",
-      "sport": "Pádel",
-      "competition": "Premier Padel · Finals Barcelona",
-      "title": "Araujo / Ortega vs. Triay / Salazar",
-      "date": "2026-12-10",
-      "time": "13:00",
-      "timeType": "event",
-      "channels": [
-        "Red Bull TV"
-      ],
-      "broadcastStatus": "confirmed",
-      "local": false,
-      "national": false,
-      "venue": "Palau Sant Jordi",
-      "city": "Barcelona, España",
-      "venueStatus": "confirmed",
-      "note": "Cuartos de final femeninos; no antes de las 13:00.",
-      "sources": [
-        {
-          "name": "FIP · orden de juego del jueves 10/12",
-          "url": "https://www.padelfip.com/wp-content/uploads/2025/12/ORDER-OF-PLAY-THURSDAY-10-DECEMBER-2026.pdf"
-        },
-        {
-          "name": "FIP · cuadro y cobertura de las Finals",
-          "url": "https://www.padelfip.com/2026/12/the-draws-triay-salazar-to-make-their-debut-against-ortega-araujo-coello-tapia-face-di-nenno-and-navarro/"
-        }
-      ],
-      "verifiedAt": "2026-12-04T10:01:34Z"
-    },
-    {
-      "id": "next-gen-atp-finals-2026-12-10-cina-schwaerzler",
-      "sport": "Tenis",
-      "competition": "ATP · Next Gen Finals",
-      "title": "Federico Cina vs. Joel Schwaerzler",
-      "date": "2026-12-10",
-      "time": "15:30",
-      "timeType": "event",
-      "channels": [],
-      "broadcastStatus": "pending",
-      "local": false,
-      "national": false,
-      "venue": "Pala Calafiore",
-      "city": "Reggio Calabria, Italia",
-      "venueStatus": "confirmed",
-      "note": "Grupo Rojo; no antes de 15:30. ESPN tiene los derechos; señal argentina exacta pendiente.",
-      "sources": [
-        {
-          "name": "Next Gen ATP Finals · orden de juego oficial",
-          "url": "https://www.nextgenatpfinals.com/en/news/landaluce-blanch-kouame-kumstat-next-gen-atp-finals-2026-day-2-preview"
-        },
-        {
-          "name": "Next Gen ATP Finals · programación oficial",
-          "url": "https://www.nextgenatpfinals.com/en/scores-centre/schedule"
-        },
-        {
-          "name": "Next Gen ATP Finals · TV oficial para Argentina",
-          "url": "https://www.nextgenatpfinals.com/en/tv-schedule"
-        }
-      ],
-      "verifiedAt": "2026-12-10T10:03:41Z"
-    },
-    {
-      "id": "next-gen-atp-finals-2026-12-10-kouame-kumstat",
-      "sport": "Tenis",
-      "competition": "ATP · Next Gen Finals",
-      "title": "Moise Kouame vs. Jan Kumstat",
-      "date": "2026-12-10",
-      "time": null,
-      "timeType": "pending",
-      "channels": [],
-      "broadcastStatus": "pending",
-      "local": false,
-      "national": false,
-      "venue": "Pala Calafiore",
-      "city": "Reggio Calabria, Italia",
-      "venueStatus": "confirmed",
-      "note": "Grupo Azul; a continuación, sin hora fija. ESPN tiene los derechos; señal argentina exacta pendiente.",
-      "sources": [
-        {
-          "name": "Next Gen ATP Finals · orden de juego oficial",
-          "url": "https://www.nextgenatpfinals.com/en/news/landaluce-blanch-kouame-kumstat-next-gen-atp-finals-2026-day-2-preview"
-        },
-        {
-          "name": "Next Gen ATP Finals · programación oficial",
-          "url": "https://www.nextgenatpfinals.com/en/scores-centre/schedule"
-        },
-        {
-          "name": "Next Gen ATP Finals · TV oficial para Argentina",
-          "url": "https://www.nextgenatpfinals.com/en/tv-schedule"
-        }
-      ],
-      "verifiedAt": "2026-12-10T10:03:41Z"
-    },
-    {
-      "id": "next-gen-atp-finals-2026-12-10-landaluce-blanch",
-      "sport": "Tenis",
-      "competition": "ATP · Next Gen Finals",
-      "title": "Martin Landaluce vs. Darwin Blanch",
-      "date": "2026-12-10",
-      "time": null,
-      "timeType": "pending",
-      "channels": [],
-      "broadcastStatus": "pending",
-      "local": false,
-      "national": false,
-      "venue": "Pala Calafiore",
-      "city": "Reggio Calabria, Italia",
-      "venueStatus": "confirmed",
-      "note": "Grupo Rojo; a continuación, sin hora fija. ESPN tiene los derechos; señal argentina exacta pendiente.",
-      "sources": [
-        {
-          "name": "Next Gen ATP Finals · orden de juego oficial",
-          "url": "https://www.nextgenatpfinals.com/en/news/landaluce-blanch-kouame-kumstat-next-gen-atp-finals-2026-day-2-preview"
-        },
-        {
-          "name": "Next Gen ATP Finals · programación oficial",
-          "url": "https://www.nextgenatpfinals.com/en/scores-centre/schedule"
-        },
-        {
-          "name": "Next Gen ATP Finals · TV oficial para Argentina",
-          "url": "https://www.nextgenatpfinals.com/en/tv-schedule"
-        }
-      ],
-      "verifiedAt": "2026-12-10T10:03:41Z"
-    },
-    {
-      "id": "premier-padel-finals-2026-12-10-guerrero-yanguas-stupaczuk-sanz",
-      "sport": "Pádel",
-      "competition": "Premier Padel · Finals Barcelona",
-      "title": "Guerrero / Yanguas vs. Stupaczuk / Sanz",
-      "date": "2026-12-10",
-      "time": null,
-      "timeType": "pending",
-      "channels": [
-        "Red Bull TV"
-      ],
-      "broadcastStatus": "confirmed",
-      "local": false,
-      "national": false,
-      "venue": "Palau Sant Jordi",
-      "city": "Barcelona, España",
-      "venueStatus": "confirmed",
-      "note": "Cuartos masculinos; a continuación del partido previo.",
-      "sources": [
-        {
-          "name": "FIP · orden de juego del jueves 10/12",
-          "url": "https://www.padelfip.com/wp-content/uploads/2025/12/ORDER-OF-PLAY-THURSDAY-10-DECEMBER-2026.pdf"
-        },
-        {
-          "name": "FIP · cuadro y cobertura de las Finals",
-          "url": "https://www.padelfip.com/2026/12/the-draws-triay-salazar-to-make-their-debut-against-ortega-araujo-coello-tapia-face-di-nenno-and-navarro/"
-        }
-      ],
-      "verifiedAt": "2026-12-04T10:01:34Z"
-    },
-    {
-      "id": "premier-padel-finals-2026-12-10-tapia-coello-navarro-di-nenno",
-      "sport": "Pádel",
-      "competition": "Premier Padel · Finals Barcelona",
-      "title": "Tapia / Coello vs. Navarro / Di Nenno",
-      "date": "2026-12-10",
-      "time": null,
-      "timeType": "pending",
-      "channels": [
-        "Red Bull TV"
-      ],
-      "broadcastStatus": "confirmed",
-      "local": false,
-      "national": false,
-      "venue": "Palau Sant Jordi",
-      "city": "Barcelona, España",
-      "venueStatus": "confirmed",
-      "note": "Cuartos masculinos; a continuación del partido previo.",
-      "sources": [
-        {
-          "name": "FIP · orden de juego del jueves 10/12",
-          "url": "https://www.padelfip.com/wp-content/uploads/2025/12/ORDER-OF-PLAY-THURSDAY-10-DECEMBER-2026.pdf"
-        },
-        {
-          "name": "FIP · cuadro y cobertura de las Finals",
-          "url": "https://www.padelfip.com/2026/12/the-draws-triay-salazar-to-make-their-debut-against-ortega-araujo-coello-tapia-face-di-nenno-and-navarro/"
-        }
-      ],
-      "verifiedAt": "2026-12-04T10:01:34Z"
-    },
-    {
       "id": "premier-padel-finals-2026-12-11-icardo-jensen-sanchez-ustero",
       "sport": "Pádel",
       "competition": "Premier Padel · Finals Barcelona",
@@ -2452,19 +2175,33 @@
       "date": "2026-12-18",
       "time": "14:30",
       "timeType": "event",
-      "channels": [],
-      "broadcastStatus": "pending",
+      "channels": [
+        "Disney+ Premium"
+      ],
+      "broadcastStatus": "conflicting",
       "local": false,
       "national": false,
       "venueStatus": "pending",
-      "note": "TV argentina y estadio pendientes.",
+      "note": "Disney+ Premium confirmado; las guías difieren entre ESPN y ESPN 2 como señal lineal.",
       "sources": [
         {
           "name": "Lega Serie A · calendario oficial de Lazio",
           "url": "https://www.legaseriea.it/team/lazio/schedule"
+        },
+        {
+          "name": "PromediosInfo · guía TV Argentina 18/12",
+          "url": "https://promediosinfo.com/agenda-tv-futbol-manana.html"
+        },
+        {
+          "name": "Olé · agenda deportiva 18/12",
+          "url": "https://buscador.ole.com.ar/agenda-deportiva"
+        },
+        {
+          "name": "TyC Sports · agenda deportiva 18/12",
+          "url": "https://www.tycsports.com/agenda-deportiva-hoy.html"
         }
       ],
-      "verifiedAt": "2026-12-05T10:03:46Z"
+      "verifiedAt": "2026-12-18T10:03:06Z"
     },
     {
       "id": "bundesliga-2026-12-18-bayern-bremen",
@@ -2474,19 +2211,34 @@
       "date": "2026-12-18",
       "time": "16:30",
       "timeType": "event",
-      "channels": [],
-      "broadcastStatus": "pending",
+      "channels": [
+        "ESPN 2",
+        "Disney+ Premium"
+      ],
+      "broadcastStatus": "confirmed",
       "local": false,
       "national": false,
       "venueStatus": "pending",
-      "note": "TV argentina y estadio pendientes.",
+      "note": "ESPN 2 y Disney+ Premium confirmados por guías argentinas.",
       "sources": [
         {
           "name": "Bundesliga · fecha 14 oficial",
           "url": "https://www.bundesliga.com/en/bundesliga/matchday/cn/14"
+        },
+        {
+          "name": "PromediosInfo · guía TV Argentina 18/12",
+          "url": "https://promediosinfo.com/agenda-tv-futbol-manana.html"
+        },
+        {
+          "name": "Olé · agenda deportiva 18/12",
+          "url": "https://buscador.ole.com.ar/agenda-deportiva"
+        },
+        {
+          "name": "TyC Sports · agenda deportiva 18/12",
+          "url": "https://www.tycsports.com/agenda-deportiva-hoy.html"
         }
       ],
-      "verifiedAt": "2026-12-05T10:03:46Z"
+      "verifiedAt": "2026-12-18T10:03:06Z"
     },
     {
       "id": "serie-a-2026-12-18-lecce-inter",
@@ -2496,19 +2248,34 @@
       "date": "2026-12-18",
       "time": "16:45",
       "timeType": "event",
-      "channels": [],
-      "broadcastStatus": "pending",
+      "channels": [
+        "ESPN",
+        "Disney+ Premium"
+      ],
+      "broadcastStatus": "confirmed",
       "local": false,
       "national": false,
       "venueStatus": "pending",
-      "note": "TV argentina y estadio pendientes.",
+      "note": "ESPN y Disney+ Premium confirmados por guías argentinas.",
       "sources": [
         {
           "name": "Lega Serie A · calendario oficial de Inter",
           "url": "https://www.legaseriea.it/team/INTER/schedule"
+        },
+        {
+          "name": "PromediosInfo · guía TV Argentina 18/12",
+          "url": "https://promediosinfo.com/agenda-tv-futbol-manana.html"
+        },
+        {
+          "name": "Olé · agenda deportiva 18/12",
+          "url": "https://buscador.ole.com.ar/agenda-deportiva"
+        },
+        {
+          "name": "TyC Sports · agenda deportiva 18/12",
+          "url": "https://www.tycsports.com/agenda-deportiva-hoy.html"
         }
       ],
-      "verifiedAt": "2026-12-05T10:03:46Z"
+      "verifiedAt": "2026-12-18T10:03:06Z"
     },
     {
       "id": "premier-league-2026-12-19-brentford-newcastle",
@@ -2518,12 +2285,15 @@
       "date": "2026-12-19",
       "time": "09:30",
       "timeType": "event",
-      "channels": [],
-      "broadcastStatus": "pending",
+      "channels": [
+        "ESPN",
+        "Disney+ Premium"
+      ],
+      "broadcastStatus": "confirmed",
       "local": false,
       "national": false,
       "venueStatus": "pending",
-      "note": "TV argentina pendiente; una guía secundaria menciona Disney+ Premium.",
+      "note": "ESPN y Disney+ Premium confirmados por dos guías argentinas.",
       "sources": [
         {
           "name": "Premier League · fixtures festivos oficiales",
@@ -2532,9 +2302,17 @@
         {
           "name": "Fútbol en Vivo Argentina · guía TV",
           "url": "https://www.futbolenvivoargentina.com/competicion/premier-league"
+        },
+        {
+          "name": "PromediosInfo · guía TV Argentina 19/12",
+          "url": "https://promediosinfo.com/agenda-tv/argentina/2026-12-19.html"
+        },
+        {
+          "name": "Olé · agenda deportiva 19/12",
+          "url": "https://movil.ole.com.ar/agenda-deportiva"
         }
       ],
-      "verifiedAt": "2026-12-13T10:03:07Z"
+      "verifiedAt": "2026-12-18T10:03:06Z"
     },
     {
       "id": "laliga-2026-12-19-sevilla-racing",
@@ -2544,19 +2322,32 @@
       "date": "2026-12-19",
       "time": "10:00",
       "timeType": "event",
-      "channels": [],
-      "broadcastStatus": "pending",
+      "channels": [
+        "DSports",
+        "DGO",
+        "Paramount+",
+        "Prime Video"
+      ],
+      "broadcastStatus": "confirmed",
       "local": false,
       "national": false,
       "venueStatus": "pending",
-      "note": "TV argentina y estadio pendientes.",
+      "note": "Transmisión argentina confirmada por dos guías.",
       "sources": [
         {
           "name": "LaLiga · jornada 17 oficial",
           "url": "https://www.laliga.com/laliga-easports/resultados/2026-27/jornada-17"
+        },
+        {
+          "name": "PromediosInfo · guía TV Argentina 19/12",
+          "url": "https://promediosinfo.com/agenda-tv/argentina/2026-12-19.html"
+        },
+        {
+          "name": "Fútbol en Vivo Argentina · agenda 19/12",
+          "url": "https://www.futbolenvivoargentina.com/"
         }
       ],
-      "verifiedAt": "2026-12-06T10:05:33Z"
+      "verifiedAt": "2026-12-18T10:03:06Z"
     },
     {
       "id": "bundesliga-2026-12-19-augsburg-paderborn",
@@ -2654,12 +2445,15 @@
       "date": "2026-12-19",
       "time": "12:00",
       "timeType": "event",
-      "channels": [],
-      "broadcastStatus": "pending",
+      "channels": [
+        "ESPN",
+        "Disney+ Premium"
+      ],
+      "broadcastStatus": "confirmed",
       "local": false,
       "national": false,
       "venueStatus": "pending",
-      "note": "TV argentina pendiente; una guía secundaria menciona Disney+ Premium.",
+      "note": "ESPN y Disney+ Premium confirmados por dos guías argentinas.",
       "sources": [
         {
           "name": "Premier League · fixtures festivos oficiales",
@@ -2668,9 +2462,17 @@
         {
           "name": "Fútbol en Vivo Argentina · guía TV",
           "url": "https://www.futbolenvivoargentina.com/competicion/premier-league"
+        },
+        {
+          "name": "PromediosInfo · guía TV Argentina 19/12",
+          "url": "https://promediosinfo.com/agenda-tv/argentina/2026-12-19.html"
+        },
+        {
+          "name": "Olé · agenda deportiva 19/12",
+          "url": "https://movil.ole.com.ar/agenda-deportiva"
         }
       ],
-      "verifiedAt": "2026-12-13T10:03:07Z"
+      "verifiedAt": "2026-12-18T10:03:06Z"
     },
     {
       "id": "premier-league-2026-12-19-leeds-fulham",
@@ -2680,12 +2482,14 @@
       "date": "2026-12-19",
       "time": "12:00",
       "timeType": "event",
-      "channels": [],
-      "broadcastStatus": "pending",
+      "channels": [
+        "Disney+ Premium"
+      ],
+      "broadcastStatus": "confirmed",
       "local": false,
       "national": false,
       "venueStatus": "pending",
-      "note": "TV argentina pendiente; una guía secundaria menciona Disney+ Premium.",
+      "note": "Disney+ Premium confirmado por dos guías argentinas.",
       "sources": [
         {
           "name": "Premier League · fixtures festivos oficiales",
@@ -2694,9 +2498,17 @@
         {
           "name": "Fútbol en Vivo Argentina · guía TV",
           "url": "https://www.futbolenvivoargentina.com/competicion/premier-league"
+        },
+        {
+          "name": "PromediosInfo · guía TV Argentina 19/12",
+          "url": "https://promediosinfo.com/agenda-tv/argentina/2026-12-19.html"
+        },
+        {
+          "name": "Olé · agenda deportiva 19/12",
+          "url": "https://movil.ole.com.ar/agenda-deportiva"
         }
       ],
-      "verifiedAt": "2026-12-13T10:03:07Z"
+      "verifiedAt": "2026-12-18T10:03:06Z"
     },
     {
       "id": "premier-league-2026-12-19-man-city-hull",
@@ -2706,12 +2518,15 @@
       "date": "2026-12-19",
       "time": "12:00",
       "timeType": "event",
-      "channels": [],
-      "broadcastStatus": "pending",
+      "channels": [
+        "ESPN",
+        "Disney+ Premium"
+      ],
+      "broadcastStatus": "confirmed",
       "local": false,
       "national": false,
       "venueStatus": "pending",
-      "note": "TV argentina pendiente; una guía secundaria menciona Disney+ Premium.",
+      "note": "ESPN y Disney+ Premium confirmados por dos guías argentinas.",
       "sources": [
         {
           "name": "Premier League · fixtures festivos oficiales",
@@ -2720,35 +2535,17 @@
         {
           "name": "Fútbol en Vivo Argentina · guía TV",
           "url": "https://www.futbolenvivoargentina.com/competicion/premier-league"
-        }
-      ],
-      "verifiedAt": "2026-12-13T10:03:07Z"
-    },
-    {
-      "id": "premier-league-2026-12-19-nottingham-forest-everton",
-      "sport": "Fútbol",
-      "competition": "Premier League",
-      "title": "Nottingham Forest vs. Everton",
-      "date": "2026-12-19",
-      "time": "12:00",
-      "timeType": "event",
-      "channels": [],
-      "broadcastStatus": "pending",
-      "local": false,
-      "national": false,
-      "venueStatus": "pending",
-      "note": "TV argentina pendiente; una guía secundaria menciona Disney+ Premium.",
-      "sources": [
-        {
-          "name": "Premier League · fixtures festivos oficiales",
-          "url": "https://www.premierleague.com/en/news/4713230"
         },
         {
-          "name": "Fútbol en Vivo Argentina · guía TV",
-          "url": "https://www.futbolenvivoargentina.com/competicion/premier-league"
+          "name": "PromediosInfo · guía TV Argentina 19/12",
+          "url": "https://promediosinfo.com/agenda-tv/argentina/2026-12-19.html"
+        },
+        {
+          "name": "Olé · agenda deportiva 19/12",
+          "url": "https://movil.ole.com.ar/agenda-deportiva"
         }
       ],
-      "verifiedAt": "2026-12-13T10:03:07Z"
+      "verifiedAt": "2026-12-18T10:03:06Z"
     },
     {
       "id": "laliga-2026-12-19-valencia-espanyol",
@@ -2758,19 +2555,30 @@
       "date": "2026-12-19",
       "time": "12:15",
       "timeType": "event",
-      "channels": [],
-      "broadcastStatus": "pending",
+      "channels": [
+        "ESPN 3",
+        "Disney+ Premium"
+      ],
+      "broadcastStatus": "confirmed",
       "local": false,
       "national": false,
       "venueStatus": "pending",
-      "note": "TV argentina y estadio pendientes.",
+      "note": "ESPN 3 y Disney+ Premium confirmados por dos guías argentinas.",
       "sources": [
         {
           "name": "LaLiga · jornada 17 oficial",
           "url": "https://www.laliga.com/laliga-easports/resultados/2026-27/jornada-17"
+        },
+        {
+          "name": "PromediosInfo · guía TV Argentina 19/12",
+          "url": "https://promediosinfo.com/agenda-tv/argentina/2026-12-19.html"
+        },
+        {
+          "name": "Fútbol en Vivo Argentina · agenda 19/12",
+          "url": "https://www.futbolenvivoargentina.com/"
         }
       ],
-      "verifiedAt": "2026-12-06T10:05:33Z"
+      "verifiedAt": "2026-12-18T10:03:06Z"
     },
     {
       "id": "serie-a-2026-12-19-milan-como",
@@ -2780,19 +2588,30 @@
       "date": "2026-12-19",
       "time": "14:00",
       "timeType": "event",
-      "channels": [],
-      "broadcastStatus": "pending",
+      "channels": [
+        "ESPN 2",
+        "Disney+ Premium"
+      ],
+      "broadcastStatus": "confirmed",
       "local": false,
       "national": false,
       "venueStatus": "pending",
-      "note": "TV argentina y estadio pendientes.",
+      "note": "ESPN 2 y Disney+ Premium confirmados por dos guías argentinas.",
       "sources": [
         {
           "name": "Lega Serie A · programación oficial",
           "url": "https://www.legaseriea.it/serie-a/news/anticipi-e-posticipi-fino-alla-fine-del-girone-di-andata"
+        },
+        {
+          "name": "PromediosInfo · guía TV Argentina 19/12",
+          "url": "https://promediosinfo.com/agenda-tv/argentina/2026-12-19.html"
+        },
+        {
+          "name": "Fútbol en Vivo Argentina · guía AC Milan",
+          "url": "https://www.futbolenvivoargentina.com/equipo/ac-milan"
         }
       ],
-      "verifiedAt": "2026-12-06T10:05:33Z"
+      "verifiedAt": "2026-12-18T10:03:06Z"
     },
     {
       "id": "bundesliga-2026-12-19-leipzig-dortmund",
@@ -2802,19 +2621,30 @@
       "date": "2026-12-19",
       "time": "14:30",
       "timeType": "event",
-      "channels": [],
-      "broadcastStatus": "pending",
+      "channels": [
+        "ESPN 3",
+        "Disney+ Premium"
+      ],
+      "broadcastStatus": "confirmed",
       "local": false,
       "national": false,
       "venueStatus": "pending",
-      "note": "TV argentina y estadio pendientes.",
+      "note": "ESPN 3 y Disney+ Premium confirmados por dos guías argentinas.",
       "sources": [
         {
           "name": "Bundesliga · fecha 14 oficial",
           "url": "https://www.bundesliga.com/en/bundesliga/matchday/cn/14"
+        },
+        {
+          "name": "PromediosInfo · guía TV Argentina 19/12",
+          "url": "https://promediosinfo.com/agenda-tv/argentina/2026-12-19.html"
+        },
+        {
+          "name": "Fútbol en Vivo Argentina · guía Bundesliga",
+          "url": "https://www.futbolenvivoargentina.com/competicion/bundesliga"
         }
       ],
-      "verifiedAt": "2026-12-06T10:05:33Z"
+      "verifiedAt": "2026-12-18T10:03:06Z"
     },
     {
       "id": "laliga-2026-12-19-osasuna-villarreal",
@@ -2824,19 +2654,32 @@
       "date": "2026-12-19",
       "time": "14:30",
       "timeType": "event",
-      "channels": [],
-      "broadcastStatus": "pending",
+      "channels": [
+        "DSports",
+        "DGO",
+        "Paramount+",
+        "Prime Video"
+      ],
+      "broadcastStatus": "confirmed",
       "local": false,
       "national": false,
       "venueStatus": "pending",
-      "note": "TV argentina y estadio pendientes.",
+      "note": "Transmisión argentina confirmada por dos guías.",
       "sources": [
         {
           "name": "LaLiga · jornada 17 oficial",
           "url": "https://www.laliga.com/laliga-easports/resultados/2026-27/jornada-17"
+        },
+        {
+          "name": "PromediosInfo · guía TV Argentina 19/12",
+          "url": "https://promediosinfo.com/agenda-tv/argentina/2026-12-19.html"
+        },
+        {
+          "name": "Fútbol en Vivo Argentina · agenda 19/12",
+          "url": "https://www.futbolenvivoargentina.com/"
         }
       ],
-      "verifiedAt": "2026-12-06T10:05:33Z"
+      "verifiedAt": "2026-12-18T10:03:06Z"
     },
     {
       "id": "premier-league-2026-12-19-liverpool-tottenham",
@@ -2846,12 +2689,15 @@
       "date": "2026-12-19",
       "time": "14:30",
       "timeType": "event",
-      "channels": [],
-      "broadcastStatus": "pending",
+      "channels": [
+        "ESPN",
+        "Disney+ Premium"
+      ],
+      "broadcastStatus": "confirmed",
       "local": false,
       "national": false,
       "venueStatus": "pending",
-      "note": "TV argentina pendiente; una guía secundaria menciona Disney+ Premium.",
+      "note": "ESPN y Disney+ Premium confirmados por dos guías argentinas.",
       "sources": [
         {
           "name": "Premier League · fixtures festivos oficiales",
@@ -2860,9 +2706,17 @@
         {
           "name": "Fútbol en Vivo Argentina · guía TV",
           "url": "https://www.futbolenvivoargentina.com/competicion/premier-league"
+        },
+        {
+          "name": "PromediosInfo · guía TV Argentina 19/12",
+          "url": "https://promediosinfo.com/agenda-tv/argentina/2026-12-19.html"
+        },
+        {
+          "name": "Olé · agenda deportiva 19/12",
+          "url": "https://movil.ole.com.ar/agenda-deportiva"
         }
       ],
-      "verifiedAt": "2026-12-13T10:03:07Z"
+      "verifiedAt": "2026-12-18T10:03:06Z"
     },
     {
       "id": "serie-a-2026-12-19-roma-juventus",
@@ -2894,19 +2748,33 @@
       "date": "2026-12-19",
       "time": "17:00",
       "timeType": "event",
-      "channels": [],
-      "broadcastStatus": "pending",
+      "channels": [
+        "Disney+ Premium"
+      ],
+      "broadcastStatus": "conflicting",
       "local": false,
       "national": false,
       "venueStatus": "pending",
-      "note": "TV argentina y estadio pendientes.",
+      "note": "Disney+ Premium confirmado; las guías difieren sobre la señal ESPN lineal.",
       "sources": [
         {
           "name": "LaLiga · jornada 17 oficial",
           "url": "https://www.laliga.com/laliga-easports/resultados/2026-27/jornada-17"
+        },
+        {
+          "name": "PromediosInfo · guía TV Argentina 19/12",
+          "url": "https://promediosinfo.com/agenda-tv/argentina/2026-12-19.html"
+        },
+        {
+          "name": "Fútbol en Vivo Argentina · agenda 19/12",
+          "url": "https://www.futbolenvivoargentina.com/"
+        },
+        {
+          "name": "Zapeo TV · agenda Barcelona",
+          "url": "https://www.zapeotv.com/en/teams/fc-barcelona/"
         }
       ],
-      "verifiedAt": "2026-12-06T10:05:33Z"
+      "verifiedAt": "2026-12-18T10:03:06Z"
     },
     {
       "id": "liga-profesional-2026-12-19-trofeo-campeones",
@@ -3008,6 +2876,38 @@
         }
       ],
       "verifiedAt": "2026-12-13T10:03:07Z"
+    },
+    {
+      "id": "premier-league-2026-12-20-nottingham-forest-everton",
+      "sport": "Fútbol",
+      "competition": "Premier League",
+      "title": "Nottingham Forest vs. Everton",
+      "date": "2026-12-20",
+      "time": "11:00",
+      "timeType": "event",
+      "channels": [
+        "Disney+ Premium"
+      ],
+      "broadcastStatus": "confirmed",
+      "local": false,
+      "national": false,
+      "venueStatus": "pending",
+      "note": "Fecha corregida al domingo 20; Disney+ Premium confirmado por dos guías argentinas.",
+      "sources": [
+        {
+          "name": "Premier League · programación oficial de la fecha 16",
+          "url": "https://www.premierleague.com/en/matches/premier-league/2026-27"
+        },
+        {
+          "name": "Fútbol en Vivo Argentina · guía Premier League",
+          "url": "https://www.futbolenvivoargentina.com/competicion/premier-league"
+        },
+        {
+          "name": "Zapeo TV · agenda Premier League",
+          "url": "https://www.zapeotv.com/es/schedules/premier-league/"
+        }
+      ],
+      "verifiedAt": "2026-12-18T10:03:06Z"
     },
     {
       "id": "premier-league-2026-12-20-sunderland-crystal-palace",
@@ -3942,20 +3842,20 @@
       "verifiedAt": "2026-12-05T10:03:46Z"
     }
   ],
-  "updatedAt": "2026-12-17T10:02:09Z",
-  "coverageThrough": "2026-12-30",
+  "updatedAt": "2026-12-18T10:03:06Z",
+  "coverageThrough": "2026-12-31",
   "warnings": [
-    "ESPN Argentina: no apareció una grilla semanal nueva; emisiones sin respaldo primario siguen pendientes.",
+    "ESPN Argentina: no apareció una grilla semanal 2026 nueva; las señales sin doble respaldo siguen pendientes.",
     "Cabalén: Córdoba Pista abre 13-14/3 con sede pendiente; no hay fecha confirmada dentro de 90 días.",
-    "Korn Ferry Tour: temporada finalizada; sin torneos dentro de la ventana revisada.",
-    "Copa del Rey: Real Ávila-Real Madrid tiene conflicto entre guías sobre una señal ESPN lineal.",
+    "Korn Ferry Tour: temporada finalizada; el circuito 2027 comienza el 17/1, fuera de esta ventana.",
+    "Frosinone-Lazio: Disney+ Premium confirmado; conflicto entre guías sobre ESPN o ESPN 2.",
+    "Barcelona-Real Sociedad: Disney+ Premium confirmado; señal ESPN lineal en conflicto.",
     "Selecciones de básquet y Davis en febrero: horarios, sedes y TV todavía pendientes.",
-    "Trofeo de Campeones: Belgrano-River se adelantó al sábado 19 a las 19:30; TV sin cambios.",
-    "Premier League 26-30/12: 20 partidos confirmados; TV argentina pendiente."
+    "Premier League: Nottingham Forest-Everton corregido al domingo 20 a las 11:00."
   ],
   "padelTopPairs": {
     "rankingDate": "2026-12-14",
-    "verifiedAt": "2026-12-17T10:02:09Z",
+    "verifiedAt": "2026-12-18T10:03:06Z",
     "sources": [
       {
         "name": "FIP · ranking mundial individual 14/12",
