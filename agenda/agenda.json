@@ -1,542 +1,6 @@
 {
   "events": [
     {
-      "id": "premier-padel-finals-2026-12-13-araujo-ortega-icardo-jensen",
-      "sport": "Pádel",
-      "competition": "Premier Padel · Finals Barcelona",
-      "title": "Araújo / Ortega vs. Icardo / Jensen · 3.er puesto",
-      "date": "2026-12-13",
-      "time": "07:00",
-      "timeType": "event",
-      "channels": [
-        "Red Bull TV"
-      ],
-      "broadcastStatus": "confirmed",
-      "local": false,
-      "national": false,
-      "venue": "Palau Sant Jordi",
-      "city": "Barcelona, España",
-      "venueStatus": "confirmed",
-      "note": "Partido por el tercer puesto femenino; primer turno.",
-      "sources": [
-        {
-          "name": "FIP · orden de juego oficial del domingo 13/12",
-          "url": "https://www.padelfip.com/wp-content/uploads/2025/12/ORDER-OF-PLAY-SUNDAY-13-DECEMBER-2026.pdf"
-        },
-        {
-          "name": "Premier Padel · finalistas y programación oficial",
-          "url": "https://premierpadel.com/en/news/lebrn-augsburger-vencen-a-chingotto-galn-enfrente-de-un-pblico-de-rcord-en-las-semifinales-del-tour-finals?type=player"
-        },
-        {
-          "name": "Red Bull TV Argentina · transmisión oficial",
-          "url": "https://www.redbull.com/ar-es/events/premier-padel-barcelona-finals-2026/premier-padel-2024-donde-verlo"
-        }
-      ],
-      "verifiedAt": "2026-12-13T10:03:07Z"
-    },
-    {
-      "id": "serie-a-2026-12-13-lazio-roma",
-      "sport": "Fútbol",
-      "competition": "Serie A",
-      "title": "Lazio vs. Roma",
-      "date": "2026-12-13",
-      "time": "08:30",
-      "timeType": "event",
-      "channels": [],
-      "broadcastStatus": "pending",
-      "local": false,
-      "national": false,
-      "venueStatus": "pending",
-      "note": "TV argentina y estadio pendientes.",
-      "sources": [
-        {
-          "name": "Lega Serie A · programación oficial, fechas 13–19",
-          "url": "https://www.legaseriea.it/serie-a/news/anticipi-e-posticipi-fino-alla-fine-del-girone-di-andata"
-        }
-      ],
-      "verifiedAt": "2026-11-30T10:06:54Z"
-    },
-    {
-      "id": "premier-padel-finals-2026-12-13-stupaczuk-sanz-galan-chingotto",
-      "sport": "Pádel",
-      "competition": "Premier Padel · Finals Barcelona",
-      "title": "Stupaczuk / Sanz vs. Galán / Chingotto · 3.er puesto",
-      "date": "2026-12-13",
-      "time": "09:00",
-      "timeType": "event",
-      "channels": [
-        "Red Bull TV"
-      ],
-      "broadcastStatus": "confirmed",
-      "local": false,
-      "national": false,
-      "venue": "Palau Sant Jordi",
-      "city": "Barcelona, España",
-      "venueStatus": "confirmed",
-      "note": "Tercer puesto masculino; no antes de las 09:00.",
-      "sources": [
-        {
-          "name": "FIP · orden de juego oficial del domingo 13/12",
-          "url": "https://www.padelfip.com/wp-content/uploads/2025/12/ORDER-OF-PLAY-SUNDAY-13-DECEMBER-2026.pdf"
-        },
-        {
-          "name": "Premier Padel · finalistas y programación oficial",
-          "url": "https://premierpadel.com/en/news/lebrn-augsburger-vencen-a-chingotto-galn-enfrente-de-un-pblico-de-rcord-en-las-semifinales-del-tour-finals?type=player"
-        },
-        {
-          "name": "Red Bull TV Argentina · transmisión oficial",
-          "url": "https://www.redbull.com/ar-es/events/premier-padel-barcelona-finals-2026/premier-padel-2024-donde-verlo"
-        }
-      ],
-      "verifiedAt": "2026-12-13T10:03:07Z"
-    },
-    {
-      "id": "laliga-2026-12-13-atletico-valencia",
-      "sport": "Fútbol",
-      "competition": "LaLiga",
-      "title": "Atlético de Madrid vs. Valencia",
-      "date": "2026-12-13",
-      "time": "10:00",
-      "timeType": "event",
-      "channels": [],
-      "broadcastStatus": "pending",
-      "local": false,
-      "national": false,
-      "venueStatus": "pending",
-      "note": "TV argentina y estadio pendientes.",
-      "sources": [
-        {
-          "name": "LaLiga · jornada 16 oficial",
-          "url": "https://www.laliga.com/en-GB/laliga-easports/results/2026-27/gameweek-16"
-        }
-      ],
-      "verifiedAt": "2026-11-30T10:06:54Z"
-    },
-    {
-      "id": "premier-league-2026-12-13-arsenal-bournemouth",
-      "sport": "Fútbol",
-      "competition": "Premier League",
-      "title": "Arsenal vs. Bournemouth",
-      "date": "2026-12-13",
-      "time": "11:00",
-      "timeType": "event",
-      "channels": [],
-      "broadcastStatus": "pending",
-      "local": false,
-      "national": false,
-      "venueStatus": "pending",
-      "note": "TV argentina pendiente; una guía secundaria menciona Disney+ Premium.",
-      "sources": [
-        {
-          "name": "Premier League · fixtures festivos oficiales",
-          "url": "https://www.premierleague.com/en/news/4713230"
-        },
-        {
-          "name": "Fútbol en Vivo Argentina · guía TV",
-          "url": "https://www.futbolenvivoargentina.com/competicion/premier-league"
-        }
-      ],
-      "verifiedAt": "2026-12-13T10:03:07Z"
-    },
-    {
-      "id": "premier-league-2026-12-13-brighton-everton",
-      "sport": "Fútbol",
-      "competition": "Premier League",
-      "title": "Brighton & Hove Albion vs. Everton",
-      "date": "2026-12-13",
-      "time": "11:00",
-      "timeType": "event",
-      "channels": [],
-      "broadcastStatus": "pending",
-      "local": false,
-      "national": false,
-      "venueStatus": "pending",
-      "note": "TV argentina pendiente; una guía secundaria menciona Disney+ Premium.",
-      "sources": [
-        {
-          "name": "Premier League · fixtures festivos oficiales",
-          "url": "https://www.premierleague.com/en/news/4713230"
-        },
-        {
-          "name": "Fútbol en Vivo Argentina · guía TV",
-          "url": "https://www.futbolenvivoargentina.com/competicion/premier-league"
-        }
-      ],
-      "verifiedAt": "2026-12-13T10:03:07Z"
-    },
-    {
-      "id": "premier-league-2026-12-13-sunderland-nottingham-forest",
-      "sport": "Fútbol",
-      "competition": "Premier League",
-      "title": "Sunderland vs. Nottingham Forest",
-      "date": "2026-12-13",
-      "time": "11:00",
-      "timeType": "event",
-      "channels": [],
-      "broadcastStatus": "pending",
-      "local": false,
-      "national": false,
-      "venueStatus": "pending",
-      "note": "TV argentina pendiente; una guía secundaria menciona Disney+ Premium.",
-      "sources": [
-        {
-          "name": "Premier League · fixtures festivos oficiales",
-          "url": "https://www.premierleague.com/en/news/4713230"
-        },
-        {
-          "name": "Fútbol en Vivo Argentina · guía TV",
-          "url": "https://www.futbolenvivoargentina.com/competicion/premier-league"
-        }
-      ],
-      "verifiedAt": "2026-12-13T10:03:07Z"
-    },
-    {
-      "id": "serie-a-2026-12-13-inter-torino",
-      "sport": "Fútbol",
-      "competition": "Serie A",
-      "title": "Inter vs. Torino",
-      "date": "2026-12-13",
-      "time": "11:00",
-      "timeType": "event",
-      "channels": [],
-      "broadcastStatus": "pending",
-      "local": false,
-      "national": false,
-      "venueStatus": "pending",
-      "note": "TV argentina y estadio pendientes.",
-      "sources": [
-        {
-          "name": "Lega Serie A · calendario oficial de Inter",
-          "url": "https://www.legaseriea.it/team/INTER/schedule"
-        }
-      ],
-      "verifiedAt": "2026-11-30T10:06:54Z"
-    },
-    {
-      "id": "bundesliga-2026-12-13-mainz-freiburg",
-      "sport": "Fútbol",
-      "competition": "Bundesliga",
-      "title": "Mainz 05 vs. SC Freiburg",
-      "date": "2026-12-13",
-      "time": "11:30",
-      "timeType": "event",
-      "channels": [],
-      "broadcastStatus": "pending",
-      "local": false,
-      "national": false,
-      "venueStatus": "pending",
-      "note": "TV argentina y estadio pendientes.",
-      "sources": [
-        {
-          "name": "Bundesliga · fecha 13 oficial",
-          "url": "https://www.bundesliga.com/en/bundesliga/matchday/cn/13"
-        }
-      ],
-      "verifiedAt": "2026-11-30T10:06:54Z"
-    },
-    {
-      "id": "laliga-2026-12-13-deportivo-athletic",
-      "sport": "Fútbol",
-      "competition": "LaLiga",
-      "title": "Deportivo La Coruña vs. Athletic Club",
-      "date": "2026-12-13",
-      "time": "12:15",
-      "timeType": "event",
-      "channels": [],
-      "broadcastStatus": "pending",
-      "local": false,
-      "national": false,
-      "venueStatus": "pending",
-      "note": "TV argentina y estadio pendientes.",
-      "sources": [
-        {
-          "name": "LaLiga · jornada 16 oficial",
-          "url": "https://www.laliga.com/en-GB/laliga-easports/results/2026-27/gameweek-16"
-        }
-      ],
-      "verifiedAt": "2026-11-30T10:06:54Z"
-    },
-    {
-      "id": "premier-padel-finals-2026-12-13-josemaria-gonzalez-calvo-fernandez",
-      "sport": "Pádel",
-      "competition": "Premier Padel · Finals Barcelona",
-      "title": "Josemaría / González vs. Calvo / Fernández · Final",
-      "date": "2026-12-13",
-      "time": "12:15",
-      "timeType": "event",
-      "channels": [
-        "Red Bull TV"
-      ],
-      "broadcastStatus": "confirmed",
-      "local": false,
-      "national": false,
-      "venue": "Palau Sant Jordi",
-      "city": "Barcelona, España",
-      "venueStatus": "confirmed",
-      "note": "Final femenina; no antes de las 12:15.",
-      "sources": [
-        {
-          "name": "FIP · orden de juego oficial del domingo 13/12",
-          "url": "https://www.padelfip.com/wp-content/uploads/2025/12/ORDER-OF-PLAY-SUNDAY-13-DECEMBER-2026.pdf"
-        },
-        {
-          "name": "Premier Padel · finalistas y programación oficial",
-          "url": "https://premierpadel.com/en/news/lebrn-augsburger-vencen-a-chingotto-galn-enfrente-de-un-pblico-de-rcord-en-las-semifinales-del-tour-finals?type=player"
-        },
-        {
-          "name": "Red Bull TV Argentina · transmisión oficial",
-          "url": "https://www.redbull.com/ar-es/events/premier-padel-barcelona-finals-2026/premier-padel-2024-donde-verlo"
-        }
-      ],
-      "verifiedAt": "2026-12-13T10:03:07Z"
-    },
-    {
-      "id": "next-gen-atp-finals-2026-12-13-landaluce-blanch",
-      "sport": "Tenis",
-      "competition": "ATP · Next Gen Finals",
-      "title": "Martin Landaluce vs. Darwin Blanch · Final",
-      "date": "2026-12-13",
-      "time": "13:00",
-      "timeType": "event",
-      "channels": [],
-      "broadcastStatus": "pending",
-      "local": false,
-      "national": false,
-      "venue": "Pala Calafiore",
-      "city": "Reggio Calabria, Italia",
-      "venueStatus": "confirmed",
-      "note": "El orden del día reemplaza el horario preliminar; señal ESPN exacta en Argentina pendiente.",
-      "sources": [
-        {
-          "name": "Next Gen ATP Finals · orden de juego oficial del 13/12",
-          "url": "https://www.nextgenatpfinals.com/en/scores-centre/schedule"
-        },
-        {
-          "name": "Next Gen ATP Finals · TV oficial para Argentina",
-          "url": "https://www.nextgenatpfinals.com/en/tv-schedule"
-        }
-      ],
-      "verifiedAt": "2026-12-13T10:03:07Z"
-    },
-    {
-      "id": "bundesliga-2026-12-13-hoffenheim-bayern",
-      "sport": "Fútbol",
-      "competition": "Bundesliga",
-      "title": "TSG Hoffenheim vs. Bayern München",
-      "date": "2026-12-13",
-      "time": "13:30",
-      "timeType": "event",
-      "channels": [],
-      "broadcastStatus": "pending",
-      "local": false,
-      "national": false,
-      "venueStatus": "pending",
-      "note": "TV argentina y estadio pendientes.",
-      "sources": [
-        {
-          "name": "Bundesliga · fecha 13 oficial",
-          "url": "https://www.bundesliga.com/en/bundesliga/matchday/cn/13"
-        }
-      ],
-      "verifiedAt": "2026-11-30T10:06:54Z"
-    },
-    {
-      "id": "premier-league-2026-12-13-coventry-aston-villa",
-      "sport": "Fútbol",
-      "competition": "Premier League",
-      "title": "Coventry City vs. Aston Villa",
-      "date": "2026-12-13",
-      "time": "13:30",
-      "timeType": "event",
-      "channels": [],
-      "broadcastStatus": "pending",
-      "local": false,
-      "national": false,
-      "venueStatus": "pending",
-      "note": "TV argentina pendiente; una guía secundaria menciona Disney+ Premium.",
-      "sources": [
-        {
-          "name": "Premier League · fixtures festivos oficiales",
-          "url": "https://www.premierleague.com/en/news/4713230"
-        },
-        {
-          "name": "Fútbol en Vivo Argentina · guía TV",
-          "url": "https://www.futbolenvivoargentina.com/competicion/premier-league"
-        }
-      ],
-      "verifiedAt": "2026-12-13T10:03:07Z"
-    },
-    {
-      "id": "serie-a-2026-12-13-parma-fiorentina",
-      "sport": "Fútbol",
-      "competition": "Serie A",
-      "title": "Parma vs. Fiorentina",
-      "date": "2026-12-13",
-      "time": "14:00",
-      "timeType": "event",
-      "channels": [],
-      "broadcastStatus": "pending",
-      "local": false,
-      "national": false,
-      "venueStatus": "pending",
-      "note": "TV argentina y estadio pendientes.",
-      "sources": [
-        {
-          "name": "Lega Serie A · calendario oficial de Fiorentina",
-          "url": "https://www.legaseriea.it/team/FIORENTINA/schedule"
-        }
-      ],
-      "verifiedAt": "2026-11-30T10:06:54Z"
-    },
-    {
-      "id": "laliga-2026-12-13-real-sociedad-getafe",
-      "sport": "Fútbol",
-      "competition": "LaLiga",
-      "title": "Real Sociedad vs. Getafe",
-      "date": "2026-12-13",
-      "time": "14:30",
-      "timeType": "event",
-      "channels": [],
-      "broadcastStatus": "pending",
-      "local": false,
-      "national": false,
-      "venueStatus": "pending",
-      "note": "TV argentina y estadio pendientes.",
-      "sources": [
-        {
-          "name": "LaLiga · jornada 16 oficial",
-          "url": "https://www.laliga.com/en-GB/laliga-easports/results/2026-27/gameweek-16"
-        }
-      ],
-      "verifiedAt": "2026-11-30T10:06:54Z"
-    },
-    {
-      "id": "bundesliga-2026-12-13-bremen-leverkusen",
-      "sport": "Fútbol",
-      "competition": "Bundesliga",
-      "title": "Werder Bremen vs. Bayer Leverkusen",
-      "date": "2026-12-13",
-      "time": "15:30",
-      "timeType": "event",
-      "channels": [],
-      "broadcastStatus": "pending",
-      "local": false,
-      "national": false,
-      "venueStatus": "pending",
-      "note": "TV argentina y estadio pendientes.",
-      "sources": [
-        {
-          "name": "Bundesliga · fecha 13 oficial",
-          "url": "https://www.bundesliga.com/en/bundesliga/matchday/cn/13"
-        }
-      ],
-      "verifiedAt": "2026-11-30T10:06:54Z"
-    },
-    {
-      "id": "premier-league-2026-12-13-crystal-palace-manchester-united",
-      "sport": "Fútbol",
-      "competition": "Premier League",
-      "title": "Crystal Palace vs. Manchester United",
-      "date": "2026-12-13",
-      "time": "16:00",
-      "timeType": "event",
-      "channels": [],
-      "broadcastStatus": "pending",
-      "local": false,
-      "national": false,
-      "venueStatus": "pending",
-      "note": "TV argentina pendiente; una guía secundaria menciona Disney+ Premium.",
-      "sources": [
-        {
-          "name": "Premier League · fixtures festivos oficiales",
-          "url": "https://www.premierleague.com/en/news/4713230"
-        },
-        {
-          "name": "Fútbol en Vivo Argentina · guía TV",
-          "url": "https://www.futbolenvivoargentina.com/competicion/premier-league"
-        }
-      ],
-      "verifiedAt": "2026-12-13T10:03:07Z"
-    },
-    {
-      "id": "serie-a-2026-12-13-napoli-milan",
-      "sport": "Fútbol",
-      "competition": "Serie A",
-      "title": "Napoli vs. Milan",
-      "date": "2026-12-13",
-      "time": "16:45",
-      "timeType": "event",
-      "channels": [],
-      "broadcastStatus": "pending",
-      "local": false,
-      "national": false,
-      "venueStatus": "pending",
-      "note": "TV argentina y estadio pendientes.",
-      "sources": [
-        {
-          "name": "Lega Serie A · programación oficial, fechas 13–19",
-          "url": "https://www.legaseriea.it/serie-a/news/anticipi-e-posticipi-fino-alla-fine-del-girone-di-andata"
-        }
-      ],
-      "verifiedAt": "2026-11-30T10:06:54Z"
-    },
-    {
-      "id": "laliga-2026-12-13-real-madrid-osasuna",
-      "sport": "Fútbol",
-      "competition": "LaLiga",
-      "title": "Real Madrid vs. Osasuna",
-      "date": "2026-12-13",
-      "time": "17:00",
-      "timeType": "event",
-      "channels": [],
-      "broadcastStatus": "pending",
-      "local": false,
-      "national": false,
-      "venueStatus": "pending",
-      "note": "TV argentina y estadio pendientes.",
-      "sources": [
-        {
-          "name": "LaLiga · jornada 16 oficial",
-          "url": "https://www.laliga.com/en-GB/laliga-easports/results/2026-27/gameweek-16"
-        }
-      ],
-      "verifiedAt": "2026-11-30T10:06:54Z"
-    },
-    {
-      "id": "premier-padel-finals-2026-12-13-tapia-coello-lebron-augsburger",
-      "sport": "Pádel",
-      "competition": "Premier Padel · Finals Barcelona",
-      "title": "Tapia / Coello vs. Lebrón / Augsburger · Final",
-      "date": "2026-12-13",
-      "time": null,
-      "timeType": "pending",
-      "channels": [
-        "Red Bull TV"
-      ],
-      "broadcastStatus": "confirmed",
-      "local": false,
-      "national": false,
-      "venue": "Palau Sant Jordi",
-      "city": "Barcelona, España",
-      "venueStatus": "confirmed",
-      "note": "Final masculina; a continuación, sin hora fija.",
-      "sources": [
-        {
-          "name": "FIP · orden de juego oficial del domingo 13/12",
-          "url": "https://www.padelfip.com/wp-content/uploads/2025/12/ORDER-OF-PLAY-SUNDAY-13-DECEMBER-2026.pdf"
-        },
-        {
-          "name": "Premier Padel · finalistas y programación oficial",
-          "url": "https://premierpadel.com/en/news/lebrn-augsburger-vencen-a-chingotto-galn-enfrente-de-un-pblico-de-rcord-en-las-semifinales-del-tour-finals?type=player"
-        },
-        {
-          "name": "Red Bull TV Argentina · transmisión oficial",
-          "url": "https://www.redbull.com/ar-es/events/premier-padel-barcelona-finals-2026/premier-padel-2024-donde-verlo"
-        }
-      ],
-      "verifiedAt": "2026-12-13T10:03:07Z"
-    },
-    {
       "id": "serie-a-2026-12-14-atalanta-genoa",
       "sport": "Fútbol",
       "competition": "Serie A",
@@ -2653,23 +2117,25 @@
       "broadcastStatus": "confirmed",
       "local": false,
       "national": false,
-      "venueStatus": "pending",
-      "note": "DSports y DGO confirmados por dos guías argentinas.",
+      "venueStatus": "confirmed",
+      "note": "DSports y DGO confirmados; partido en San Mamés.",
       "sources": [
         {
           "name": "LaLiga · jornada 17 oficial",
           "url": "https://www.laliga.com/noticias/horarios-de-la-decimoseptima-jornada-de-laliga-ea-sports-2026-27"
         },
         {
-          "name": "TyC Sports · agenda deportiva",
-          "url": "https://www.tycsports.com/agenda-deportiva-hoy.html"
+          "name": "TyC Sports · agenda del 21/12",
+          "url": "https://www.tycsports.com/agenda-deportiva-hoy-old.html"
         },
         {
-          "name": "Olé · agenda deportiva",
-          "url": "https://www.ole.com.ar/agenda-deportiva"
+          "name": "Athletic Club · guía oficial de TV",
+          "url": "https://www.athletic-club.eus/en/news/2026/12/18/where-to-watch-athletic-club-vs-real-betis-laliga-2026-27-md17/"
         }
       ],
-      "verifiedAt": "2026-12-20T10:00:23Z"
+      "verifiedAt": "2026-12-21T10:01:31Z",
+      "venue": "San Mamés",
+      "city": "Bilbao, España"
     },
     {
       "id": "premier-league-2026-12-21-chelsea-aston-villa",
@@ -2682,11 +2148,11 @@
       "channels": [
         "Disney+ Premium"
       ],
-      "broadcastStatus": "confirmed",
+      "broadcastStatus": "conflicting",
       "local": false,
       "national": false,
-      "venueStatus": "pending",
-      "note": "Disney+ Premium confirmado por dos guías argentinas.",
+      "venueStatus": "confirmed",
+      "note": "Disney+ Premium confirmado; las fuentes difieren sobre ESPN lineal.",
       "sources": [
         {
           "name": "Premier League · fixtures festivos oficiales",
@@ -2697,15 +2163,21 @@
           "url": "https://www.futbolenvivoargentina.com/competicion/premier-league"
         },
         {
-          "name": "TyC Sports · agenda deportiva",
-          "url": "https://www.tycsports.com/agenda-deportiva-hoy.html"
+          "name": "TyC Sports · agenda del 21/12",
+          "url": "https://www.tycsports.com/agenda-deportiva-hoy-old.html"
         },
         {
-          "name": "Fútbol Argentino · guía Disney+",
-          "url": "https://www.futbolargentino.com/partidos-hoy/disney-c53"
+          "name": "TyC Sports · TV y sede del partido",
+          "url": "https://www.tycsports.com/premier-league/chelsea-vs-aston-villa-en-vivo-donde-ver-por-tv-y-online-id775448.html"
+        },
+        {
+          "name": "TN · guía TV del partido",
+          "url": "https://tn.com.ar/deportes/futbol/2026/12/21/chelsea-vs-aston-villa-en-vivo-por-la-fecha-16-de-la-premier-league-hora-donde-ver-y-formaciones/"
         }
       ],
-      "verifiedAt": "2026-12-20T10:00:23Z"
+      "verifiedAt": "2026-12-21T10:01:31Z",
+      "venue": "Stamford Bridge",
+      "city": "Londres, Inglaterra"
     },
     {
       "id": "supercoppa-italiana-2026-12-22-inter-lazio",
@@ -3777,6 +3249,389 @@
       "verifiedAt": "2026-12-20T10:00:23Z"
     },
     {
+      "id": "united-cup-2027-01-02-blockx-etcheverry",
+      "sport": "Tenis",
+      "competition": "United Cup",
+      "title": "Alexander Blockx vs. Tomás Martín Etcheverry",
+      "date": "2027-01-02",
+      "time": "20:30",
+      "timeType": "event",
+      "channels": [],
+      "broadcastStatus": "pending",
+      "local": false,
+      "national": true,
+      "venue": "Ken Rosewall Arena",
+      "city": "Sydney, Australia",
+      "venueStatus": "confirmed",
+      "note": "Primer singles de Bélgica-Argentina; TV argentina exacta pendiente.",
+      "sources": [
+        {
+          "name": "United Cup · orden de juego oficial del 3/1",
+          "url": "https://www.unitedcup.com/en/scores/schedule?day=3"
+        },
+        {
+          "name": "United Cup · broadcasters oficiales",
+          "url": "https://www.unitedcup.com/en/about/broadcasters"
+        }
+      ],
+      "verifiedAt": "2026-12-21T10:01:31Z"
+    },
+    {
+      "id": "united-cup-2027-01-02-hanfmann-kym",
+      "sport": "Tenis",
+      "competition": "United Cup",
+      "title": "Yannick Hanfmann vs. Jerome Kym",
+      "date": "2027-01-02",
+      "time": "23:00",
+      "timeType": "event",
+      "channels": [],
+      "broadcastStatus": "pending",
+      "local": false,
+      "national": false,
+      "venue": "RAC Arena",
+      "city": "Perth, Australia",
+      "venueStatus": "confirmed",
+      "note": "Primer singles de Alemania-Suiza; TV argentina exacta pendiente.",
+      "sources": [
+        {
+          "name": "United Cup · orden de juego oficial del 3/1",
+          "url": "https://www.unitedcup.com/en/scores/schedule?day=3"
+        },
+        {
+          "name": "United Cup · broadcasters oficiales",
+          "url": "https://www.unitedcup.com/en/about/broadcasters"
+        }
+      ],
+      "verifiedAt": "2026-12-21T10:01:31Z"
+    },
+    {
+      "id": "united-cup-2027-01-03-gibson-raducanu",
+      "sport": "Tenis",
+      "competition": "United Cup",
+      "title": "Talia Gibson vs. Emma Raducanu",
+      "date": "2027-01-03",
+      "time": "03:30",
+      "timeType": "event",
+      "channels": [],
+      "broadcastStatus": "pending",
+      "local": false,
+      "national": false,
+      "venue": "Ken Rosewall Arena",
+      "city": "Sydney, Australia",
+      "venueStatus": "confirmed",
+      "note": "Primer singles de Australia-Gran Bretaña; TV argentina exacta pendiente.",
+      "sources": [
+        {
+          "name": "United Cup · orden de juego oficial del 3/1",
+          "url": "https://www.unitedcup.com/en/scores/schedule?day=3"
+        },
+        {
+          "name": "United Cup · broadcasters oficiales",
+          "url": "https://www.unitedcup.com/en/about/broadcasters"
+        }
+      ],
+      "verifiedAt": "2026-12-21T10:01:31Z"
+    },
+    {
+      "id": "united-cup-2027-01-03-hijikata-fery",
+      "sport": "Tenis",
+      "competition": "United Cup",
+      "title": "Rinky Hijikata vs. Arthur Fery",
+      "date": "2027-01-03",
+      "time": "05:00",
+      "timeType": "event",
+      "channels": [],
+      "broadcastStatus": "pending",
+      "local": false,
+      "national": false,
+      "venue": "Ken Rosewall Arena",
+      "city": "Sydney, Australia",
+      "venueStatus": "confirmed",
+      "note": "Segundo singles de Australia-Gran Bretaña; TV argentina exacta pendiente.",
+      "sources": [
+        {
+          "name": "United Cup · orden de juego oficial del 3/1",
+          "url": "https://www.unitedcup.com/en/scores/schedule?day=3"
+        },
+        {
+          "name": "United Cup · broadcasters oficiales",
+          "url": "https://www.unitedcup.com/en/about/broadcasters"
+        }
+      ],
+      "verifiedAt": "2026-12-21T10:01:31Z"
+    },
+    {
+      "id": "united-cup-2027-01-03-mboko-cocciaretto",
+      "sport": "Tenis",
+      "competition": "United Cup",
+      "title": "Victoria Mboko vs. Elisabetta Cocciaretto",
+      "date": "2027-01-03",
+      "time": "06:00",
+      "timeType": "event",
+      "channels": [],
+      "broadcastStatus": "pending",
+      "local": false,
+      "national": false,
+      "venue": "RAC Arena",
+      "city": "Perth, Australia",
+      "venueStatus": "confirmed",
+      "note": "Primer singles de Canadá-Italia; TV argentina exacta pendiente.",
+      "sources": [
+        {
+          "name": "United Cup · orden de juego oficial del 3/1",
+          "url": "https://www.unitedcup.com/en/scores/schedule?day=3"
+        },
+        {
+          "name": "United Cup · broadcasters oficiales",
+          "url": "https://www.unitedcup.com/en/about/broadcasters"
+        }
+      ],
+      "verifiedAt": "2026-12-21T10:01:31Z"
+    },
+    {
+      "id": "serie-a-2027-01-03-inter-sassuolo",
+      "sport": "Fútbol",
+      "competition": "Serie A",
+      "title": "Inter vs. Sassuolo",
+      "date": "2027-01-03",
+      "time": "08:30",
+      "timeType": "event",
+      "channels": [],
+      "broadcastStatus": "pending",
+      "local": false,
+      "national": false,
+      "venueStatus": "pending",
+      "note": "Hora oficial convertida a Córdoba; TV argentina y estadio pendientes.",
+      "sources": [
+        {
+          "name": "Lega Serie A · jornada 17 oficial",
+          "url": "https://www.legaseriea.it/serie-a"
+        }
+      ],
+      "verifiedAt": "2026-12-21T10:01:31Z"
+    },
+    {
+      "id": "laliga-2027-01-03-villarreal-sevilla",
+      "sport": "Fútbol",
+      "competition": "LaLiga",
+      "title": "Villarreal CF vs. Sevilla FC",
+      "date": "2027-01-03",
+      "time": "10:00",
+      "timeType": "event",
+      "channels": [],
+      "broadcastStatus": "pending",
+      "local": false,
+      "national": false,
+      "venueStatus": "pending",
+      "note": "Hora oficial convertida a Córdoba; TV argentina y estadio pendientes.",
+      "sources": [
+        {
+          "name": "LaLiga · jornada 18 oficial",
+          "url": "https://www.laliga.com/laliga-easports/resultados/2026-27/jornada-18"
+        }
+      ],
+      "verifiedAt": "2026-12-21T10:01:31Z"
+    },
+    {
+      "id": "serie-a-2027-01-03-como-lecce",
+      "sport": "Fútbol",
+      "competition": "Serie A",
+      "title": "Como vs. Lecce",
+      "date": "2027-01-03",
+      "time": "11:00",
+      "timeType": "event",
+      "channels": [],
+      "broadcastStatus": "pending",
+      "local": false,
+      "national": false,
+      "venueStatus": "pending",
+      "note": "Hora oficial convertida a Córdoba; TV argentina y estadio pendientes.",
+      "sources": [
+        {
+          "name": "Lega Serie A · jornada 17 oficial",
+          "url": "https://www.legaseriea.it/serie-a"
+        }
+      ],
+      "verifiedAt": "2026-12-21T10:01:31Z"
+    },
+    {
+      "id": "serie-a-2027-01-03-udinese-atalanta",
+      "sport": "Fútbol",
+      "competition": "Serie A",
+      "title": "Udinese vs. Atalanta",
+      "date": "2027-01-03",
+      "time": "11:00",
+      "timeType": "event",
+      "channels": [],
+      "broadcastStatus": "pending",
+      "local": false,
+      "national": false,
+      "venueStatus": "pending",
+      "note": "Hora oficial convertida a Córdoba; TV argentina y estadio pendientes.",
+      "sources": [
+        {
+          "name": "Lega Serie A · jornada 17 oficial",
+          "url": "https://www.legaseriea.it/serie-a"
+        }
+      ],
+      "verifiedAt": "2026-12-21T10:01:31Z"
+    },
+    {
+      "id": "laliga-2027-01-03-real-madrid-getafe",
+      "sport": "Fútbol",
+      "competition": "LaLiga",
+      "title": "Real Madrid vs. Getafe CF",
+      "date": "2027-01-03",
+      "time": "12:15",
+      "timeType": "event",
+      "channels": [],
+      "broadcastStatus": "pending",
+      "local": false,
+      "national": false,
+      "venueStatus": "pending",
+      "note": "Hora oficial convertida a Córdoba; TV argentina y estadio pendientes.",
+      "sources": [
+        {
+          "name": "LaLiga · jornada 18 oficial",
+          "url": "https://www.laliga.com/laliga-easports/resultados/2026-27/jornada-18"
+        }
+      ],
+      "verifiedAt": "2026-12-21T10:01:31Z"
+    },
+    {
+      "id": "serie-a-2027-01-03-parma-napoli",
+      "sport": "Fútbol",
+      "competition": "Serie A",
+      "title": "Parma vs. Napoli",
+      "date": "2027-01-03",
+      "time": "14:00",
+      "timeType": "event",
+      "channels": [],
+      "broadcastStatus": "pending",
+      "local": false,
+      "national": false,
+      "venueStatus": "pending",
+      "note": "Hora oficial convertida a Córdoba; TV argentina y estadio pendientes.",
+      "sources": [
+        {
+          "name": "Lega Serie A · jornada 17 oficial",
+          "url": "https://www.legaseriea.it/serie-a"
+        }
+      ],
+      "verifiedAt": "2026-12-21T10:01:31Z"
+    },
+    {
+      "id": "laliga-2027-01-03-malaga-elche",
+      "sport": "Fútbol",
+      "competition": "LaLiga",
+      "title": "Málaga CF vs. Elche CF",
+      "date": "2027-01-03",
+      "time": "14:30",
+      "timeType": "event",
+      "channels": [],
+      "broadcastStatus": "pending",
+      "local": false,
+      "national": false,
+      "venueStatus": "pending",
+      "note": "Hora oficial convertida a Córdoba; TV argentina y estadio pendientes.",
+      "sources": [
+        {
+          "name": "LaLiga · jornada 18 oficial",
+          "url": "https://www.laliga.com/laliga-easports/resultados/2026-27/jornada-18"
+        }
+      ],
+      "verifiedAt": "2026-12-21T10:01:31Z"
+    },
+    {
+      "id": "laliga-2027-01-03-racing-athletic",
+      "sport": "Fútbol",
+      "competition": "LaLiga",
+      "title": "Racing de Santander vs. Athletic Club",
+      "date": "2027-01-03",
+      "time": "14:30",
+      "timeType": "event",
+      "channels": [],
+      "broadcastStatus": "pending",
+      "local": false,
+      "national": false,
+      "venueStatus": "pending",
+      "note": "Hora oficial convertida a Córdoba; TV argentina y estadio pendientes.",
+      "sources": [
+        {
+          "name": "LaLiga · jornada 18 oficial",
+          "url": "https://www.laliga.com/laliga-easports/resultados/2026-27/jornada-18"
+        }
+      ],
+      "verifiedAt": "2026-12-21T10:01:31Z"
+    },
+    {
+      "id": "serie-a-2027-01-03-bologna-juventus",
+      "sport": "Fútbol",
+      "competition": "Serie A",
+      "title": "Bologna vs. Juventus",
+      "date": "2027-01-03",
+      "time": "16:45",
+      "timeType": "event",
+      "channels": [],
+      "broadcastStatus": "pending",
+      "local": false,
+      "national": false,
+      "venueStatus": "pending",
+      "note": "Hora oficial convertida a Córdoba; TV argentina y estadio pendientes.",
+      "sources": [
+        {
+          "name": "Lega Serie A · jornada 17 oficial",
+          "url": "https://www.legaseriea.it/serie-a"
+        }
+      ],
+      "verifiedAt": "2026-12-21T10:01:31Z"
+    },
+    {
+      "id": "laliga-2027-01-03-celta-deportivo",
+      "sport": "Fútbol",
+      "competition": "LaLiga",
+      "title": "Celta de Vigo vs. Deportivo La Coruña",
+      "date": "2027-01-03",
+      "time": "17:00",
+      "timeType": "event",
+      "channels": [],
+      "broadcastStatus": "pending",
+      "local": false,
+      "national": false,
+      "venueStatus": "pending",
+      "note": "Hora oficial convertida a Córdoba; TV argentina y estadio pendientes.",
+      "sources": [
+        {
+          "name": "LaLiga · jornada 18 oficial",
+          "url": "https://www.laliga.com/laliga-easports/resultados/2026-27/jornada-18"
+        }
+      ],
+      "verifiedAt": "2026-12-21T10:01:31Z"
+    },
+    {
+      "id": "wta-brisbane-2027",
+      "sport": "Tenis",
+      "competition": "WTA 500 · Brisbane",
+      "title": "Brisbane International",
+      "date": "2027-01-03",
+      "endDate": "2027-01-10",
+      "time": null,
+      "timeType": "pending",
+      "channels": [],
+      "broadcastStatus": "pending",
+      "local": false,
+      "national": false,
+      "venueStatus": "pending",
+      "note": "Torneo WTA 500; orden de juego y TV argentina pendientes.",
+      "sources": [
+        {
+          "name": "WTA · calendario oficial 2027",
+          "url": "https://www.wtatennis.com/tournaments"
+        }
+      ],
+      "verifiedAt": "2026-12-21T10:01:31Z"
+    },
+    {
       "id": "copa-davis-2027-argentina-eslovaquia",
       "sport": "Tenis",
       "competition": "Copa Davis · Selección argentina",
@@ -3860,23 +3715,24 @@
       "verifiedAt": "2026-12-19T09:56:22Z"
     }
   ],
-  "updatedAt": "2026-12-20T10:00:23Z",
-  "coverageThrough": "2027-01-02",
+  "updatedAt": "2026-12-21T10:01:31Z",
+  "coverageThrough": "2027-01-03",
   "warnings": [
     "ESPN Argentina: no apareció una grilla semanal 2026 nueva; las señales sin doble respaldo siguen pendientes.",
     "Cabalén: Córdoba Pista abre 13-14/3 con sede pendiente; no hay fecha confirmada dentro de 90 días.",
     "Korn Ferry Tour: el circuito 2027 comienza el 17/1, fuera de esta ventana.",
     "Barcelona-Real Sociedad: Disney+ Premium confirmado; señal ESPN lineal en conflicto.",
+    "Chelsea-Aston Villa: Disney+ Premium confirmado; las fuentes difieren sobre ESPN lineal.",
     "United Cup: TyC Sports figura como broadcaster; la emisión de cada partido sigue pendiente.",
     "Selecciones de básquet y Davis en febrero: horarios, sedes y TV todavía pendientes."
   ],
   "padelTopPairs": {
-    "rankingDate": "2026-12-14",
-    "verifiedAt": "2026-12-20T10:00:23Z",
+    "rankingDate": "2026-12-21",
+    "verifiedAt": "2026-12-21T10:01:31Z",
     "sources": [
       {
-        "name": "FIP · ranking mundial 14/12/2026",
-        "url": "https://www.padelfip.com/es/fip-rankings/"
+        "name": "FIP · ranking mundial 21/12/2026",
+        "url": "https://www.padelfip.com/fip-rankings/?gender=Male"
       }
     ],
     "pairs": [
