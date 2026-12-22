@@ -1,114 +1,6 @@
 {
   "events": [
     {
-      "id": "serie-a-2026-12-14-atalanta-genoa",
-      "sport": "Fútbol",
-      "competition": "Serie A",
-      "title": "Atalanta vs. Genoa",
-      "date": "2026-12-14",
-      "time": "14:30",
-      "timeType": "event",
-      "channels": [],
-      "broadcastStatus": "pending",
-      "local": false,
-      "national": false,
-      "venueStatus": "pending",
-      "note": "TV argentina pendiente de respaldo primario; guías locales publican señales coincidentes.",
-      "sources": [
-        {
-          "name": "Lega Serie A · programación oficial",
-          "url": "https://www.legaseriea.it/team/atalanta/schedule"
-        },
-        {
-          "name": "Olé · agenda TV argentina del 14/12",
-          "url": "https://www.ole.com.ar/agenda-deportiva"
-        }
-      ],
-      "verifiedAt": "2026-12-14T10:04:00Z"
-    },
-    {
-      "id": "serie-a-2026-12-14-juventus-monza",
-      "sport": "Fútbol",
-      "competition": "Serie A",
-      "title": "Juventus vs. Monza",
-      "date": "2026-12-14",
-      "time": "16:45",
-      "timeType": "event",
-      "channels": [],
-      "broadcastStatus": "pending",
-      "local": false,
-      "national": false,
-      "venueStatus": "pending",
-      "note": "TV argentina pendiente de respaldo primario; guías locales publican señales coincidentes.",
-      "sources": [
-        {
-          "name": "Lega Serie A · programación oficial",
-          "url": "https://www.legaseriea.it/team/juventus/schedule"
-        },
-        {
-          "name": "Olé · agenda TV argentina del 14/12",
-          "url": "https://www.ole.com.ar/agenda-deportiva"
-        }
-      ],
-      "verifiedAt": "2026-12-14T10:04:00Z"
-    },
-    {
-      "id": "laliga-2026-12-14-espanyol-celta",
-      "sport": "Fútbol",
-      "competition": "LaLiga",
-      "title": "Espanyol vs. Celta de Vigo",
-      "date": "2026-12-14",
-      "time": "17:00",
-      "timeType": "event",
-      "channels": [],
-      "broadcastStatus": "pending",
-      "local": false,
-      "national": false,
-      "venueStatus": "pending",
-      "note": "TV argentina pendiente de respaldo primario; guías locales publican señales coincidentes.",
-      "sources": [
-        {
-          "name": "LaLiga · jornada 16 oficial",
-          "url": "https://www.laliga.com/en-GB/laliga-easports/results/2026-27/gameweek-16"
-        },
-        {
-          "name": "Olé · agenda TV argentina del 14/12",
-          "url": "https://www.ole.com.ar/agenda-deportiva"
-        }
-      ],
-      "verifiedAt": "2026-12-14T10:04:00Z"
-    },
-    {
-      "id": "premier-league-2026-12-14-hull-tottenham",
-      "sport": "Fútbol",
-      "competition": "Premier League",
-      "title": "Hull City vs. Tottenham Hotspur",
-      "date": "2026-12-14",
-      "time": "17:00",
-      "timeType": "event",
-      "channels": [],
-      "broadcastStatus": "pending",
-      "local": false,
-      "national": false,
-      "venueStatus": "pending",
-      "note": "TV argentina pendiente de respaldo primario; guías locales publican señales coincidentes.",
-      "sources": [
-        {
-          "name": "Premier League · fixtures festivos oficiales",
-          "url": "https://www.premierleague.com/en/news/4713230"
-        },
-        {
-          "name": "Fútbol en Vivo Argentina · guía TV",
-          "url": "https://www.futbolenvivoargentina.com/competicion/premier-league"
-        },
-        {
-          "name": "Olé · agenda TV argentina del 14/12",
-          "url": "https://www.ole.com.ar/agenda-deportiva"
-        }
-      ],
-      "verifiedAt": "2026-12-14T10:04:00Z"
-    },
-    {
       "id": "copa-del-rey-2026-2026-12-15-europa-malaga",
       "sport": "Fútbol",
       "competition": "Copa del Rey",
@@ -2117,6 +2009,8 @@
       "broadcastStatus": "confirmed",
       "local": false,
       "national": false,
+      "venue": "San Mamés",
+      "city": "Bilbao, España",
       "venueStatus": "confirmed",
       "note": "DSports y DGO confirmados; partido en San Mamés.",
       "sources": [
@@ -2133,9 +2027,7 @@
           "url": "https://www.athletic-club.eus/en/news/2026/12/18/where-to-watch-athletic-club-vs-real-betis-laliga-2026-27-md17/"
         }
       ],
-      "verifiedAt": "2026-12-21T10:01:31Z",
-      "venue": "San Mamés",
-      "city": "Bilbao, España"
+      "verifiedAt": "2026-12-21T10:01:31Z"
     },
     {
       "id": "premier-league-2026-12-21-chelsea-aston-villa",
@@ -2151,6 +2043,8 @@
       "broadcastStatus": "conflicting",
       "local": false,
       "national": false,
+      "venue": "Stamford Bridge",
+      "city": "Londres, Inglaterra",
       "venueStatus": "confirmed",
       "note": "Disney+ Premium confirmado; las fuentes difieren sobre ESPN lineal.",
       "sources": [
@@ -2175,9 +2069,7 @@
           "url": "https://tn.com.ar/deportes/futbol/2026/12/21/chelsea-vs-aston-villa-en-vivo-por-la-fecha-16-de-la-premier-league-hora-donde-ver-y-formaciones/"
         }
       ],
-      "verifiedAt": "2026-12-21T10:01:31Z",
-      "venue": "Stamford Bridge",
-      "city": "Londres, Inglaterra"
+      "verifiedAt": "2026-12-21T10:01:31Z"
     },
     {
       "id": "supercoppa-italiana-2026-12-22-inter-lazio",
@@ -2197,22 +2089,18 @@
       "venue": "Stadio Giuseppe Meazza",
       "city": "Milán, Italia",
       "venueStatus": "confirmed",
-      "note": "Final a partido único; horario de Córdoba y transmisión argentina confirmados.",
+      "note": "Final a partido único; DSports y DGO confirmados para Argentina.",
       "sources": [
         {
-          "name": "Lega Serie A · fecha, hora y sede oficiales",
-          "url": "https://www.legaseriea.it/supercoppa/news/la-ea-sports-fc-supercup-2026-2027"
+          "name": "Inter · fecha, hora y sede de la final",
+          "url": "https://www.inter.it/en/news/inter-lazio-previous-supercoppa-italiana-2026"
         },
         {
-          "name": "DSports · derechos para Sudamérica",
-          "url": "https://television.com.ar/noticias/tv-paga/la-federacion-alemana-de-futbol-dfb-alcanzo-un-nuevo-acuerdo-con-dsports/"
-        },
-        {
-          "name": "DIRECTV Argentina · acceso a DSports y DGO",
-          "url": "https://www.directvla.com/ar/ayuda/articles?id=7e867842-475e-48be-b6fd-902317f8e352"
+          "name": "TyC Sports · TV y streaming en Argentina",
+          "url": "https://www.tycsports.com/serie-a/inter-vs-lazio-en-vivo-donde-ver-por-tv-y-online-id775598.html"
         }
       ],
-      "verifiedAt": "2026-12-09T10:03:07Z"
+      "verifiedAt": "2026-12-22T09:57:40Z"
     },
     {
       "id": "premier-league-2026-12-26-aston-villa-leeds",
@@ -3609,6 +3497,62 @@
       "verifiedAt": "2026-12-21T10:01:31Z"
     },
     {
+      "id": "united-cup-2027-01-03-lehecka-marozsan",
+      "sport": "Tenis",
+      "competition": "United Cup",
+      "title": "Jiri Lehecka vs. Fabian Marozsan",
+      "date": "2027-01-03",
+      "time": "20:30",
+      "timeType": "event",
+      "channels": [],
+      "broadcastStatus": "pending",
+      "local": false,
+      "national": false,
+      "venue": "Ken Rosewall Arena",
+      "city": "Sydney, Australia",
+      "venueStatus": "confirmed",
+      "note": "Primer singles de Chequia-Hungría; TV argentina exacta pendiente.",
+      "sources": [
+        {
+          "name": "United Cup · orden de juego oficial del 4/1",
+          "url": "https://www.unitedcup.com/en/scores/schedule?day=4"
+        },
+        {
+          "name": "United Cup · broadcasters oficiales",
+          "url": "https://www.unitedcup.com/en/about/broadcasters"
+        }
+      ],
+      "verifiedAt": "2026-12-22T09:57:40Z"
+    },
+    {
+      "id": "united-cup-2027-01-03-hurkacz-hanfmann",
+      "sport": "Tenis",
+      "competition": "United Cup",
+      "title": "Hubert Hurkacz vs. Yannick Hanfmann",
+      "date": "2027-01-03",
+      "time": "23:00",
+      "timeType": "event",
+      "channels": [],
+      "broadcastStatus": "pending",
+      "local": false,
+      "national": false,
+      "venue": "RAC Arena",
+      "city": "Perth, Australia",
+      "venueStatus": "confirmed",
+      "note": "Primer singles de Polonia-Alemania; TV argentina exacta pendiente.",
+      "sources": [
+        {
+          "name": "United Cup · orden de juego oficial del 4/1",
+          "url": "https://www.unitedcup.com/en/scores/schedule?day=4"
+        },
+        {
+          "name": "United Cup · broadcasters oficiales",
+          "url": "https://www.unitedcup.com/en/about/broadcasters"
+        }
+      ],
+      "verifiedAt": "2026-12-22T09:57:40Z"
+    },
+    {
       "id": "wta-brisbane-2027",
       "sport": "Tenis",
       "competition": "WTA 500 · Brisbane",
@@ -3630,6 +3574,181 @@
         }
       ],
       "verifiedAt": "2026-12-21T10:01:31Z"
+    },
+    {
+      "id": "united-cup-2027-01-04-badosa-sierra",
+      "sport": "Tenis",
+      "competition": "United Cup",
+      "title": "Paula Badosa vs. Solana Sierra",
+      "date": "2027-01-04",
+      "time": "03:30",
+      "timeType": "event",
+      "channels": [],
+      "broadcastStatus": "pending",
+      "local": false,
+      "national": true,
+      "venue": "Ken Rosewall Arena",
+      "city": "Sydney, Australia",
+      "venueStatus": "confirmed",
+      "note": "Primer singles de España-Argentina; TV argentina exacta pendiente.",
+      "sources": [
+        {
+          "name": "United Cup · orden de juego oficial del 4/1",
+          "url": "https://www.unitedcup.com/en/scores/schedule?day=4"
+        },
+        {
+          "name": "United Cup · broadcasters oficiales",
+          "url": "https://www.unitedcup.com/en/about/broadcasters"
+        }
+      ],
+      "verifiedAt": "2026-12-22T09:57:40Z"
+    },
+    {
+      "id": "united-cup-2027-01-04-shelton-prizmic",
+      "sport": "Tenis",
+      "competition": "United Cup",
+      "title": "Ben Shelton vs. Dino Prizmic",
+      "date": "2027-01-04",
+      "time": "06:00",
+      "timeType": "event",
+      "channels": [],
+      "broadcastStatus": "pending",
+      "local": false,
+      "national": false,
+      "venue": "RAC Arena",
+      "city": "Perth, Australia",
+      "venueStatus": "confirmed",
+      "note": "Primer singles de Estados Unidos-Croacia; TV argentina exacta pendiente.",
+      "sources": [
+        {
+          "name": "United Cup · orden de juego oficial del 4/1",
+          "url": "https://www.unitedcup.com/en/scores/schedule?day=4"
+        },
+        {
+          "name": "United Cup · broadcasters oficiales",
+          "url": "https://www.unitedcup.com/en/about/broadcasters"
+        }
+      ],
+      "verifiedAt": "2026-12-22T09:57:40Z"
+    },
+    {
+      "id": "laliga-2027-01-04-betis-alaves",
+      "sport": "Fútbol",
+      "competition": "LaLiga",
+      "title": "Real Betis vs. Deportivo Alavés",
+      "date": "2027-01-04",
+      "time": "17:00",
+      "timeType": "event",
+      "channels": [],
+      "broadcastStatus": "pending",
+      "local": false,
+      "national": false,
+      "venueStatus": "pending",
+      "note": "Hora oficial convertida a Córdoba; TV argentina y estadio pendientes.",
+      "sources": [
+        {
+          "name": "LaLiga · jornada 18 oficial",
+          "url": "https://www.laliga.com/laliga-easports/resultados/2026-27/jornada-18"
+        }
+      ],
+      "verifiedAt": "2026-12-22T09:57:40Z"
+    },
+    {
+      "id": "atp-brisbane-2027",
+      "sport": "Tenis",
+      "competition": "ATP 250 · Brisbane",
+      "title": "Brisbane International",
+      "date": "2027-01-04",
+      "endDate": "2027-01-10",
+      "time": null,
+      "timeType": "pending",
+      "channels": [],
+      "broadcastStatus": "pending",
+      "local": false,
+      "national": false,
+      "venueStatus": "pending",
+      "note": "Torneo ATP 250; orden de juego y TV argentina pendientes.",
+      "sources": [
+        {
+          "name": "ATP Tour · calendario oficial 2027",
+          "url": "https://www.atptour.com/-/media/files/calendar-pdfs/2026/2027-atp-tour-calendar-14-january-2026-updated.pdf"
+        }
+      ],
+      "verifiedAt": "2026-12-22T09:57:40Z"
+    },
+    {
+      "id": "atp-hong-kong-2027",
+      "sport": "Tenis",
+      "competition": "ATP 250 · Hong Kong",
+      "title": "Bank of China Hong Kong Tennis Open",
+      "date": "2027-01-04",
+      "endDate": "2027-01-10",
+      "time": null,
+      "timeType": "pending",
+      "channels": [],
+      "broadcastStatus": "pending",
+      "local": false,
+      "national": false,
+      "venueStatus": "pending",
+      "note": "Torneo ATP 250; orden de juego y TV argentina pendientes.",
+      "sources": [
+        {
+          "name": "ATP Tour · calendario oficial 2027",
+          "url": "https://www.atptour.com/-/media/files/calendar-pdfs/2026/2027-atp-tour-calendar-14-january-2026-updated.pdf"
+        }
+      ],
+      "verifiedAt": "2026-12-22T09:57:40Z"
+    },
+    {
+      "id": "united-cup-2027-01-04-jodar-etcheverry",
+      "sport": "Tenis",
+      "competition": "United Cup",
+      "title": "Rafael Jodar vs. Tomás Martín Etcheverry",
+      "date": "2027-01-04",
+      "time": null,
+      "timeType": "pending",
+      "channels": [],
+      "broadcastStatus": "pending",
+      "local": false,
+      "national": true,
+      "venue": "Ken Rosewall Arena",
+      "city": "Sydney, Australia",
+      "venueStatus": "confirmed",
+      "note": "Segundo singles de España-Argentina; hora y TV argentina exacta pendientes.",
+      "sources": [
+        {
+          "name": "United Cup · orden de juego oficial del 4/1",
+          "url": "https://www.unitedcup.com/en/scores/schedule?day=4"
+        },
+        {
+          "name": "United Cup · broadcasters oficiales",
+          "url": "https://www.unitedcup.com/en/about/broadcasters"
+        }
+      ],
+      "verifiedAt": "2026-12-22T09:57:40Z"
+    },
+    {
+      "id": "wta-auckland-2027",
+      "sport": "Tenis",
+      "competition": "WTA 250 · Auckland",
+      "title": "ASB Classic",
+      "date": "2027-01-04",
+      "endDate": "2027-01-10",
+      "time": null,
+      "timeType": "pending",
+      "channels": [],
+      "broadcastStatus": "pending",
+      "local": false,
+      "national": false,
+      "venueStatus": "pending",
+      "note": "Torneo WTA 250; orden de juego y TV argentina pendientes.",
+      "sources": [
+        {
+          "name": "WTA · ASB Classic 2027",
+          "url": "https://www.wtatennis.com/tournaments/1049/auckland/2027/"
+        }
+      ],
+      "verifiedAt": "2026-12-22T09:57:40Z"
     },
     {
       "id": "copa-davis-2027-argentina-eslovaquia",
@@ -3715,8 +3834,8 @@
       "verifiedAt": "2026-12-19T09:56:22Z"
     }
   ],
-  "updatedAt": "2026-12-21T10:01:31Z",
-  "coverageThrough": "2027-01-03",
+  "updatedAt": "2026-12-22T09:57:40Z",
+  "coverageThrough": "2027-01-04",
   "warnings": [
     "ESPN Argentina: no apareció una grilla semanal 2026 nueva; las señales sin doble respaldo siguen pendientes.",
     "Cabalén: Córdoba Pista abre 13-14/3 con sede pendiente; no hay fecha confirmada dentro de 90 días.",
