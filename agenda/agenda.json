@@ -1,196 +1,6 @@
 {
   "events": [
     {
-      "id": "copa-del-rey-2026-2026-12-15-europa-malaga",
-      "sport": "Fútbol",
-      "competition": "Copa del Rey",
-      "title": "CE Europa vs. Málaga CF · Dieciseisavos",
-      "date": "2026-12-15",
-      "time": "15:00",
-      "timeType": "event",
-      "channels": [],
-      "broadcastStatus": "pending",
-      "local": false,
-      "national": false,
-      "venueStatus": "pending",
-      "note": "Partido único; TV argentina pendiente pese a la mención de Disney+ Premium en una guía.",
-      "sources": [
-        {
-          "name": "RFEF · fechas y horarios oficiales de dieciseisavos",
-          "url": "https://rfef.es/es/noticias/fechas-horarios-y-televisiones-de-los-dieciseisavos-de-copa"
-        },
-        {
-          "name": "Fútbol en Vivo Argentina · guía TV de Copa del Rey",
-          "url": "https://www.futbolenvivoargentina.com/competicion/copa-del-rey"
-        }
-      ],
-      "verifiedAt": "2026-12-13T10:03:07Z"
-    },
-    {
-      "id": "copa-del-rey-2026-2026-12-15-zamora-real-betis",
-      "sport": "Fútbol",
-      "competition": "Copa del Rey",
-      "title": "Zamora CF vs. Real Betis · Dieciseisavos",
-      "date": "2026-12-15",
-      "time": "15:00",
-      "timeType": "event",
-      "channels": [],
-      "broadcastStatus": "pending",
-      "local": false,
-      "national": false,
-      "venueStatus": "pending",
-      "note": "Partido único; TV argentina pendiente pese a la mención de Disney+ Premium en una guía.",
-      "sources": [
-        {
-          "name": "RFEF · fechas y horarios oficiales de dieciseisavos",
-          "url": "https://rfef.es/es/noticias/fechas-horarios-y-televisiones-de-los-dieciseisavos-de-copa"
-        },
-        {
-          "name": "Fútbol en Vivo Argentina · guía TV de Copa del Rey",
-          "url": "https://www.futbolenvivoargentina.com/competicion/copa-del-rey"
-        }
-      ],
-      "verifiedAt": "2026-12-13T10:03:07Z"
-    },
-    {
-      "id": "carabao-cup-2026-12-15-manchester-city-bradford-city",
-      "sport": "Fútbol",
-      "competition": "Carabao Cup",
-      "title": "Manchester City vs. Bradford City",
-      "date": "2026-12-15",
-      "time": "17:00",
-      "timeType": "event",
-      "channels": [],
-      "broadcastStatus": "pending",
-      "local": false,
-      "national": false,
-      "venueStatus": "pending",
-      "note": "TV argentina pendiente; guías secundarias mencionan ESPN y Disney+ Premium.",
-      "sources": [
-        {
-          "name": "EFL · programación oficial de cuartos de final",
-          "url": "https://www.efl.com/news/2026/november/04/carabao-cup-quarter-final-schedule-confirmed/"
-        },
-        {
-          "name": "PromediosInfo · guía TV argentina del 15/12",
-          "url": "https://promediosinfo.com/agenda-tv-futbol.html"
-        }
-      ],
-      "verifiedAt": "2026-12-15T10:01:14Z"
-    },
-    {
-      "id": "copa-del-rey-2026-2026-12-15-antequera-villarreal",
-      "sport": "Fútbol",
-      "competition": "Copa del Rey",
-      "title": "Antequera CF vs. Villarreal CF · Dieciseisavos",
-      "date": "2026-12-15",
-      "time": "17:00",
-      "timeType": "event",
-      "channels": [],
-      "broadcastStatus": "pending",
-      "local": false,
-      "national": false,
-      "venueStatus": "pending",
-      "note": "Partido único; TV argentina pendiente pese a la mención de Disney+ Premium en una guía.",
-      "sources": [
-        {
-          "name": "RFEF · fechas y horarios oficiales de dieciseisavos",
-          "url": "https://rfef.es/es/noticias/fechas-horarios-y-televisiones-de-los-dieciseisavos-de-copa"
-        },
-        {
-          "name": "Fútbol en Vivo Argentina · guía TV de Copa del Rey",
-          "url": "https://www.futbolenvivoargentina.com/competicion/copa-del-rey"
-        }
-      ],
-      "verifiedAt": "2026-12-13T10:03:07Z"
-    },
-    {
-      "id": "copa-del-rey-2026-2026-12-15-cartagena-sevilla",
-      "sport": "Fútbol",
-      "competition": "Copa del Rey",
-      "title": "FC Cartagena vs. Sevilla FC · Dieciseisavos",
-      "date": "2026-12-15",
-      "time": "17:00",
-      "timeType": "event",
-      "channels": [],
-      "broadcastStatus": "pending",
-      "local": false,
-      "national": false,
-      "venueStatus": "pending",
-      "note": "Partido único; TV argentina pendiente pese a la mención de Disney+ Premium en una guía.",
-      "sources": [
-        {
-          "name": "RFEF · fechas y horarios oficiales de dieciseisavos",
-          "url": "https://rfef.es/es/noticias/fechas-horarios-y-televisiones-de-los-dieciseisavos-de-copa"
-        },
-        {
-          "name": "Fútbol en Vivo Argentina · guía TV de Copa del Rey",
-          "url": "https://www.futbolenvivoargentina.com/competicion/copa-del-rey"
-        }
-      ],
-      "verifiedAt": "2026-12-13T10:03:07Z"
-    },
-    {
-      "id": "copa-del-rey-2026-2026-12-15-zaragoza-barcelona",
-      "sport": "Fútbol",
-      "competition": "Copa del Rey",
-      "title": "Real Zaragoza vs. Barcelona · Dieciseisavos",
-      "date": "2026-12-15",
-      "time": "17:00",
-      "timeType": "event",
-      "channels": [],
-      "broadcastStatus": "pending",
-      "local": false,
-      "national": false,
-      "venueStatus": "pending",
-      "note": "TV argentina pendiente; guías secundarias mencionan ESPN, Disney+ Premium y DGO.",
-      "sources": [
-        {
-          "name": "RFEF · fechas y horarios oficiales de dieciseisavos",
-          "url": "https://rfef.es/es/noticias/fechas-horarios-y-televisiones-de-los-dieciseisavos-de-copa"
-        },
-        {
-          "name": "Fútbol en Vivo Argentina · guía TV de Copa del Rey",
-          "url": "https://www.futbolenvivoargentina.com/competicion/copa-del-rey"
-        },
-        {
-          "name": "PromediosInfo · guía TV argentina del 15/12",
-          "url": "https://promediosinfo.com/agenda-tv-futbol.html"
-        }
-      ],
-      "verifiedAt": "2026-12-15T10:01:14Z"
-    },
-    {
-      "id": "coppa-italia-2026-12-15-bologna-palermo",
-      "sport": "Fútbol",
-      "competition": "Coppa Italia",
-      "title": "Bologna vs. Palermo · Octavos",
-      "date": "2026-12-15",
-      "time": "17:00",
-      "timeType": "event",
-      "channels": [],
-      "broadcastStatus": "pending",
-      "local": false,
-      "national": false,
-      "venueStatus": "pending",
-      "note": "TV argentina pendiente; guías secundarias mencionan DSports y DGO.",
-      "sources": [
-        {
-          "name": "Lega Serie A · calendario oficial de Coppa Italia",
-          "url": "https://www.legaseriea.it/coppa-italia/calendario-risultati"
-        },
-        {
-          "name": "Fútbol en Vivo Argentina · guía de DSports",
-          "url": "https://www.futbolenvivoargentina.com/canal/directv-sports-argentina"
-        },
-        {
-          "name": "PromediosInfo · guía TV argentina del 15/12",
-          "url": "https://promediosinfo.com/agenda-tv-futbol.html"
-        }
-      ],
-      "verifiedAt": "2026-12-15T10:01:14Z"
-    },
-    {
       "id": "copa-del-rey-2026-2026-12-16-castellon-albacete",
       "sport": "Fútbol",
       "competition": "Copa del Rey",
@@ -3654,6 +3464,62 @@
       "verifiedAt": "2026-12-22T09:57:40Z"
     },
     {
+      "id": "united-cup-2027-01-04-sakkari-bondar",
+      "sport": "Tenis",
+      "competition": "United Cup",
+      "title": "Maria Sakkari vs. Anna Bondar",
+      "date": "2027-01-04",
+      "time": "20:30",
+      "timeType": "event",
+      "channels": [],
+      "broadcastStatus": "pending",
+      "local": false,
+      "national": false,
+      "venue": "Ken Rosewall Arena",
+      "city": "Sydney, Australia",
+      "venueStatus": "confirmed",
+      "note": "Primer singles de Grecia-Hungría; TV argentina exacta pendiente.",
+      "sources": [
+        {
+          "name": "United Cup · orden de juego oficial del 5/1",
+          "url": "https://www.unitedcup.com/en/scores/schedule?day=5"
+        },
+        {
+          "name": "United Cup · broadcasters oficiales",
+          "url": "https://www.unitedcup.com/en/about/broadcasters"
+        }
+      ],
+      "verifiedAt": "2026-12-23T10:02:09Z"
+    },
+    {
+      "id": "united-cup-2027-01-04-mboko-tauson",
+      "sport": "Tenis",
+      "competition": "United Cup",
+      "title": "Victoria Mboko vs. Clara Tauson",
+      "date": "2027-01-04",
+      "time": "23:00",
+      "timeType": "event",
+      "channels": [],
+      "broadcastStatus": "pending",
+      "local": false,
+      "national": false,
+      "venue": "RAC Arena",
+      "city": "Perth, Australia",
+      "venueStatus": "confirmed",
+      "note": "Primer singles de Canadá-Dinamarca; TV argentina exacta pendiente.",
+      "sources": [
+        {
+          "name": "United Cup · orden de juego oficial del 5/1",
+          "url": "https://www.unitedcup.com/en/scores/schedule?day=5"
+        },
+        {
+          "name": "United Cup · broadcasters oficiales",
+          "url": "https://www.unitedcup.com/en/about/broadcasters"
+        }
+      ],
+      "verifiedAt": "2026-12-23T10:02:09Z"
+    },
+    {
       "id": "atp-brisbane-2027",
       "sport": "Tenis",
       "competition": "ATP 250 · Brisbane",
@@ -3751,6 +3617,340 @@
       "verifiedAt": "2026-12-22T09:57:40Z"
     },
     {
+      "id": "united-cup-2027-01-05-parry-gibson",
+      "sport": "Tenis",
+      "competition": "United Cup",
+      "title": "Diane Parry vs. Talia Gibson",
+      "date": "2027-01-05",
+      "time": "03:30",
+      "timeType": "event",
+      "channels": [],
+      "broadcastStatus": "pending",
+      "local": false,
+      "national": false,
+      "venue": "Ken Rosewall Arena",
+      "city": "Sydney, Australia",
+      "venueStatus": "confirmed",
+      "note": "Primer singles de Francia-Australia; TV argentina exacta pendiente.",
+      "sources": [
+        {
+          "name": "United Cup · orden de juego oficial del 5/1",
+          "url": "https://www.unitedcup.com/en/scores/schedule?day=5"
+        },
+        {
+          "name": "United Cup · broadcasters oficiales",
+          "url": "https://www.unitedcup.com/en/about/broadcasters"
+        }
+      ],
+      "verifiedAt": "2026-12-23T10:02:09Z"
+    },
+    {
+      "id": "united-cup-2027-01-05-fils-hijikata",
+      "sport": "Tenis",
+      "competition": "United Cup",
+      "title": "Arthur Fils vs. Rinky Hijikata",
+      "date": "2027-01-05",
+      "time": "05:00",
+      "timeType": "event",
+      "channels": [],
+      "broadcastStatus": "pending",
+      "local": false,
+      "national": false,
+      "venue": "Ken Rosewall Arena",
+      "city": "Sydney, Australia",
+      "venueStatus": "confirmed",
+      "note": "Segundo singles de Francia-Australia; inicio no antes de esa hora y TV pendiente.",
+      "sources": [
+        {
+          "name": "United Cup · orden de juego oficial del 5/1",
+          "url": "https://www.unitedcup.com/en/scores/schedule?day=5"
+        },
+        {
+          "name": "United Cup · broadcasters oficiales",
+          "url": "https://www.unitedcup.com/en/about/broadcasters"
+        }
+      ],
+      "verifiedAt": "2026-12-23T10:02:09Z"
+    },
+    {
+      "id": "serie-a-2027-01-05-genoa-monza",
+      "sport": "Fútbol",
+      "competition": "Serie A",
+      "title": "Genoa vs. Monza",
+      "date": "2027-01-05",
+      "time": "13:30",
+      "timeType": "event",
+      "channels": [
+        "Disney+ Premium"
+      ],
+      "broadcastStatus": "confirmed",
+      "local": false,
+      "national": false,
+      "venueStatus": "pending",
+      "note": "Hora oficial convertida a Córdoba; Disney+ Premium confirmado por guía argentina.",
+      "sources": [
+        {
+          "name": "Lega Serie A · anticipos y horarios oficiales",
+          "url": "https://www.legaseriea.it/serie-a/news/anticipi-e-posticipi-fino-alla-fine-del-girone-di-andata"
+        },
+        {
+          "name": "Fútbol en Vivo Argentina · guía del 5/1",
+          "url": "https://www.futbolenvivoargentina.com/"
+        }
+      ],
+      "verifiedAt": "2026-12-23T10:02:09Z"
+    },
+    {
+      "id": "serie-a-2027-01-05-venezia-roma",
+      "sport": "Fútbol",
+      "competition": "Serie A",
+      "title": "Venezia vs. Roma",
+      "date": "2027-01-05",
+      "time": "13:30",
+      "timeType": "event",
+      "channels": [
+        "Disney+ Premium"
+      ],
+      "broadcastStatus": "confirmed",
+      "local": false,
+      "national": false,
+      "venueStatus": "pending",
+      "note": "Hora oficial convertida a Córdoba; Disney+ Premium confirmado por guía argentina.",
+      "sources": [
+        {
+          "name": "Lega Serie A · anticipos y horarios oficiales",
+          "url": "https://www.legaseriea.it/serie-a/news/anticipi-e-posticipi-fino-alla-fine-del-girone-di-andata"
+        },
+        {
+          "name": "Fútbol en Vivo Argentina · guía del 5/1",
+          "url": "https://www.futbolenvivoargentina.com/"
+        }
+      ],
+      "verifiedAt": "2026-12-23T10:02:09Z"
+    },
+    {
+      "id": "serie-a-2027-01-05-milan-fiorentina",
+      "sport": "Fútbol",
+      "competition": "Serie A",
+      "title": "Milan vs. Fiorentina",
+      "date": "2027-01-05",
+      "time": "15:45",
+      "timeType": "event",
+      "channels": [
+        "Disney+ Premium"
+      ],
+      "broadcastStatus": "confirmed",
+      "local": false,
+      "national": false,
+      "venueStatus": "pending",
+      "note": "Hora oficial convertida a Córdoba; Disney+ Premium confirmado por guía argentina.",
+      "sources": [
+        {
+          "name": "Lega Serie A · anticipos y horarios oficiales",
+          "url": "https://www.legaseriea.it/serie-a/news/anticipi-e-posticipi-fino-alla-fine-del-girone-di-andata"
+        },
+        {
+          "name": "Fútbol en Vivo Argentina · guía del 5/1",
+          "url": "https://www.futbolenvivoargentina.com/"
+        }
+      ],
+      "verifiedAt": "2026-12-23T10:02:09Z"
+    },
+    {
+      "id": "premier-league-2027-01-05-arsenal-brentford",
+      "sport": "Fútbol",
+      "competition": "Premier League",
+      "title": "Arsenal vs. Brentford",
+      "date": "2027-01-05",
+      "time": "16:30",
+      "timeType": "event",
+      "channels": [
+        "Disney+ Premium"
+      ],
+      "broadcastStatus": "confirmed",
+      "local": false,
+      "national": false,
+      "venueStatus": "pending",
+      "note": "Hora oficial convertida a Córdoba; Disney+ Premium confirmado por guía argentina.",
+      "sources": [
+        {
+          "name": "Premier League · festive fixtures oficiales",
+          "url": "https://www.premierleague.com/en/news/4713230"
+        },
+        {
+          "name": "Fútbol en Vivo Argentina · guía del 5/1",
+          "url": "https://www.futbolenvivoargentina.com/"
+        }
+      ],
+      "verifiedAt": "2026-12-23T10:02:09Z"
+    },
+    {
+      "id": "premier-league-2027-01-05-brighton-bournemouth",
+      "sport": "Fútbol",
+      "competition": "Premier League",
+      "title": "Brighton vs. AFC Bournemouth",
+      "date": "2027-01-05",
+      "time": "16:30",
+      "timeType": "event",
+      "channels": [
+        "Disney+ Premium"
+      ],
+      "broadcastStatus": "confirmed",
+      "local": false,
+      "national": false,
+      "venueStatus": "pending",
+      "note": "Hora oficial convertida a Córdoba; Disney+ Premium confirmado por guía argentina.",
+      "sources": [
+        {
+          "name": "Premier League · festive fixtures oficiales",
+          "url": "https://www.premierleague.com/en/news/4713230"
+        },
+        {
+          "name": "Fútbol en Vivo Argentina · guía del 5/1",
+          "url": "https://www.futbolenvivoargentina.com/"
+        }
+      ],
+      "verifiedAt": "2026-12-23T10:02:09Z"
+    },
+    {
+      "id": "premier-league-2027-01-05-everton-aston-villa",
+      "sport": "Fútbol",
+      "competition": "Premier League",
+      "title": "Everton vs. Aston Villa",
+      "date": "2027-01-05",
+      "time": "16:30",
+      "timeType": "event",
+      "channels": [
+        "Disney+ Premium"
+      ],
+      "broadcastStatus": "confirmed",
+      "local": false,
+      "national": false,
+      "venueStatus": "pending",
+      "note": "Hora oficial convertida a Córdoba; Disney+ Premium confirmado por guía argentina.",
+      "sources": [
+        {
+          "name": "Premier League · festive fixtures oficiales",
+          "url": "https://www.premierleague.com/en/news/4713230"
+        },
+        {
+          "name": "Fútbol en Vivo Argentina · guía del 5/1",
+          "url": "https://www.futbolenvivoargentina.com/"
+        }
+      ],
+      "verifiedAt": "2026-12-23T10:02:09Z"
+    },
+    {
+      "id": "premier-league-2027-01-05-nottingham-forest-hull",
+      "sport": "Fútbol",
+      "competition": "Premier League",
+      "title": "Nottingham Forest vs. Hull City",
+      "date": "2027-01-05",
+      "time": "16:30",
+      "timeType": "event",
+      "channels": [
+        "Disney+ Premium"
+      ],
+      "broadcastStatus": "confirmed",
+      "local": false,
+      "national": false,
+      "venueStatus": "pending",
+      "note": "Hora oficial convertida a Córdoba; Disney+ Premium confirmado por guía argentina.",
+      "sources": [
+        {
+          "name": "Premier League · festive fixtures oficiales",
+          "url": "https://www.premierleague.com/en/news/4713230"
+        },
+        {
+          "name": "Fútbol en Vivo Argentina · guía del 5/1",
+          "url": "https://www.futbolenvivoargentina.com/"
+        }
+      ],
+      "verifiedAt": "2026-12-23T10:02:09Z"
+    },
+    {
+      "id": "copa-del-rey-2027-01-05-rayo-majadahonda-atletico",
+      "sport": "Fútbol",
+      "competition": "Copa del Rey",
+      "title": "CF Rayo Majadahonda vs. Atlético de Madrid · Octavos",
+      "date": "2027-01-05",
+      "time": "17:00",
+      "timeType": "event",
+      "channels": [],
+      "broadcastStatus": "pending",
+      "local": false,
+      "national": false,
+      "venueStatus": "pending",
+      "note": "Partido único; una guía menciona Disney+ Premium, sin respaldo oficial por partido en Argentina.",
+      "sources": [
+        {
+          "name": "RFEF · octavos: fechas y horarios oficiales",
+          "url": "https://rfef.es/es/noticias/la-copa-del-rey-mapfre-pone-fecha-y-hora-sus-octavos-de-final"
+        },
+        {
+          "name": "Fútbol en Vivo Argentina · guía TV de Copa del Rey",
+          "url": "https://www.futbolenvivoargentina.com/competicion/copa-del-rey"
+        }
+      ],
+      "verifiedAt": "2026-12-23T10:02:09Z"
+    },
+    {
+      "id": "premier-league-2027-01-05-sunderland-liverpool",
+      "sport": "Fútbol",
+      "competition": "Premier League",
+      "title": "Sunderland vs. Liverpool",
+      "date": "2027-01-05",
+      "time": "17:15",
+      "timeType": "event",
+      "channels": [
+        "Disney+ Premium"
+      ],
+      "broadcastStatus": "confirmed",
+      "local": false,
+      "national": false,
+      "venueStatus": "pending",
+      "note": "Hora oficial convertida a Córdoba; Disney+ Premium confirmado por guía argentina.",
+      "sources": [
+        {
+          "name": "Premier League · festive fixtures oficiales",
+          "url": "https://www.premierleague.com/en/news/4713230"
+        },
+        {
+          "name": "Fútbol en Vivo Argentina · guía del 5/1",
+          "url": "https://www.futbolenvivoargentina.com/"
+        }
+      ],
+      "verifiedAt": "2026-12-23T10:02:09Z"
+    },
+    {
+      "id": "united-cup-2027-01-05-mertens-badosa",
+      "sport": "Tenis",
+      "competition": "United Cup",
+      "title": "Elise Mertens vs. Paula Badosa",
+      "date": "2027-01-05",
+      "time": "20:30",
+      "timeType": "event",
+      "channels": [],
+      "broadcastStatus": "pending",
+      "local": false,
+      "national": false,
+      "venue": "Ken Rosewall Arena",
+      "city": "Sydney, Australia",
+      "venueStatus": "confirmed",
+      "note": "Primer singles de Bélgica-España; TV argentina exacta pendiente.",
+      "sources": [
+        {
+          "name": "United Cup · orden de juego oficial del 6/1",
+          "url": "https://www.unitedcup.com/en/scores/schedule?day=6"
+        },
+        {
+          "name": "United Cup · broadcasters oficiales",
+          "url": "https://www.unitedcup.com/en/about/broadcasters"
+        }
+      ],
+      "verifiedAt": "2026-12-23T10:02:09Z"
+    },
+    {
       "id": "copa-davis-2027-argentina-eslovaquia",
       "sport": "Tenis",
       "competition": "Copa Davis · Selección argentina",
@@ -3834,8 +4034,8 @@
       "verifiedAt": "2026-12-19T09:56:22Z"
     }
   ],
-  "updatedAt": "2026-12-22T09:57:40Z",
-  "coverageThrough": "2027-01-04",
+  "updatedAt": "2026-12-23T10:02:09Z",
+  "coverageThrough": "2027-01-05",
   "warnings": [
     "ESPN Argentina: no apareció una grilla semanal 2026 nueva; las señales sin doble respaldo siguen pendientes.",
     "Cabalén: Córdoba Pista abre 13-14/3 con sede pendiente; no hay fecha confirmada dentro de 90 días.",
