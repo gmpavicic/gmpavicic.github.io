@@ -1,83 +1,6 @@
 {
   "events": [
     {
-      "id": "laliga-2026-12-21-athletic-betis",
-      "sport": "Fútbol",
-      "competition": "LaLiga",
-      "title": "Athletic Club vs. Real Betis",
-      "date": "2026-12-21",
-      "time": "17:00",
-      "timeType": "event",
-      "channels": [
-        "DSports",
-        "DGO"
-      ],
-      "broadcastStatus": "confirmed",
-      "local": false,
-      "national": false,
-      "venue": "San Mamés",
-      "city": "Bilbao, España",
-      "venueStatus": "confirmed",
-      "note": "DSports y DGO confirmados; partido en San Mamés.",
-      "sources": [
-        {
-          "name": "LaLiga · jornada 17 oficial",
-          "url": "https://www.laliga.com/noticias/horarios-de-la-decimoseptima-jornada-de-laliga-ea-sports-2026-27"
-        },
-        {
-          "name": "TyC Sports · agenda del 21/12",
-          "url": "https://www.tycsports.com/agenda-deportiva-hoy-old.html"
-        },
-        {
-          "name": "Athletic Club · guía oficial de TV",
-          "url": "https://www.athletic-club.eus/en/news/2026/12/18/where-to-watch-athletic-club-vs-real-betis-laliga-2026-27-md17/"
-        }
-      ],
-      "verifiedAt": "2026-12-21T10:01:31Z"
-    },
-    {
-      "id": "premier-league-2026-12-21-chelsea-aston-villa",
-      "sport": "Fútbol",
-      "competition": "Premier League",
-      "title": "Chelsea vs. Aston Villa",
-      "date": "2026-12-21",
-      "time": "17:00",
-      "timeType": "event",
-      "channels": [
-        "Disney+ Premium"
-      ],
-      "broadcastStatus": "conflicting",
-      "local": false,
-      "national": false,
-      "venue": "Stamford Bridge",
-      "city": "Londres, Inglaterra",
-      "venueStatus": "confirmed",
-      "note": "Disney+ Premium confirmado; las fuentes difieren sobre ESPN lineal.",
-      "sources": [
-        {
-          "name": "Premier League · fixtures festivos oficiales",
-          "url": "https://www.premierleague.com/en/news/4713230"
-        },
-        {
-          "name": "Fútbol en Vivo Argentina · guía TV",
-          "url": "https://www.futbolenvivoargentina.com/competicion/premier-league"
-        },
-        {
-          "name": "TyC Sports · agenda del 21/12",
-          "url": "https://www.tycsports.com/agenda-deportiva-hoy-old.html"
-        },
-        {
-          "name": "TyC Sports · TV y sede del partido",
-          "url": "https://www.tycsports.com/premier-league/chelsea-vs-aston-villa-en-vivo-donde-ver-por-tv-y-online-id775448.html"
-        },
-        {
-          "name": "TN · guía TV del partido",
-          "url": "https://tn.com.ar/deportes/futbol/2026/12/21/chelsea-vs-aston-villa-en-vivo-por-la-fecha-16-de-la-premier-league-hora-donde-ver-y-formaciones/"
-        }
-      ],
-      "verifiedAt": "2026-12-21T10:01:31Z"
-    },
-    {
       "id": "supercoppa-italiana-2026-12-22-inter-lazio",
       "sport": "Fútbol",
       "competition": "Supercoppa Italiana",
@@ -524,19 +447,29 @@
       "date": "2026-12-29",
       "time": "17:15",
       "timeType": "event",
-      "channels": [],
-      "broadcastStatus": "pending",
+      "channels": [
+        "Disney+ Premium"
+      ],
+      "broadcastStatus": "conflicting",
       "local": false,
       "national": false,
       "venueStatus": "pending",
-      "note": "Hora oficial convertida a Córdoba; TV argentina pendiente.",
+      "note": "Disney+ Premium confirmado. La guía lista ESPN lineal; el club no lo confirma para Argentina.",
       "sources": [
         {
           "name": "Premier League · fixtures festivos oficiales",
           "url": "https://www.premierleague.com/en/news/4713230"
+        },
+        {
+          "name": "Manchester City · horarios y TV para Argentina",
+          "url": "https://es.mancity.com/news/mens/horarios-everton-city-jornada-17-premier-league-63933908"
+        },
+        {
+          "name": "Fútbol en Vivo Argentina · contraste de TV",
+          "url": "https://www.futbolenvivoargentina.com/canal/disney-plus-argentina"
         }
       ],
-      "verifiedAt": "2026-12-16T09:59:23Z"
+      "verifiedAt": "2026-12-29T10:04:03Z"
     },
     {
       "id": "premier-league-2026-12-30-coventry-brentford",
@@ -4155,6 +4088,218 @@
       "verifiedAt": "2026-12-28T09:58:50Z"
     },
     {
+      "date": "2027-01-10",
+      "channels": [],
+      "broadcastStatus": "pending",
+      "local": false,
+      "national": false,
+      "venueStatus": "pending",
+      "verifiedAt": "2026-12-29T10:04:03Z",
+      "id": "atp-auckland-2027",
+      "sport": "Tenis",
+      "competition": "ATP 250 · Auckland",
+      "title": "ASB Classic",
+      "time": null,
+      "timeType": "pending",
+      "endDate": "2027-01-16",
+      "note": "Primera sesión el 10/1 a las 19:00 de Córdoba. Orden de singles y TV argentina pendientes.",
+      "sources": [
+        {
+          "name": "ATP Tour · calendario 2027",
+          "url": "https://www.atptour.com/-/media/files/calendar-pdfs/2026/2027-atp-tour-calendar-14-january-2026-updated.pdf"
+        },
+        {
+          "name": "ASB Classic · fechas y sesiones oficiales",
+          "url": "https://www.asbclassic.co.nz/en/information/frequently-asked-questions"
+        }
+      ],
+      "city": "Auckland, Nueva Zelanda"
+    },
+    {
+      "date": "2027-01-11",
+      "channels": [],
+      "broadcastStatus": "pending",
+      "local": false,
+      "national": false,
+      "venueStatus": "pending",
+      "verifiedAt": "2026-12-29T10:04:03Z",
+      "id": "serie-a-2027-01-11-cagliari-sassuolo",
+      "sport": "Fútbol",
+      "competition": "Serie A",
+      "title": "Cagliari vs. Sassuolo",
+      "time": "14:30",
+      "timeType": "event",
+      "note": "TV argentina pendiente.",
+      "sources": [
+        {
+          "name": "Lega Serie A · programación oficial de la fecha 19",
+          "url": "https://images.legaseriea.it/image/private/fl_attachment/prd/uregsxswxv7ddacwghha.pdf"
+        },
+        {
+          "name": "Lega Serie A · ficha oficial",
+          "url": "https://en.legaseriea.it/serie-a/match/6eec232a36b5431f9d3cf8c6b8977228/cagliari-vs-sassuolo"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-11",
+      "channels": [],
+      "broadcastStatus": "pending",
+      "local": false,
+      "national": false,
+      "venueStatus": "confirmed",
+      "verifiedAt": "2026-12-29T10:04:03Z",
+      "id": "fa-cup-2027-01-11-blackburn-newcastle",
+      "sport": "Fútbol",
+      "competition": "FA Cup",
+      "title": "Blackburn Rovers vs. Newcastle United",
+      "time": "16:30",
+      "timeType": "event",
+      "note": "Tercera ronda. TV argentina pendiente.",
+      "sources": [
+        {
+          "name": "The FA · fixture de tercera ronda",
+          "url": "https://www.thefa.com/Competitions/Fixtures/Fixtures?competitionId=1&page=2"
+        },
+        {
+          "name": "Newcastle United · ficha oficial",
+          "url": "https://www.newcastleunited.com/en/matches/mens-team/blackburn-rovers-v-newcastle-united-english-fa-cup-20270111"
+        }
+      ],
+      "venue": "Ewood Park",
+      "city": "Blackburn, Inglaterra"
+    },
+    {
+      "date": "2027-01-11",
+      "channels": [],
+      "broadcastStatus": "pending",
+      "local": false,
+      "national": false,
+      "venueStatus": "pending",
+      "verifiedAt": "2026-12-29T10:04:03Z",
+      "id": "serie-a-2027-01-11-udinese-napoli",
+      "sport": "Fútbol",
+      "competition": "Serie A",
+      "title": "Udinese vs. Napoli",
+      "time": "16:45",
+      "timeType": "event",
+      "note": "TV argentina pendiente.",
+      "sources": [
+        {
+          "name": "Lega Serie A · programación oficial de la fecha 19",
+          "url": "https://images.legaseriea.it/image/private/fl_attachment/prd/uregsxswxv7ddacwghha.pdf"
+        },
+        {
+          "name": "Lega Serie A · Udinese",
+          "url": "https://www.legaseriea.it/team/udinese"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-11",
+      "channels": [],
+      "broadcastStatus": "pending",
+      "local": false,
+      "national": false,
+      "venueStatus": "confirmed",
+      "verifiedAt": "2026-12-29T10:04:03Z",
+      "id": "laliga-2027-01-11-sevilla-celta",
+      "sport": "Fútbol",
+      "competition": "LaLiga",
+      "title": "Sevilla FC vs. RC Celta",
+      "time": "17:00",
+      "timeType": "event",
+      "note": "TV argentina pendiente.",
+      "sources": [
+        {
+          "name": "LaLiga · horarios oficiales de la jornada 19",
+          "url": "https://www.laliga.com/noticias/horarios-de-la-jornada-19-de-laliga-ea-sports-2026-27"
+        },
+        {
+          "name": "LaLiga · ficha oficial del partido",
+          "url": "https://www.laliga.com/es-MA/partido/temporada-2026-2027-laliga-ea-sports-sevilla-fc-rc-celta-19"
+        }
+      ],
+      "venue": "Ramón Sánchez-Pizjuán",
+      "city": "Sevilla, España"
+    },
+    {
+      "date": "2027-01-11",
+      "channels": [],
+      "broadcastStatus": "pending",
+      "local": false,
+      "national": false,
+      "venueStatus": "pending",
+      "verifiedAt": "2026-12-29T10:04:03Z",
+      "id": "atp-adelaide-2027",
+      "sport": "Tenis",
+      "competition": "ATP 250 · Adelaide",
+      "title": "Adelaide International",
+      "time": null,
+      "timeType": "pending",
+      "endDate": "2027-01-16",
+      "note": "Torneo de singles. Orden de juego y TV argentina pendientes.",
+      "sources": [
+        {
+          "name": "ATP Tour · calendario 2027",
+          "url": "https://www.atptour.com/-/media/files/calendar-pdfs/2026/2027-atp-tour-calendar-14-january-2026-updated.pdf"
+        },
+        {
+          "name": "WTA · Adelaide International 2027",
+          "url": "https://www.wtatennis.com/tournaments/2014/adelaide/2027"
+        }
+      ],
+      "city": "Adelaide, Australia"
+    },
+    {
+      "date": "2027-01-11",
+      "channels": [],
+      "broadcastStatus": "pending",
+      "local": false,
+      "national": false,
+      "venueStatus": "pending",
+      "verifiedAt": "2026-12-29T10:04:03Z",
+      "id": "wta-adelaide-2027",
+      "sport": "Tenis",
+      "competition": "WTA 500 · Adelaide",
+      "title": "Adelaide International",
+      "time": null,
+      "timeType": "pending",
+      "endDate": "2027-01-16",
+      "note": "Torneo de singles. Orden de juego y TV argentina pendientes.",
+      "sources": [
+        {
+          "name": "WTA · Adelaide International 2027",
+          "url": "https://www.wtatennis.com/tournaments/2014/adelaide/2027"
+        }
+      ],
+      "city": "Adelaide, Australia"
+    },
+    {
+      "date": "2027-01-11",
+      "channels": [],
+      "broadcastStatus": "pending",
+      "local": false,
+      "national": false,
+      "venueStatus": "pending",
+      "verifiedAt": "2026-12-29T10:04:03Z",
+      "id": "wta-hobart-2027",
+      "sport": "Tenis",
+      "competition": "WTA 250 · Hobart",
+      "title": "Hobart International",
+      "time": null,
+      "timeType": "pending",
+      "endDate": "2027-01-16",
+      "note": "Torneo de singles. Orden de juego y TV argentina pendientes.",
+      "sources": [
+        {
+          "name": "WTA · Hobart International 2027",
+          "url": "https://www.wtatennis.com/tournaments/1050/hobart/2027"
+        }
+      ],
+      "city": "Hobart, Australia"
+    },
+    {
       "id": "pumas-7s-singapur-2027-australia",
       "sport": "Rugby",
       "competition": "SVNS · Los Pumas 7s",
@@ -4337,8 +4482,8 @@
       "verifiedAt": "2026-12-24T10:02:14Z"
     }
   ],
-  "updatedAt": "2026-12-28T09:58:50Z",
-  "coverageThrough": "2027-01-10",
+  "updatedAt": "2026-12-29T10:04:03Z",
+  "coverageThrough": "2027-01-11",
   "warnings": [
     "ESPN Press Room Argentina: sin grilla por partido para las emisiones aún pendientes.",
     "Cabalén: Córdoba Pista abre 13-14/3 con sede pendiente; no hay fecha confirmada dentro de 90 días.",
@@ -4347,7 +4492,8 @@
     "Chelsea-Aston Villa: Disney+ Premium confirmado; las fuentes difieren sobre ESPN lineal.",
     "United Cup: TyC Sports figura como broadcaster; la emisión de cada partido sigue pendiente.",
     "Básquet y Copa Davis: sedes confirmadas; horarios y TV argentina pendientes.",
-    "Los Pumas 7s: rivales confirmados para Singapur; fixture por partido y emisión argentina aún pendientes."
+    "Los Pumas 7s: rivales confirmados para Singapur; fixture por partido y emisión argentina aún pendientes.",
+    "Pádel: ranking FIP del 28/12 revisado; parejas 2027 sin cuadro oficial. Salazar se retiró; top de parejas pendiente."
   ],
   "padelTopPairs": {
     "rankingDate": "2026-12-21",
