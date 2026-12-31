@@ -725,28 +725,28 @@
       "verifiedAt": "2026-12-19T09:56:22Z"
     },
     {
+      "id": "united-cup-2026-12-31-vekic-putintseva",
+      "sport": "Tenis",
+      "competition": "United Cup",
+      "title": "Donna Vekic vs. Yulia Putintseva",
+      "date": "2026-12-31",
+      "time": null,
+      "timeType": "pending",
       "channels": [],
       "broadcastStatus": "pending",
       "local": false,
       "national": false,
-      "venueStatus": "confirmed",
-      "verifiedAt": "2026-12-30T10:07:55Z",
-      "id": "united-cup-2026-12-31-vekic-putintseva",
-      "date": "2026-12-31",
-      "sport": "Tenis",
-      "competition": "United Cup",
-      "title": "Donna Vekic vs. Yulia Putintseva",
-      "time": null,
-      "timeType": "pending",
       "venue": "RAC Arena",
       "city": "Perth, Australia",
+      "venueStatus": "confirmed",
       "note": "Sigue a Prizmic–Shevchenko; puede pasar a la madrugada. TV argentina pendiente.",
       "sources": [
         {
           "name": "United Cup · orden de juego oficial",
           "url": "https://www.unitedcup.com/en/scores/schedule?day=1"
         }
-      ]
+      ],
+      "verifiedAt": "2026-12-30T10:07:55Z"
     },
     {
       "id": "united-cup-2027-01-01-chwalinska-bencic",
@@ -867,76 +867,76 @@
       "verifiedAt": "2026-12-20T10:00:23Z"
     },
     {
+      "id": "united-cup-2027-01-01-cobolli-rune",
+      "sport": "Tenis",
+      "competition": "United Cup",
+      "title": "Flavio Cobolli vs. Holger Rune",
+      "date": "2027-01-01",
+      "time": null,
+      "timeType": "pending",
       "channels": [],
       "broadcastStatus": "pending",
       "local": false,
       "national": false,
-      "venueStatus": "confirmed",
-      "verifiedAt": "2026-12-30T10:07:55Z",
-      "id": "united-cup-2027-01-01-cobolli-rune",
-      "date": "2027-01-01",
-      "sport": "Tenis",
-      "competition": "United Cup",
-      "title": "Flavio Cobolli vs. Holger Rune",
-      "time": null,
-      "timeType": "pending",
       "venue": "RAC Arena",
       "city": "Perth, Australia",
+      "venueStatus": "confirmed",
       "note": "Sigue a Cocciaretto–Tauson; puede pasar a la madrugada. TV argentina pendiente.",
       "sources": [
         {
           "name": "United Cup · orden de juego oficial",
           "url": "https://www.unitedcup.com/en/scores/schedule?day=2"
         }
-      ]
+      ],
+      "verifiedAt": "2026-12-30T10:07:55Z"
     },
     {
+      "id": "united-cup-2027-01-01-fils-fery",
+      "sport": "Tenis",
+      "competition": "United Cup",
+      "title": "Arthur Fils vs. Arthur Fery",
+      "date": "2027-01-01",
+      "time": null,
+      "timeType": "pending",
       "channels": [],
       "broadcastStatus": "pending",
       "local": false,
       "national": false,
-      "venueStatus": "confirmed",
-      "verifiedAt": "2026-12-30T10:07:55Z",
-      "id": "united-cup-2027-01-01-fils-fery",
-      "date": "2027-01-01",
-      "sport": "Tenis",
-      "competition": "United Cup",
-      "title": "Arthur Fils vs. Arthur Fery",
-      "time": null,
-      "timeType": "pending",
       "venue": "Ken Rosewall Arena",
       "city": "Sydney, Australia",
+      "venueStatus": "confirmed",
       "note": "Sigue a Parry–Raducanu. TV argentina pendiente.",
       "sources": [
         {
           "name": "United Cup · orden de juego oficial",
           "url": "https://www.unitedcup.com/en/scores/schedule?day=2"
         }
-      ]
+      ],
+      "verifiedAt": "2026-12-30T10:07:55Z"
     },
     {
+      "id": "united-cup-2027-01-01-hurkacz-kym",
+      "sport": "Tenis",
+      "competition": "United Cup",
+      "title": "Hubert Hurkacz vs. Jerome Kym",
+      "date": "2027-01-01",
+      "time": null,
+      "timeType": "pending",
       "channels": [],
       "broadcastStatus": "pending",
       "local": false,
       "national": false,
-      "venueStatus": "confirmed",
-      "verifiedAt": "2026-12-30T10:07:55Z",
-      "id": "united-cup-2027-01-01-hurkacz-kym",
-      "date": "2027-01-01",
-      "sport": "Tenis",
-      "competition": "United Cup",
-      "title": "Hubert Hurkacz vs. Jerome Kym",
-      "time": null,
-      "timeType": "pending",
       "venue": "RAC Arena",
       "city": "Perth, Australia",
+      "venueStatus": "confirmed",
       "note": "Sigue a Chwalinska–Bencic. TV argentina pendiente.",
       "sources": [
         {
           "name": "United Cup · orden de juego oficial",
           "url": "https://www.unitedcup.com/en/scores/schedule?day=1"
         }
-      ]
+      ],
+      "verifiedAt": "2026-12-30T10:07:55Z"
     },
     {
       "id": "united-cup-2027-01-02-noskova-sakkari",
@@ -1354,14 +1354,17 @@
       "date": "2027-01-02",
       "time": "20:30",
       "timeType": "event",
-      "channels": [],
-      "broadcastStatus": "pending",
+      "channels": [
+        "TyC Sports",
+        "TyC Sports Play"
+      ],
+      "broadcastStatus": "confirmed",
       "local": false,
       "national": true,
       "venue": "Ken Rosewall Arena",
       "city": "Sydney, Australia",
       "venueStatus": "confirmed",
-      "note": "Primer singles de Bélgica-Argentina; TV argentina exacta pendiente.",
+      "note": "Hora de juego; inicio de la transmisión no publicado.",
       "sources": [
         {
           "name": "United Cup · orden de juego oficial del 3/1",
@@ -1370,9 +1373,13 @@
         {
           "name": "United Cup · broadcasters oficiales",
           "url": "https://www.unitedcup.com/en/about/broadcasters"
+        },
+        {
+          "name": "TyC Sports · transmisión y fixture argentino",
+          "url": "https://www.tycsports.com/tenis/united-cup-2027-grupos-cuadro-resultados-y-como-verlo-por-tv-id776621.html"
         }
       ],
-      "verifiedAt": "2026-12-21T10:01:31Z"
+      "verifiedAt": "2026-12-31T10:05:55Z"
     },
     {
       "id": "united-cup-2027-01-02-hanfmann-kym",
@@ -1403,100 +1410,111 @@
       "verifiedAt": "2026-12-21T10:01:31Z"
     },
     {
+      "id": "united-cup-2027-01-02-korpatsch-bencic",
+      "sport": "Tenis",
+      "competition": "United Cup",
+      "title": "Tamara Korpatsch vs. Belinda Bencic",
+      "date": "2027-01-02",
+      "time": null,
+      "timeType": "pending",
       "channels": [],
       "broadcastStatus": "pending",
       "local": false,
       "national": false,
-      "venueStatus": "confirmed",
-      "verifiedAt": "2026-12-30T10:07:55Z",
-      "id": "united-cup-2027-01-02-korpatsch-bencic",
-      "date": "2027-01-02",
-      "sport": "Tenis",
-      "competition": "United Cup",
-      "title": "Tamara Korpatsch vs. Belinda Bencic",
-      "time": null,
-      "timeType": "pending",
       "venue": "RAC Arena",
       "city": "Perth, Australia",
+      "venueStatus": "confirmed",
       "note": "Sigue a Hanfmann–Kym; puede pasar a la madrugada. TV argentina pendiente.",
       "sources": [
         {
           "name": "United Cup · orden de juego oficial",
           "url": "https://www.unitedcup.com/en/scores/schedule?day=3"
         }
-      ]
+      ],
+      "verifiedAt": "2026-12-30T10:07:55Z"
     },
     {
+      "id": "united-cup-2027-01-02-lehecka-tsitsipas",
+      "sport": "Tenis",
+      "competition": "United Cup",
+      "title": "Jiri Lehecka vs. Stefanos Tsitsipas",
+      "date": "2027-01-02",
+      "time": null,
+      "timeType": "pending",
       "channels": [],
       "broadcastStatus": "pending",
       "local": false,
       "national": false,
-      "venueStatus": "confirmed",
-      "verifiedAt": "2026-12-30T10:07:55Z",
-      "id": "united-cup-2027-01-02-lehecka-tsitsipas",
-      "date": "2027-01-02",
-      "sport": "Tenis",
-      "competition": "United Cup",
-      "title": "Jiri Lehecka vs. Stefanos Tsitsipas",
-      "time": null,
-      "timeType": "pending",
       "venue": "Ken Rosewall Arena",
       "city": "Sydney, Australia",
+      "venueStatus": "confirmed",
       "note": "Sigue a Noskova–Sakkari. TV argentina pendiente.",
       "sources": [
         {
           "name": "United Cup · orden de juego oficial",
           "url": "https://www.unitedcup.com/en/scores/schedule?day=2"
         }
-      ]
+      ],
+      "verifiedAt": "2026-12-30T10:07:55Z"
     },
     {
-      "channels": [],
-      "broadcastStatus": "pending",
-      "local": false,
-      "national": true,
-      "venueStatus": "confirmed",
-      "verifiedAt": "2026-12-30T10:07:55Z",
       "id": "united-cup-2027-01-02-mertens-sierra",
-      "date": "2027-01-02",
       "sport": "Tenis",
       "competition": "United Cup",
       "title": "Elise Mertens vs. Solana Sierra",
+      "date": "2027-01-02",
       "time": null,
       "timeType": "pending",
+      "channels": [
+        "TyC Sports",
+        "TyC Sports Play"
+      ],
+      "broadcastStatus": "confirmed",
+      "local": false,
+      "national": true,
       "venue": "Ken Rosewall Arena",
       "city": "Sydney, Australia",
-      "note": "Sigue a Blockx–Etcheverry. TV argentina pendiente.",
+      "venueStatus": "confirmed",
+      "note": "Sigue a Blockx–Etcheverry; sin hora fija.",
       "sources": [
         {
           "name": "United Cup · orden de juego oficial",
           "url": "https://www.unitedcup.com/en/scores/schedule?day=3"
+        },
+        {
+          "name": "United Cup · operadores oficiales",
+          "url": "https://www.unitedcup.com/en/about/broadcasters"
+        },
+        {
+          "name": "TyC Sports · transmisión y fixture argentino",
+          "url": "https://www.tycsports.com/tenis/united-cup-2027-grupos-cuadro-resultados-y-como-verlo-por-tv-id776621.html"
         }
-      ]
+      ],
+      "verifiedAt": "2026-12-31T10:05:55Z"
     },
     {
+      "id": "united-cup-2027-01-02-shelton-shevchenko",
+      "sport": "Tenis",
+      "competition": "United Cup",
+      "title": "Ben Shelton vs. Aleksandr Shevchenko",
+      "date": "2027-01-02",
+      "time": null,
+      "timeType": "pending",
       "channels": [],
       "broadcastStatus": "pending",
       "local": false,
       "national": false,
-      "venueStatus": "confirmed",
-      "verifiedAt": "2026-12-30T10:07:55Z",
-      "id": "united-cup-2027-01-02-shelton-shevchenko",
-      "date": "2027-01-02",
-      "sport": "Tenis",
-      "competition": "United Cup",
-      "title": "Ben Shelton vs. Aleksandr Shevchenko",
-      "time": null,
-      "timeType": "pending",
       "venue": "RAC Arena",
       "city": "Perth, Australia",
+      "venueStatus": "confirmed",
       "note": "Sigue a Gauff–Putintseva. TV argentina pendiente.",
       "sources": [
         {
           "name": "United Cup · orden de juego oficial",
           "url": "https://www.unitedcup.com/en/scores/schedule?day=2"
         }
-      ]
+      ],
+      "verifiedAt": "2026-12-30T10:07:55Z"
     },
     {
       "id": "united-cup-2027-01-03-gibson-raducanu",
@@ -1923,76 +1941,76 @@
       "verifiedAt": "2026-12-22T09:57:40Z"
     },
     {
+      "id": "united-cup-2027-01-03-auger-aliassime-cobolli",
+      "sport": "Tenis",
+      "competition": "United Cup",
+      "title": "Félix Auger-Aliassime vs. Flavio Cobolli",
+      "date": "2027-01-03",
+      "time": null,
+      "timeType": "pending",
       "channels": [],
       "broadcastStatus": "pending",
       "local": false,
       "national": false,
-      "venueStatus": "confirmed",
-      "verifiedAt": "2026-12-30T10:07:55Z",
-      "id": "united-cup-2027-01-03-auger-aliassime-cobolli",
-      "date": "2027-01-03",
-      "sport": "Tenis",
-      "competition": "United Cup",
-      "title": "Félix Auger-Aliassime vs. Flavio Cobolli",
-      "time": null,
-      "timeType": "pending",
       "venue": "RAC Arena",
       "city": "Perth, Australia",
+      "venueStatus": "confirmed",
       "note": "Sigue a Mboko–Cocciaretto. TV argentina pendiente.",
       "sources": [
         {
           "name": "United Cup · orden de juego oficial",
           "url": "https://www.unitedcup.com/en/scores/schedule?day=3"
         }
-      ]
+      ],
+      "verifiedAt": "2026-12-30T10:07:55Z"
     },
     {
+      "id": "united-cup-2027-01-03-chwalinska-korpatsch",
+      "sport": "Tenis",
+      "competition": "United Cup",
+      "title": "Maja Chwalinska vs. Tamara Korpatsch",
+      "date": "2027-01-03",
+      "time": null,
+      "timeType": "pending",
       "channels": [],
       "broadcastStatus": "pending",
       "local": false,
       "national": false,
-      "venueStatus": "confirmed",
-      "verifiedAt": "2026-12-30T10:07:55Z",
-      "id": "united-cup-2027-01-03-chwalinska-korpatsch",
-      "date": "2027-01-03",
-      "sport": "Tenis",
-      "competition": "United Cup",
-      "title": "Maja Chwalinska vs. Tamara Korpatsch",
-      "time": null,
-      "timeType": "pending",
       "venue": "RAC Arena",
       "city": "Perth, Australia",
+      "venueStatus": "confirmed",
       "note": "Sigue a Hurkacz–Hanfmann; puede pasar a la madrugada. TV argentina pendiente.",
       "sources": [
         {
           "name": "United Cup · orden de juego oficial",
           "url": "https://www.unitedcup.com/en/scores/schedule?day=4"
         }
-      ]
+      ],
+      "verifiedAt": "2026-12-30T10:07:55Z"
     },
     {
+      "id": "united-cup-2027-01-03-noskova-bondar",
+      "sport": "Tenis",
+      "competition": "United Cup",
+      "title": "Linda Noskova vs. Anna Bondar",
+      "date": "2027-01-03",
+      "time": null,
+      "timeType": "pending",
       "channels": [],
       "broadcastStatus": "pending",
       "local": false,
       "national": false,
-      "venueStatus": "confirmed",
-      "verifiedAt": "2026-12-30T10:07:55Z",
-      "id": "united-cup-2027-01-03-noskova-bondar",
-      "date": "2027-01-03",
-      "sport": "Tenis",
-      "competition": "United Cup",
-      "title": "Linda Noskova vs. Anna Bondar",
-      "time": null,
-      "timeType": "pending",
       "venue": "Ken Rosewall Arena",
       "city": "Sydney, Australia",
+      "venueStatus": "confirmed",
       "note": "Sigue a Lehecka–Marozsan. TV argentina pendiente.",
       "sources": [
         {
           "name": "United Cup · orden de juego oficial",
           "url": "https://www.unitedcup.com/en/scores/schedule?day=4"
         }
-      ]
+      ],
+      "verifiedAt": "2026-12-30T10:07:55Z"
     },
     {
       "id": "wta-brisbane-2027",
@@ -2025,14 +2043,17 @@
       "date": "2027-01-04",
       "time": "03:30",
       "timeType": "event",
-      "channels": [],
-      "broadcastStatus": "pending",
+      "channels": [
+        "TyC Sports",
+        "TyC Sports Play"
+      ],
+      "broadcastStatus": "confirmed",
       "local": false,
       "national": true,
       "venue": "Ken Rosewall Arena",
       "city": "Sydney, Australia",
       "venueStatus": "confirmed",
-      "note": "Primer singles de España-Argentina; TV argentina exacta pendiente.",
+      "note": "Hora de juego; inicio de la transmisión no publicado.",
       "sources": [
         {
           "name": "United Cup · orden de juego oficial del 4/1",
@@ -2041,9 +2062,13 @@
         {
           "name": "United Cup · broadcasters oficiales",
           "url": "https://www.unitedcup.com/en/about/broadcasters"
+        },
+        {
+          "name": "TyC Sports · transmisión y fixture argentino",
+          "url": "https://www.tycsports.com/tenis/united-cup-2027-grupos-cuadro-resultados-y-como-verlo-por-tv-id776621.html"
         }
       ],
-      "verifiedAt": "2026-12-22T09:57:40Z"
+      "verifiedAt": "2026-12-31T10:05:55Z"
     },
     {
       "id": "united-cup-2027-01-04-shelton-prizmic",
@@ -2198,52 +2223,52 @@
       "verifiedAt": "2026-12-22T09:57:40Z"
     },
     {
+      "id": "united-cup-2027-01-04-auger-aliassime-rune",
+      "sport": "Tenis",
+      "competition": "United Cup",
+      "title": "Félix Auger-Aliassime vs. Holger Rune",
+      "date": "2027-01-04",
+      "time": null,
+      "timeType": "pending",
       "channels": [],
       "broadcastStatus": "pending",
       "local": false,
       "national": false,
-      "venueStatus": "confirmed",
-      "verifiedAt": "2026-12-30T10:07:55Z",
-      "id": "united-cup-2027-01-04-auger-aliassime-rune",
-      "date": "2027-01-04",
-      "sport": "Tenis",
-      "competition": "United Cup",
-      "title": "Félix Auger-Aliassime vs. Holger Rune",
-      "time": null,
-      "timeType": "pending",
       "venue": "RAC Arena",
       "city": "Perth, Australia",
+      "venueStatus": "confirmed",
       "note": "Sigue a Mboko–Tauson; puede pasar a la madrugada. TV argentina pendiente.",
       "sources": [
         {
           "name": "United Cup · orden de juego oficial",
           "url": "https://www.unitedcup.com/en/scores/schedule?day=5"
         }
-      ]
+      ],
+      "verifiedAt": "2026-12-30T10:07:55Z"
     },
     {
+      "id": "united-cup-2027-01-04-gauff-vekic",
+      "sport": "Tenis",
+      "competition": "United Cup",
+      "title": "Coco Gauff vs. Donna Vekic",
+      "date": "2027-01-04",
+      "time": null,
+      "timeType": "pending",
       "channels": [],
       "broadcastStatus": "pending",
       "local": false,
       "national": false,
-      "venueStatus": "confirmed",
-      "verifiedAt": "2026-12-30T10:07:55Z",
-      "id": "united-cup-2027-01-04-gauff-vekic",
-      "date": "2027-01-04",
-      "sport": "Tenis",
-      "competition": "United Cup",
-      "title": "Coco Gauff vs. Donna Vekic",
-      "time": null,
-      "timeType": "pending",
       "venue": "RAC Arena",
       "city": "Perth, Australia",
+      "venueStatus": "confirmed",
       "note": "Sigue a Shelton–Prizmic. TV argentina pendiente.",
       "sources": [
         {
           "name": "United Cup · orden de juego oficial",
           "url": "https://www.unitedcup.com/en/scores/schedule?day=4"
         }
-      ]
+      ],
+      "verifiedAt": "2026-12-30T10:07:55Z"
     },
     {
       "id": "united-cup-2027-01-04-jodar-etcheverry",
@@ -2253,14 +2278,17 @@
       "date": "2027-01-04",
       "time": null,
       "timeType": "pending",
-      "channels": [],
-      "broadcastStatus": "pending",
+      "channels": [
+        "TyC Sports",
+        "TyC Sports Play"
+      ],
+      "broadcastStatus": "confirmed",
       "local": false,
       "national": true,
       "venue": "Ken Rosewall Arena",
       "city": "Sydney, Australia",
       "venueStatus": "confirmed",
-      "note": "Segundo singles de España-Argentina; hora y TV argentina exacta pendientes.",
+      "note": "Sigue a Badosa–Sierra; sin hora fija.",
       "sources": [
         {
           "name": "United Cup · orden de juego oficial del 4/1",
@@ -2269,33 +2297,37 @@
         {
           "name": "United Cup · broadcasters oficiales",
           "url": "https://www.unitedcup.com/en/about/broadcasters"
+        },
+        {
+          "name": "TyC Sports · transmisión y fixture argentino",
+          "url": "https://www.tycsports.com/tenis/united-cup-2027-grupos-cuadro-resultados-y-como-verlo-por-tv-id776621.html"
         }
       ],
-      "verifiedAt": "2026-12-22T09:57:40Z"
+      "verifiedAt": "2026-12-31T10:05:55Z"
     },
     {
+      "id": "united-cup-2027-01-04-tsitsipas-marozsan",
+      "sport": "Tenis",
+      "competition": "United Cup",
+      "title": "Stefanos Tsitsipas vs. Fabian Marozsan",
+      "date": "2027-01-04",
+      "time": null,
+      "timeType": "pending",
       "channels": [],
       "broadcastStatus": "pending",
       "local": false,
       "national": false,
-      "venueStatus": "confirmed",
-      "verifiedAt": "2026-12-30T10:07:55Z",
-      "id": "united-cup-2027-01-04-tsitsipas-marozsan",
-      "date": "2027-01-04",
-      "sport": "Tenis",
-      "competition": "United Cup",
-      "title": "Stefanos Tsitsipas vs. Fabian Marozsan",
-      "time": null,
-      "timeType": "pending",
       "venue": "Ken Rosewall Arena",
       "city": "Sydney, Australia",
+      "venueStatus": "confirmed",
       "note": "Sigue a Sakkari–Bondar. TV argentina pendiente.",
       "sources": [
         {
           "name": "United Cup · orden de juego oficial",
           "url": "https://www.unitedcup.com/en/scores/schedule?day=5"
         }
-      ]
+      ],
+      "verifiedAt": "2026-12-30T10:07:55Z"
     },
     {
       "id": "wta-auckland-2027",
@@ -2655,28 +2687,28 @@
       "verifiedAt": "2026-12-23T10:02:09Z"
     },
     {
+      "id": "united-cup-2027-01-05-blockx-jodar",
+      "sport": "Tenis",
+      "competition": "United Cup",
+      "title": "Alexander Blockx vs. Rafael Jodar",
+      "date": "2027-01-05",
+      "time": null,
+      "timeType": "pending",
       "channels": [],
       "broadcastStatus": "pending",
       "local": false,
       "national": false,
-      "venueStatus": "confirmed",
-      "verifiedAt": "2026-12-30T10:07:55Z",
-      "id": "united-cup-2027-01-05-blockx-jodar",
-      "date": "2027-01-05",
-      "sport": "Tenis",
-      "competition": "United Cup",
-      "title": "Alexander Blockx vs. Rafael Jodar",
-      "time": null,
-      "timeType": "pending",
       "venue": "Ken Rosewall Arena",
       "city": "Sydney, Australia",
+      "venueStatus": "confirmed",
       "note": "Sigue a Mertens–Badosa. TV argentina pendiente.",
       "sources": [
         {
           "name": "United Cup · orden de juego oficial",
           "url": "https://www.unitedcup.com/en/scores/schedule?day=6"
         }
-      ]
+      ],
+      "verifiedAt": "2026-12-30T10:07:55Z"
     },
     {
       "id": "serie-a-2027-01-06-juventus-torino",
@@ -4731,19 +4763,18 @@
       "verifiedAt": "2026-12-29T10:04:03Z"
     },
     {
-      "channels": [],
-      "broadcastStatus": "pending",
-      "local": false,
-      "national": false,
-      "venueStatus": "pending",
-      "verifiedAt": "2026-12-30T10:07:55Z",
       "id": "bundesliga-2027-01-12-leipzig-stuttgart",
-      "date": "2027-01-12",
       "sport": "Fútbol",
       "competition": "Bundesliga",
       "title": "RB Leipzig vs. VfB Stuttgart",
+      "date": "2027-01-12",
       "time": "14:30",
       "timeType": "event",
+      "channels": [],
+      "broadcastStatus": "pending",
+      "local": false,
+      "national": false,
+      "venueStatus": "pending",
       "note": "TV argentina pendiente.",
       "sources": [
         {
@@ -4754,22 +4785,22 @@
           "name": "DFL · programación oficial",
           "url": "https://media.bundesliga-gruppe.de/sites/2/2026/11/6dGjDeP9_BL_Spieltage-12-18.pdf"
         }
-      ]
+      ],
+      "verifiedAt": "2026-12-30T10:07:55Z"
     },
     {
-      "channels": [],
-      "broadcastStatus": "pending",
-      "local": false,
-      "national": false,
-      "venueStatus": "pending",
-      "verifiedAt": "2026-12-30T10:07:55Z",
       "id": "bundesliga-2027-01-12-augsburg-monchengladbach",
-      "date": "2027-01-12",
       "sport": "Fútbol",
       "competition": "Bundesliga",
       "title": "FC Augsburg vs. Borussia Mönchengladbach",
+      "date": "2027-01-12",
       "time": "16:30",
       "timeType": "event",
+      "channels": [],
+      "broadcastStatus": "pending",
+      "local": false,
+      "national": false,
+      "venueStatus": "pending",
       "note": "TV argentina pendiente.",
       "sources": [
         {
@@ -4780,48 +4811,22 @@
           "name": "DFL · programación oficial",
           "url": "https://media.bundesliga-gruppe.de/sites/2/2026/11/6dGjDeP9_BL_Spieltage-12-18.pdf"
         }
-      ]
+      ],
+      "verifiedAt": "2026-12-30T10:07:55Z"
     },
     {
-      "channels": [],
-      "broadcastStatus": "pending",
-      "local": false,
-      "national": false,
-      "venueStatus": "pending",
-      "verifiedAt": "2026-12-30T10:07:55Z",
       "id": "bundesliga-2027-01-12-koln-dortmund",
-      "date": "2027-01-12",
       "sport": "Fútbol",
       "competition": "Bundesliga",
       "title": "1. FC Köln vs. Borussia Dortmund",
+      "date": "2027-01-12",
       "time": "16:30",
       "timeType": "event",
-      "note": "TV argentina pendiente.",
-      "sources": [
-        {
-          "name": "Bundesliga · fixture oficial de la jornada 16",
-          "url": "https://www.bundesliga.com/en/bundesliga/matchday/cn/16"
-        },
-        {
-          "name": "DFL · programación oficial",
-          "url": "https://media.bundesliga-gruppe.de/sites/2/2026/11/6dGjDeP9_BL_Spieltage-12-18.pdf"
-        }
-      ]
-    },
-    {
       "channels": [],
       "broadcastStatus": "pending",
       "local": false,
       "national": false,
       "venueStatus": "pending",
-      "verifiedAt": "2026-12-30T10:07:55Z",
-      "id": "bundesliga-2027-01-12-mainz-hoffenheim",
-      "date": "2027-01-12",
-      "sport": "Fútbol",
-      "competition": "Bundesliga",
-      "title": "Mainz 05 vs. Hoffenheim",
-      "time": "16:30",
-      "timeType": "event",
       "note": "TV argentina pendiente.",
       "sources": [
         {
@@ -4832,22 +4837,50 @@
           "name": "DFL · programación oficial",
           "url": "https://media.bundesliga-gruppe.de/sites/2/2026/11/6dGjDeP9_BL_Spieltage-12-18.pdf"
         }
-      ]
+      ],
+      "verifiedAt": "2026-12-30T10:07:55Z"
     },
     {
+      "id": "bundesliga-2027-01-12-mainz-hoffenheim",
+      "sport": "Fútbol",
+      "competition": "Bundesliga",
+      "title": "Mainz 05 vs. Hoffenheim",
+      "date": "2027-01-12",
+      "time": "16:30",
+      "timeType": "event",
       "channels": [],
       "broadcastStatus": "pending",
       "local": false,
       "national": false,
-      "venueStatus": "confirmed",
-      "verifiedAt": "2026-12-30T10:07:55Z",
+      "venueStatus": "pending",
+      "note": "TV argentina pendiente.",
+      "sources": [
+        {
+          "name": "Bundesliga · fixture oficial de la jornada 16",
+          "url": "https://www.bundesliga.com/en/bundesliga/matchday/cn/16"
+        },
+        {
+          "name": "DFL · programación oficial",
+          "url": "https://media.bundesliga-gruppe.de/sites/2/2026/11/6dGjDeP9_BL_Spieltage-12-18.pdf"
+        }
+      ],
+      "verifiedAt": "2026-12-30T10:07:55Z"
+    },
+    {
       "id": "carabao-cup-2027-01-12-everton-manchester-city",
-      "date": "2027-01-12",
       "sport": "Fútbol",
       "competition": "Carabao Cup",
       "title": "Everton vs. Manchester City",
+      "date": "2027-01-12",
       "time": "17:00",
       "timeType": "event",
+      "channels": [],
+      "broadcastStatus": "pending",
+      "local": false,
+      "national": false,
+      "venue": "Hill Dickinson Stadium",
+      "city": "Liverpool, Inglaterra",
+      "venueStatus": "confirmed",
       "note": "Semifinal de ida. TV argentina pendiente.",
       "sources": [
         {
@@ -4859,23 +4892,23 @@
           "url": "https://www.mancity.com/tickets/mens/everton-v-man-city-carabao-cup-ticket-information-2627"
         }
       ],
-      "venue": "Hill Dickinson Stadium",
-      "city": "Liverpool, Inglaterra"
+      "verifiedAt": "2026-12-30T10:07:55Z"
     },
     {
+      "id": "coppa-italia-2027-01-12-roma-hellas-verona",
+      "sport": "Fútbol",
+      "competition": "Coppa Italia",
+      "title": "Roma vs. Hellas Verona",
+      "date": "2027-01-12",
+      "time": "17:00",
+      "timeType": "event",
       "channels": [],
       "broadcastStatus": "pending",
       "local": false,
       "national": false,
+      "venue": "Stadio Olimpico",
+      "city": "Roma, Italia",
       "venueStatus": "confirmed",
-      "verifiedAt": "2026-12-30T10:07:55Z",
-      "id": "coppa-italia-2027-01-12-roma-hellas-verona",
-      "date": "2027-01-12",
-      "sport": "Fútbol",
-      "competition": "Coppa Italia",
-      "title": "Roma vs. Hellas Verona",
-      "time": "17:00",
-      "timeType": "event",
       "note": "Octavos de final. TV argentina pendiente.",
       "sources": [
         {
@@ -4887,8 +4920,171 @@
           "url": "https://www.asroma.com/it/biglietti/maschile"
         }
       ],
-      "venue": "Stadio Olimpico",
-      "city": "Roma, Italia"
+      "verifiedAt": "2026-12-30T10:07:55Z"
+    },
+    {
+      "id": "bundesliga-2027-01-13-elversberg-frankfurt",
+      "date": "2027-01-13",
+      "sport": "Fútbol",
+      "competition": "Bundesliga",
+      "title": "SV Elversberg vs. Eintracht Frankfurt",
+      "time": "14:30",
+      "timeType": "event",
+      "channels": [],
+      "broadcastStatus": "pending",
+      "local": false,
+      "national": false,
+      "venueStatus": "pending",
+      "note": "TV argentina pendiente.",
+      "sources": [
+        {
+          "name": "Bundesliga · fixture oficial de la jornada 16",
+          "url": "https://www.bundesliga.com/en/bundesliga/matchday/cn/16"
+        },
+        {
+          "name": "DFL · programación oficial",
+          "url": "https://media.bundesliga-gruppe.de/sites/2/2026/11/6dGjDeP9_BL_Spieltage-12-18.pdf"
+        }
+      ],
+      "verifiedAt": "2026-12-31T10:05:55Z"
+    },
+    {
+      "id": "bundesliga-2027-01-13-bayern-leverkusen",
+      "date": "2027-01-13",
+      "sport": "Fútbol",
+      "competition": "Bundesliga",
+      "title": "Bayern Múnich vs. Bayer Leverkusen",
+      "time": "16:30",
+      "timeType": "event",
+      "channels": [],
+      "broadcastStatus": "pending",
+      "local": false,
+      "national": false,
+      "venueStatus": "pending",
+      "note": "TV argentina pendiente.",
+      "sources": [
+        {
+          "name": "Bundesliga · fixture oficial de la jornada 16",
+          "url": "https://www.bundesliga.com/en/bundesliga/matchday/cn/16"
+        },
+        {
+          "name": "DFL · programación oficial",
+          "url": "https://media.bundesliga-gruppe.de/sites/2/2026/11/6dGjDeP9_BL_Spieltage-12-18.pdf"
+        }
+      ],
+      "verifiedAt": "2026-12-31T10:05:55Z"
+    },
+    {
+      "id": "bundesliga-2027-01-13-freiburg-hamburg",
+      "date": "2027-01-13",
+      "sport": "Fútbol",
+      "competition": "Bundesliga",
+      "title": "SC Freiburg vs. Hamburger SV",
+      "time": "16:30",
+      "timeType": "event",
+      "channels": [],
+      "broadcastStatus": "pending",
+      "local": false,
+      "national": false,
+      "venueStatus": "pending",
+      "note": "TV argentina pendiente.",
+      "sources": [
+        {
+          "name": "Bundesliga · fixture oficial de la jornada 16",
+          "url": "https://www.bundesliga.com/en/bundesliga/matchday/cn/16"
+        },
+        {
+          "name": "DFL · programación oficial",
+          "url": "https://media.bundesliga-gruppe.de/sites/2/2026/11/6dGjDeP9_BL_Spieltage-12-18.pdf"
+        }
+      ],
+      "verifiedAt": "2026-12-31T10:05:55Z"
+    },
+    {
+      "id": "bundesliga-2027-01-13-union-berlin-paderborn",
+      "date": "2027-01-13",
+      "sport": "Fútbol",
+      "competition": "Bundesliga",
+      "title": "Union Berlin vs. SC Paderborn 07",
+      "time": "16:30",
+      "timeType": "event",
+      "channels": [],
+      "broadcastStatus": "pending",
+      "local": false,
+      "national": false,
+      "venueStatus": "pending",
+      "note": "TV argentina pendiente.",
+      "sources": [
+        {
+          "name": "Bundesliga · fixture oficial de la jornada 16",
+          "url": "https://www.bundesliga.com/en/bundesliga/matchday/cn/16"
+        },
+        {
+          "name": "DFL · programación oficial",
+          "url": "https://media.bundesliga-gruppe.de/sites/2/2026/11/6dGjDeP9_BL_Spieltage-12-18.pdf"
+        }
+      ],
+      "verifiedAt": "2026-12-31T10:05:55Z"
+    },
+    {
+      "id": "carabao-cup-2027-01-13-liverpool-crystal-palace",
+      "date": "2027-01-13",
+      "sport": "Fútbol",
+      "competition": "Carabao Cup",
+      "title": "Liverpool vs. Crystal Palace",
+      "time": "17:00",
+      "timeType": "event",
+      "channels": [],
+      "broadcastStatus": "pending",
+      "local": false,
+      "national": false,
+      "venueStatus": "confirmed",
+      "note": "Semifinal de ida. Una guía lista Disney+ Premium; falta confirmación del operador argentino.",
+      "sources": [
+        {
+          "name": "EFL · semifinales oficiales",
+          "url": "https://www.efl.com/news/2026/december/22/carabao-cup-semi-final-schedule-and-tv-selections/"
+        },
+        {
+          "name": "Liverpool FC · partido y sede",
+          "url": "https://www.liverpoolfc.com/tickets/ticket-info/2026-27/league-cup-home/crystal-palace-home-carabao-cup-2627"
+        },
+        {
+          "name": "OnTV Football · guía para Argentina",
+          "url": "https://ontv.football/league-cup/liverpool-vs-crystal-palace/20bD1EaW/"
+        }
+      ],
+      "verifiedAt": "2026-12-31T10:05:55Z",
+      "venue": "Anfield",
+      "city": "Liverpool, Inglaterra"
+    },
+    {
+      "id": "coppa-italia-2027-01-13-milan-monza",
+      "date": "2027-01-13",
+      "sport": "Fútbol",
+      "competition": "Coppa Italia",
+      "title": "Milan vs. Monza",
+      "time": "17:00",
+      "timeType": "event",
+      "channels": [],
+      "broadcastStatus": "pending",
+      "local": false,
+      "national": false,
+      "venueStatus": "confirmed",
+      "note": "Octavos de final. TV argentina pendiente.",
+      "sources": [
+        {
+          "name": "Lega Serie A · ficha oficial de octavos",
+          "url": "https://www.legaseriea.it/coppa-italia/match/6f650b3b3817475ca75df115caff25f9/mil-vs-mon/info"
+        },
+        {
+          "name": "AC Milan · horario oficial",
+          "url": "https://booking.acmilan.com/coppa-italia/milan-monza/"
+        }
+      ],
+      "verifiedAt": "2026-12-31T10:05:55Z",
+      "venue": "Giuseppe Meazza",
+      "city": "Milán, Italia"
     },
     {
       "id": "pumas-7s-singapur-2027-australia",
@@ -5073,19 +5269,20 @@
       "verifiedAt": "2026-12-24T10:02:14Z"
     }
   ],
-  "updatedAt": "2026-12-30T10:07:55Z",
-  "coverageThrough": "2027-01-12",
+  "updatedAt": "2026-12-31T10:05:55Z",
+  "coverageThrough": "2027-01-13",
   "warnings": [
     "ESPN Press Room Argentina: sin grilla por partido para las emisiones aún pendientes.",
     "Cabalén: Córdoba Pista abre 13-14/3 con sede pendiente; no hay fecha confirmada dentro de 90 días.",
     "Korn Ferry Tour: el circuito 2027 comienza el 17/1, fuera de esta ventana.",
     "Barcelona-Real Sociedad: Disney+ Premium confirmado; señal ESPN lineal en conflicto.",
     "Chelsea-Aston Villa: Disney+ Premium confirmado; las fuentes difieren sobre ESPN lineal.",
-    "United Cup: TyC Sports figura como broadcaster; la emisión de cada partido sigue pendiente.",
     "Básquet y Copa Davis: sedes confirmadas; horarios y TV argentina pendientes.",
     "Los Pumas 7s: rivales confirmados para Singapur; fixture por partido y emisión argentina aún pendientes.",
     "Pádel: ranking FIP del 28/12 revisado; parejas 2027 sin cuadro oficial. Salazar se retiró; top de parejas pendiente.",
-    "Premier League 30/12: Disney+ Premium en guías argentinas; ESPN lineal sin corroborar en Villa–Liverpool y Palace–Bournemouth."
+    "Premier League 30/12: Disney+ Premium en guías argentinas; ESPN lineal sin corroborar en Villa–Liverpool y Palace–Bournemouth.",
+    "United Cup: TyC Sports y TyC Sports Play anunciados para Argentina; sin grilla separada por singles del resto de los cruces.",
+    "Súper Seven de Mar del Plata (8–9/1): la UAR confirmó Argentina 7, pero aún no publicó rivales."
   ],
   "padelTopPairs": {
     "rankingDate": "2026-12-21",
