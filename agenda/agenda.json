@@ -785,7 +785,8 @@
       "time": "17:00",
       "timeType": "event",
       "channels": [
-        "Disney+ Premium"
+        "Disney+ Premium",
+        "ESPN"
       ],
       "broadcastStatus": "confirmed",
       "local": false,
@@ -793,7 +794,7 @@
       "venue": "Elland Road",
       "city": "Leeds, Inglaterra",
       "venueStatus": "confirmed",
-      "note": "Disney+ Premium confirmado por dos guías; sin señal ESPN lineal confirmada.",
+      "note": "Disney+ Premium y ESPN coinciden en ambas guías argentinas.",
       "sources": [
         {
           "name": "Premier League · fixtures 2026/27",
@@ -806,9 +807,17 @@
         {
           "name": "OnTV Football · TV Argentina",
           "url": "https://ontv.football/es/premier-league/leeds-united-vs-everton/AX49w11W/"
+        },
+        {
+          "name": "Fútbol en Vivo Argentina · guía Premier League",
+          "url": "https://www.futbolenvivoargentina.com/competicion/premier-league"
+        },
+        {
+          "name": "TyC Sports · agenda argentina 1–2/1",
+          "url": "https://www.tycsports.com/agenda-deportiva-hoy-old.html"
         }
       ],
-      "verifiedAt": "2026-12-19T09:56:22Z"
+      "verifiedAt": "2027-01-01T09:58:04Z"
     },
     {
       "id": "united-cup-2027-01-01-parry-raducanu",
@@ -1024,19 +1033,30 @@
       "date": "2027-01-02",
       "time": "09:30",
       "timeType": "event",
-      "channels": [],
-      "broadcastStatus": "pending",
+      "channels": [
+        "Disney+ Premium",
+        "ESPN"
+      ],
+      "broadcastStatus": "confirmed",
       "local": false,
       "national": false,
       "venueStatus": "pending",
-      "note": "Hora oficial convertida a Córdoba; TV argentina y estadio pendientes.",
+      "note": "Disney+ Premium y ESPN coinciden en ambas guías argentinas.",
       "sources": [
         {
           "name": "Premier League · fixtures festivos 2026/27",
           "url": "https://www.premierleague.com/en/news/4675341/festive-fixtures-for-2026-27-premier-league-season"
+        },
+        {
+          "name": "Fútbol en Vivo Argentina · guía Premier League",
+          "url": "https://www.futbolenvivoargentina.com/competicion/premier-league"
+        },
+        {
+          "name": "TyC Sports · agenda argentina 1–2/1",
+          "url": "https://www.tycsports.com/agenda-deportiva-hoy-old.html"
         }
       ],
-      "verifiedAt": "2026-12-20T10:00:23Z"
+      "verifiedAt": "2027-01-01T09:58:04Z"
     },
     {
       "id": "laliga-2027-01-02-rayo-atletico",
@@ -1112,19 +1132,30 @@
       "date": "2027-01-02",
       "time": "12:00",
       "timeType": "event",
-      "channels": [],
-      "broadcastStatus": "pending",
+      "channels": [
+        "Disney+ Premium",
+        "ESPN"
+      ],
+      "broadcastStatus": "confirmed",
       "local": false,
       "national": false,
       "venueStatus": "pending",
-      "note": "Hora oficial convertida a Córdoba; TV argentina y estadio pendientes.",
+      "note": "Disney+ Premium y ESPN coinciden en ambas guías argentinas.",
       "sources": [
         {
           "name": "Premier League · fixtures festivos 2026/27",
           "url": "https://www.premierleague.com/en/news/4675341/festive-fixtures-for-2026-27-premier-league-season"
+        },
+        {
+          "name": "Fútbol en Vivo Argentina · guía Premier League",
+          "url": "https://www.futbolenvivoargentina.com/competicion/premier-league"
+        },
+        {
+          "name": "TyC Sports · agenda argentina 1–2/1",
+          "url": "https://www.tycsports.com/agenda-deportiva-hoy-old.html"
         }
       ],
-      "verifiedAt": "2026-12-20T10:00:23Z"
+      "verifiedAt": "2027-01-01T09:58:04Z"
     },
     {
       "id": "premier-league-2027-01-02-brentford-crystal-palace",
@@ -1134,19 +1165,29 @@
       "date": "2027-01-02",
       "time": "12:00",
       "timeType": "event",
-      "channels": [],
-      "broadcastStatus": "pending",
+      "channels": [
+        "Disney+ Premium"
+      ],
+      "broadcastStatus": "confirmed",
       "local": false,
       "national": false,
       "venueStatus": "pending",
-      "note": "Hora oficial convertida a Córdoba; TV argentina y estadio pendientes.",
+      "note": "Disney+ Premium según las guías argentinas.",
       "sources": [
         {
           "name": "Premier League · fixtures festivos 2026/27",
           "url": "https://www.premierleague.com/en/news/4675341/festive-fixtures-for-2026-27-premier-league-season"
+        },
+        {
+          "name": "Fútbol en Vivo Argentina · guía Premier League",
+          "url": "https://www.futbolenvivoargentina.com/competicion/premier-league"
+        },
+        {
+          "name": "TyC Sports · agenda argentina 1–2/1",
+          "url": "https://www.tycsports.com/agenda-deportiva-hoy-old.html"
         }
       ],
-      "verifiedAt": "2026-12-20T10:00:23Z"
+      "verifiedAt": "2027-01-01T09:58:04Z"
     },
     {
       "id": "premier-league-2027-01-02-liverpool-coventry",
@@ -1156,19 +1197,29 @@
       "date": "2027-01-02",
       "time": "12:00",
       "timeType": "event",
-      "channels": [],
-      "broadcastStatus": "pending",
+      "channels": [
+        "Disney+ Premium"
+      ],
+      "broadcastStatus": "confirmed",
       "local": false,
       "national": false,
       "venueStatus": "pending",
-      "note": "Hora oficial convertida a Córdoba; TV argentina y estadio pendientes.",
+      "note": "Disney+ Premium según las guías argentinas.",
       "sources": [
         {
           "name": "Premier League · fixtures festivos 2026/27",
           "url": "https://www.premierleague.com/en/news/4675341/festive-fixtures-for-2026-27-premier-league-season"
+        },
+        {
+          "name": "Fútbol en Vivo Argentina · guía Premier League",
+          "url": "https://www.futbolenvivoargentina.com/competicion/premier-league"
+        },
+        {
+          "name": "TyC Sports · agenda argentina 1–2/1",
+          "url": "https://www.tycsports.com/agenda-deportiva-hoy-old.html"
         }
       ],
-      "verifiedAt": "2026-12-20T10:00:23Z"
+      "verifiedAt": "2027-01-01T09:58:04Z"
     },
     {
       "id": "premier-league-2027-01-02-nottingham-forest-fulham",
@@ -1178,19 +1229,29 @@
       "date": "2027-01-02",
       "time": "12:00",
       "timeType": "event",
-      "channels": [],
-      "broadcastStatus": "pending",
+      "channels": [
+        "Disney+ Premium"
+      ],
+      "broadcastStatus": "confirmed",
       "local": false,
       "national": false,
       "venueStatus": "pending",
-      "note": "Hora oficial convertida a Córdoba; TV argentina y estadio pendientes.",
+      "note": "Disney+ Premium según las guías argentinas.",
       "sources": [
         {
           "name": "Premier League · fixtures festivos 2026/27",
           "url": "https://www.premierleague.com/en/news/4675341/festive-fixtures-for-2026-27-premier-league-season"
+        },
+        {
+          "name": "Fútbol en Vivo Argentina · guía Premier League",
+          "url": "https://www.futbolenvivoargentina.com/competicion/premier-league"
+        },
+        {
+          "name": "TyC Sports · agenda argentina 1–2/1",
+          "url": "https://www.tycsports.com/agenda-deportiva-hoy-old.html"
         }
       ],
-      "verifiedAt": "2026-12-20T10:00:23Z"
+      "verifiedAt": "2027-01-01T09:58:04Z"
     },
     {
       "id": "premier-league-2027-01-02-sunderland-hull",
@@ -1200,19 +1261,29 @@
       "date": "2027-01-02",
       "time": "12:00",
       "timeType": "event",
-      "channels": [],
-      "broadcastStatus": "pending",
+      "channels": [
+        "Disney+ Premium"
+      ],
+      "broadcastStatus": "confirmed",
       "local": false,
       "national": false,
       "venueStatus": "pending",
-      "note": "Hora oficial convertida a Córdoba; TV argentina y estadio pendientes.",
+      "note": "Disney+ Premium según las guías argentinas.",
       "sources": [
         {
           "name": "Premier League · fixtures festivos 2026/27",
           "url": "https://www.premierleague.com/en/news/4675341/festive-fixtures-for-2026-27-premier-league-season"
+        },
+        {
+          "name": "Fútbol en Vivo Argentina · guía Premier League",
+          "url": "https://www.futbolenvivoargentina.com/competicion/premier-league"
+        },
+        {
+          "name": "TyC Sports · agenda argentina 1–2/1",
+          "url": "https://www.tycsports.com/agenda-deportiva-hoy-old.html"
         }
       ],
-      "verifiedAt": "2026-12-20T10:00:23Z"
+      "verifiedAt": "2027-01-01T09:58:04Z"
     },
     {
       "id": "laliga-2027-01-02-levante-valencia",
@@ -1288,19 +1359,29 @@
       "date": "2027-01-02",
       "time": "14:30",
       "timeType": "event",
-      "channels": [],
-      "broadcastStatus": "pending",
+      "channels": [
+        "Disney+ Premium"
+      ],
+      "broadcastStatus": "conflicting",
       "local": false,
       "national": false,
       "venueStatus": "pending",
-      "note": "Hora oficial convertida a Córdoba; TV argentina y estadio pendientes.",
+      "note": "Disney+ Premium en ambas guías; ESPN lineal sin corroborar.",
       "sources": [
         {
           "name": "Premier League · fixtures festivos 2026/27",
           "url": "https://www.premierleague.com/en/news/4675341/festive-fixtures-for-2026-27-premier-league-season"
+        },
+        {
+          "name": "Fútbol en Vivo Argentina · guía Premier League",
+          "url": "https://www.futbolenvivoargentina.com/competicion/premier-league"
+        },
+        {
+          "name": "TyC Sports · agenda argentina 1–2/1",
+          "url": "https://www.tycsports.com/agenda-deportiva-hoy-old.html"
         }
       ],
-      "verifiedAt": "2026-12-20T10:00:23Z"
+      "verifiedAt": "2027-01-01T09:58:04Z"
     },
     {
       "id": "serie-a-2027-01-02-monza-milan",
@@ -4924,10 +5005,10 @@
     },
     {
       "id": "bundesliga-2027-01-13-elversberg-frankfurt",
-      "date": "2027-01-13",
       "sport": "Fútbol",
       "competition": "Bundesliga",
       "title": "SV Elversberg vs. Eintracht Frankfurt",
+      "date": "2027-01-13",
       "time": "14:30",
       "timeType": "event",
       "channels": [],
@@ -4950,10 +5031,10 @@
     },
     {
       "id": "bundesliga-2027-01-13-bayern-leverkusen",
-      "date": "2027-01-13",
       "sport": "Fútbol",
       "competition": "Bundesliga",
       "title": "Bayern Múnich vs. Bayer Leverkusen",
+      "date": "2027-01-13",
       "time": "16:30",
       "timeType": "event",
       "channels": [],
@@ -4976,10 +5057,10 @@
     },
     {
       "id": "bundesliga-2027-01-13-freiburg-hamburg",
-      "date": "2027-01-13",
       "sport": "Fútbol",
       "competition": "Bundesliga",
       "title": "SC Freiburg vs. Hamburger SV",
+      "date": "2027-01-13",
       "time": "16:30",
       "timeType": "event",
       "channels": [],
@@ -5002,10 +5083,10 @@
     },
     {
       "id": "bundesliga-2027-01-13-union-berlin-paderborn",
-      "date": "2027-01-13",
       "sport": "Fútbol",
       "competition": "Bundesliga",
       "title": "Union Berlin vs. SC Paderborn 07",
+      "date": "2027-01-13",
       "time": "16:30",
       "timeType": "event",
       "channels": [],
@@ -5028,16 +5109,18 @@
     },
     {
       "id": "carabao-cup-2027-01-13-liverpool-crystal-palace",
-      "date": "2027-01-13",
       "sport": "Fútbol",
       "competition": "Carabao Cup",
       "title": "Liverpool vs. Crystal Palace",
+      "date": "2027-01-13",
       "time": "17:00",
       "timeType": "event",
       "channels": [],
       "broadcastStatus": "pending",
       "local": false,
       "national": false,
+      "venue": "Anfield",
+      "city": "Liverpool, Inglaterra",
       "venueStatus": "confirmed",
       "note": "Semifinal de ida. Una guía lista Disney+ Premium; falta confirmación del operador argentino.",
       "sources": [
@@ -5054,22 +5137,22 @@
           "url": "https://ontv.football/league-cup/liverpool-vs-crystal-palace/20bD1EaW/"
         }
       ],
-      "verifiedAt": "2026-12-31T10:05:55Z",
-      "venue": "Anfield",
-      "city": "Liverpool, Inglaterra"
+      "verifiedAt": "2026-12-31T10:05:55Z"
     },
     {
       "id": "coppa-italia-2027-01-13-milan-monza",
-      "date": "2027-01-13",
       "sport": "Fútbol",
       "competition": "Coppa Italia",
       "title": "Milan vs. Monza",
+      "date": "2027-01-13",
       "time": "17:00",
       "timeType": "event",
       "channels": [],
       "broadcastStatus": "pending",
       "local": false,
       "national": false,
+      "venue": "Giuseppe Meazza",
+      "city": "Milán, Italia",
       "venueStatus": "confirmed",
       "note": "Octavos de final. TV argentina pendiente.",
       "sources": [
@@ -5082,9 +5165,64 @@
           "url": "https://booking.acmilan.com/coppa-italia/milan-monza/"
         }
       ],
-      "verifiedAt": "2026-12-31T10:05:55Z",
-      "venue": "Giuseppe Meazza",
-      "city": "Milán, Italia"
+      "verifiedAt": "2026-12-31T10:05:55Z"
+    },
+    {
+      "date": "2027-01-14",
+      "timeType": "event",
+      "channels": [],
+      "broadcastStatus": "pending",
+      "local": false,
+      "national": false,
+      "venueStatus": "confirmed",
+      "verifiedAt": "2027-01-01T09:58:04Z",
+      "id": "bundesliga-2027-01-14-schalke-werder-bremen",
+      "sport": "Fútbol",
+      "competition": "Bundesliga",
+      "title": "FC Schalke 04 vs. Werder Bremen",
+      "time": "16:30",
+      "venue": "VELTINS-Arena",
+      "city": "Gelsenkirchen, Alemania",
+      "note": "Jornada 16. TV argentina pendiente.",
+      "sources": [
+        {
+          "name": "Bundesliga · ficha oficial",
+          "url": "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/16/fc-schalke-04-vs-sv-werder-bremen/accessibility"
+        },
+        {
+          "name": "Schalke 04 · hora local y sede",
+          "url": "https://tickets.schalke04.de/events/fc-schalke-04-sv-werder-bremen-72cb2o/6a466db1a03740a92c15af5e?lang=de-CH"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-14",
+      "timeType": "event",
+      "channels": [],
+      "broadcastStatus": "pending",
+      "local": false,
+      "national": false,
+      "venueStatus": "confirmed",
+      "verifiedAt": "2027-01-01T09:58:04Z",
+      "id": "pga-tour-champions-2027-01-14-sony-championship-hawaii",
+      "sport": "Golf",
+      "competition": "PGA Tour Champions",
+      "title": "Sony Championship Hawaii",
+      "time": "17:00",
+      "endDate": "2027-01-16",
+      "venue": "Waialae Country Club",
+      "city": "Honolulu, Estados Unidos",
+      "note": "Inicio oficial de la primera ronda. Salidas individuales y TV argentina pendientes.",
+      "sources": [
+        {
+          "name": "PGA Tour Champions · calendario oficial",
+          "url": "https://www.pgatour.com/pgatour-champions/article/news/latest/2026/10/28/2027-pga-tour-champions-full-schedule-announced-charles-schwab-cup"
+        },
+        {
+          "name": "Sony Championship Hawaii · cronograma oficial",
+          "url": "https://www.sonychampionshiphawaii.com/schedule-of-events/"
+        }
+      ]
     },
     {
       "id": "pumas-7s-singapur-2027-australia",
@@ -5269,8 +5407,8 @@
       "verifiedAt": "2026-12-24T10:02:14Z"
     }
   ],
-  "updatedAt": "2026-12-31T10:05:55Z",
-  "coverageThrough": "2027-01-13",
+  "updatedAt": "2027-01-01T09:58:04Z",
+  "coverageThrough": "2027-01-14",
   "warnings": [
     "ESPN Press Room Argentina: sin grilla por partido para las emisiones aún pendientes.",
     "Cabalén: Córdoba Pista abre 13-14/3 con sede pendiente; no hay fecha confirmada dentro de 90 días.",
