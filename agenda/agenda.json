@@ -5168,21 +5168,20 @@
       "verifiedAt": "2026-12-31T10:05:55Z"
     },
     {
+      "id": "bundesliga-2027-01-14-schalke-werder-bremen",
+      "sport": "Fútbol",
+      "competition": "Bundesliga",
+      "title": "FC Schalke 04 vs. Werder Bremen",
       "date": "2027-01-14",
+      "time": "16:30",
       "timeType": "event",
       "channels": [],
       "broadcastStatus": "pending",
       "local": false,
       "national": false,
-      "venueStatus": "confirmed",
-      "verifiedAt": "2027-01-01T09:58:04Z",
-      "id": "bundesliga-2027-01-14-schalke-werder-bremen",
-      "sport": "Fútbol",
-      "competition": "Bundesliga",
-      "title": "FC Schalke 04 vs. Werder Bremen",
-      "time": "16:30",
       "venue": "VELTINS-Arena",
       "city": "Gelsenkirchen, Alemania",
+      "venueStatus": "confirmed",
       "note": "Jornada 16. TV argentina pendiente.",
       "sources": [
         {
@@ -5193,25 +5192,25 @@
           "name": "Schalke 04 · hora local y sede",
           "url": "https://tickets.schalke04.de/events/fc-schalke-04-sv-werder-bremen-72cb2o/6a466db1a03740a92c15af5e?lang=de-CH"
         }
-      ]
+      ],
+      "verifiedAt": "2027-01-01T09:58:04Z"
     },
     {
+      "id": "pga-tour-champions-2027-01-14-sony-championship-hawaii",
+      "sport": "Golf",
+      "competition": "PGA Tour Champions",
+      "title": "Sony Championship Hawaii",
       "date": "2027-01-14",
+      "endDate": "2027-01-16",
+      "time": "17:00",
       "timeType": "event",
       "channels": [],
       "broadcastStatus": "pending",
       "local": false,
       "national": false,
-      "venueStatus": "confirmed",
-      "verifiedAt": "2027-01-01T09:58:04Z",
-      "id": "pga-tour-champions-2027-01-14-sony-championship-hawaii",
-      "sport": "Golf",
-      "competition": "PGA Tour Champions",
-      "title": "Sony Championship Hawaii",
-      "time": "17:00",
-      "endDate": "2027-01-16",
       "venue": "Waialae Country Club",
       "city": "Honolulu, Estados Unidos",
+      "venueStatus": "confirmed",
       "note": "Inicio oficial de la primera ronda. Salidas individuales y TV argentina pendientes.",
       "sources": [
         {
@@ -5221,6 +5220,142 @@
         {
           "name": "Sony Championship Hawaii · cronograma oficial",
           "url": "https://www.sonychampionshiphawaii.com/schedule-of-events/"
+        }
+      ],
+      "verifiedAt": "2027-01-01T09:58:04Z"
+    },
+    {
+      "date": "2027-01-15",
+      "channels": [],
+      "broadcastStatus": "pending",
+      "local": false,
+      "national": false,
+      "verifiedAt": "2027-01-02T09:59:23Z",
+      "id": "serie-a-2027-01-15-parma-inter",
+      "sport": "Fútbol",
+      "competition": "Serie A",
+      "title": "Parma vs. Inter",
+      "time": "14:30",
+      "timeType": "event",
+      "venueStatus": "confirmed",
+      "note": "TV argentina pendiente.",
+      "sources": [
+        {
+          "name": "Lega Serie A · programación oficial de la jornada 20",
+          "url": "https://www.legaseriea.it/serie-a/news/20a-e-21a-giornata-ecco-quando-si-gioca"
+        },
+        {
+          "name": "Inter · horario y sede oficiales",
+          "url": "https://www.inter.it/en/news/inter-schedule-tickets-january-2027-serie-a-champions-league"
+        }
+      ],
+      "venue": "Stadio Ennio Tardini",
+      "city": "Parma, Italia"
+    },
+    {
+      "date": "2027-01-15",
+      "channels": [],
+      "broadcastStatus": "pending",
+      "local": false,
+      "national": false,
+      "verifiedAt": "2027-01-02T09:59:23Z",
+      "id": "bundesliga-2027-01-15-stuttgart-mainz",
+      "sport": "Fútbol",
+      "competition": "Bundesliga",
+      "title": "VfB Stuttgart vs. Mainz 05",
+      "time": "16:30",
+      "timeType": "event",
+      "venueStatus": "confirmed",
+      "note": "TV argentina pendiente.",
+      "sources": [
+        {
+          "name": "Bundesliga · jornada 17 y sede",
+          "url": "https://www.bundesliga.com/de/bundesliga/spieltag/2026-2027/17/vfb-stuttgart-vs-1-fsv-mainz-05/liveticker"
+        },
+        {
+          "name": "VfB Stuttgart · hora local",
+          "url": "https://service.vfb.de/orderFormular.html?hl=en"
+        }
+      ],
+      "venue": "MHPArena",
+      "city": "Stuttgart, Alemania"
+    },
+    {
+      "date": "2027-01-15",
+      "channels": [],
+      "broadcastStatus": "pending",
+      "local": false,
+      "national": false,
+      "verifiedAt": "2027-01-02T09:59:23Z",
+      "id": "serie-a-2027-01-15-atalanta-roma",
+      "sport": "Fútbol",
+      "competition": "Serie A",
+      "title": "Atalanta vs. Roma",
+      "time": "16:45",
+      "timeType": "event",
+      "venueStatus": "pending",
+      "note": "TV argentina pendiente.",
+      "sources": [
+        {
+          "name": "Lega Serie A · programación oficial de la jornada 20",
+          "url": "https://www.legaseriea.it/serie-a/news/20a-e-21a-giornata-ecco-quando-si-gioca"
+        },
+        {
+          "name": "Atalanta · horario oficial",
+          "url": "https://www.atalanta.it/news/serie-a-enilive-2026-27-date-e-orari-delle-partite-con-roma-e-bologna"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-15",
+      "channels": [],
+      "broadcastStatus": "pending",
+      "local": false,
+      "national": false,
+      "verifiedAt": "2027-01-02T09:59:23Z",
+      "id": "laliga-2027-01-15-levante-espanyol",
+      "sport": "Fútbol",
+      "competition": "LaLiga",
+      "title": "Levante UD vs. RCD Espanyol",
+      "time": "17:00",
+      "timeType": "event",
+      "venueStatus": "confirmed",
+      "note": "TV argentina pendiente.",
+      "sources": [
+        {
+          "name": "LaLiga · hora local de la jornada 20",
+          "url": "https://www.laliga.com/es-PE/noticias/horarios-de-la-jornada-20-de-laliga-ea-sports-2026-27"
+        },
+        {
+          "name": "LaLiga · ficha oficial y sede",
+          "url": "https://www.laliga.com/es-EG/partido/temporada-2026-2027-laliga-ea-sports-levante-ud-rcd-espanyol-de-barcelona-20"
+        }
+      ],
+      "venue": "Estadio Ciutat de València",
+      "city": "Valencia, España"
+    },
+    {
+      "date": "2027-01-15",
+      "channels": [],
+      "broadcastStatus": "pending",
+      "local": false,
+      "national": false,
+      "verifiedAt": "2027-01-02T09:59:23Z",
+      "id": "dp-world-tour-2027-01-15-team-cup",
+      "sport": "Golf",
+      "competition": "DP World Tour",
+      "title": "Team Cup",
+      "time": null,
+      "timeType": "pending",
+      "endDate": "2027-01-17",
+      "venue": "Abu Dhabi Golf Resort",
+      "city": "Abu Dhabi, Emiratos Árabes Unidos",
+      "venueStatus": "confirmed",
+      "note": "Torneo por equipos. Horarios de salida y TV argentina pendientes.",
+      "sources": [
+        {
+          "name": "DP World Tour · ficha oficial del torneo",
+          "url": "https://www.europeantour.com/dpworld-tour/tournament/team-cup-2027104"
         }
       ]
     },
@@ -5407,8 +5542,8 @@
       "verifiedAt": "2026-12-24T10:02:14Z"
     }
   ],
-  "updatedAt": "2027-01-01T09:58:04Z",
-  "coverageThrough": "2027-01-14",
+  "updatedAt": "2027-01-02T09:59:23Z",
+  "coverageThrough": "2027-01-15",
   "warnings": [
     "ESPN Press Room Argentina: sin grilla por partido para las emisiones aún pendientes.",
     "Cabalén: Córdoba Pista abre 13-14/3 con sede pendiente; no hay fecha confirmada dentro de 90 días.",
